@@ -1,0 +1,3 @@
+﻿Name	DisplayName	Scene	Target	Emotion	OtherWorld	DownMod
+Name	显示名称 	认知	理智	感知	万界天宫
+Nihilism_100	妖族圣灵核	Nihilism_Scene_100	Nihilism_Target_100	Nihilism_Emotion_100	1	1	

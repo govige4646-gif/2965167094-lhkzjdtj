@@ -1,0 +1,11 @@
+[color=#FF0000]朱果[/color]
+[color=#2E589A]五色金莲[/color]
+[color=#D2691E]赭黄精[/color]
+[color=#8B4513]木枯藤[/color]
+[color=#B8860B]金色琅琊果[/color]
+[color=#F75000]橙色[/color]
+[color=#6C3365]紫色[/color]
+[color=#1E90FF]蓝色[/color]
+[color=#228B22]绿色[/color]
+[color=#FFFFFF]白色[/color]
+

@@ -1,0 +1,93 @@
+﻿<Stories><List>	
+
+	<Story Name="Nihilism_Story_Begin1"  Parent="BaseFillingStory">
+		<DisplayName>秘境降世</DisplayName>
+		<Desc>[NAME]来到这处地点，意图探寻其中的秘密。</Desc>
+		<Selections>
+			<li>
+				<Display>探索</Display>
+				<OKResult><![CDATA[	
+				if me:CheckFeature("虚无血脉") == true or 
+					me:CheckFeature("虚空血脉") == true or 
+					me:CheckFeature("异界转世") == true or 
+					me:CheckFeature("灵魂栈主") == true or 
+					me:CheckFeature("最终兵器") == true then 
+					me:AddMsg("[NAME]意图探寻之时，却被一方护罩所阻挡，正当[IT]想破除护罩进入之时，一根钉子朝[IT]飞来，一道温和声音从脑中响起：“虽为有缘之人，但此时古城还未开放，予汝神钉一枚，待到开放之时再进入即可。”[IT]接住神钉之后，心想等几日再来，便离去了。");
+					me:DropAwardItem("Item_MiBao_Nihilism", 1);
+					story:FinishSecret();
+				elseif 
+					me:CheckFeature("500000001") == true or 
+					me:CheckFeature("500000002") == true then 
+					me:AddMsg("[NAME]意图探寻之时，却被一方护罩所阻挡，正当[IT]想破除护罩进入之时，一根钉子朝[IT]飞来，一道声音从脑中响起：“虽为故人之亲友，但此时古城还未开放，予汝神钉一枚，速速离去罢。”[IT]接住神钉之后，心想等几日再来，便离去了。");
+					me:DropAwardItem("Item_MiBao_GS", 1);
+					story:FinishSecret();
+				else 
+					me:AddMsg("[NAME]意图探寻之时，却被一方护罩所阻挡，正当[IT]想破除护罩进入之时，一件物品飞射而来，且脑中炸响起一道声音：“此时古城还未开放，拿上此物速速离去，否则神魂俱灭。”[NAME]惊惧不已，拿上东西飞速离去了。");
+					me:DropAwardItem("Item_LingOriginalWu", 4);
+					story:FinishSecret();
+				end
+				]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>离开</Display> 
+				<OKResult>me:AddMsg(XT("[NAME]不愿意多花功夫，离开了此地。"));</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+	<Story Name="Nihilism_NPCStory_Begin1"  Parent="BaseFillingStory">
+		<DisplayName>遮天传闻</DisplayName>
+		<Desc>[NAME]也闻讯而来，虚无古城外无数人虎视眈眈，而正中央一人早已经伤痕累累，眼看命不久矣，其手中握着一团金光，想必定是那遮天神通，旁边横卧着十几具尸体，正是之前意图争夺之人，此人被无数神识锁定，想要逃走绝无可能，如此情形，[NAME]打算……</Desc>
+		<Selections>
+			<li>
+				<Display>出手抢夺</Display>
+				<Condition>
+				<![CDATA[	
+				me:GetGLevel() >= 12 
+				]]>
+				</Condition>
+				<Tip>元神期</Tip>
+				<OKResult><![CDATA[	
+					me:AddMsg(XT("[NAME]直接出手抢夺，依仗着修为优势，直接力压众人，将那人打翻在地后，夺走秘籍扬长而去。")); 
+					me:AddSchoolScore(1,100000); 
+					me:DropEsoteric("Magic_ZTB");
+					story:FinishSecret(); 
+				]]>
+				</OKResult>
+				<NOResult><![CDATA[		
+					me:AddMsg(XT("[NAME]直接出手抢夺，谁知场上高手如云，还未施法便被数人打中了心脏。")); 
+					me:AddDamage("VisceralRupture","Heart",1,XT("法术轰击"));
+					me:AddDamage("VisceralRupture","Heart",1,XT("法术轰击"));
+					me:AddDamage("VisceralRupture","Heart",1,XT("法术轰击"));
+					me:AddDamage("VisceralRupture","Heart",1,XT("法术轰击"));
+					me:AddDamage("VisceralRupture","Heart",1,XT("法术轰击"));
+					me:AddDamage("VisceralRupture","Heart",1,XT("法术轰击"));
+					me:AddDamage("VisceralRupture","Heart",1,XT("法术轰击"));
+					me:AddDamage("VisceralRupture","Heart",1,XT("法术轰击"));
+					me:AddDamage("VisceralRupture","Heart",1,XT("法术轰击"));
+					me:AddDamage("VisceralRupture","Heart",1,XT("法术轰击"));
+				]]></NOResult>
+			</li>
+			<li>
+				<Display>静观其变</Display>
+				<OKResult>
+				me:AddMsg(XT("[NAME]看着场上强者如云，也不敢妄动，只能静待于外。"));
+				me:AddMsg(XT("这时，似乎中央的那人注意到了[NAME]，突然狞笑一声道：“就算我死了也不会便宜你们，能带走一个是一个！”"));
+				me:AddMsg(XT("他单手对着[NAME]一握，[NAME]竟不受控制的向他飞去！"));
+				me:AddMsg(XT("他哈哈哈大笑道：“在场的跟我一起陪葬吧！”只见其腹中一团金光闪烁，竟是要当场引爆金丹！"));
+				me:AddMsg(XT("只听轰得一声，[NAME]便晕了过去。"));
+				me:AddMsg(XT("再醒来时，[NAME]才发现自己竟然没死，脑中也多了一道记忆。"));
+				me:AddMsg(XT("那人只道是付某人之友，如今看到故人之徒孙，索性将大法传给[NAME]，[NAME]不知所云，云里雾里地回了宗门。"));
+				me:DropEsoteric("Magic_ZTB");
+				story:FinishSecret(); 
+				</OKResult>
+			</li>
+			<li>
+				<Display>离开</Display>
+				<OKResult>me:AddMsg(XT("[NAME]不愿意多惹是非，离开了此地。"));</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+</List></Stories>

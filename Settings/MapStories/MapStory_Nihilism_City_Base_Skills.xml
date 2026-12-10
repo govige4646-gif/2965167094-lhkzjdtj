@@ -1,0 +1,247 @@
+﻿<Stories><List>	
+
+
+	<Story Name="Skills_Nihilism_Base1"  Parent="BaseFillingStory">
+		<DisplayName>神赐殿</DisplayName>
+		<Desc>[NAME]进入了神赐殿，这是神尊为修行者开辟出的修炼之地，在此可凭借后天潜力与年龄阅历突破自身桎梏，且不受天道与岁月大道的影响从而增加道行并流逝岁月，可谓是强横至极，但对修行者的要求极高，否则根本无法修炼。而此处也有专门体悟大道之地，可直接接触此界大道，可惜的是此界天道有缺，道行的提升只是徒有其表。</Desc>
+		<Selections>
+			<li>
+				<Display>极限修炼</Display>
+				<OKResult><![CDATA[
+				local nR = me:RandomInt(1,16)
+				if 
+					me:CheckFeature("虚无血脉") == true or 
+					me:CheckFeature("虚空血脉") == true or 
+					me:CheckFeature("异界转世") == true or 
+					me:CheckFeature("灵魂栈主") == true or
+					me:CheckFeature("最终兵器") == true then 
+					me:AddModifier("Skills_Base_Nihilism");
+				elseif 
+					me:CheckFeature("500000001") == true or 
+					me:CheckFeature("500000002") == true then 
+					if nR == 1 then
+						if (me:GetSkillLevel("DouFa")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 5 + 24 + me:GetAge() * 1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+							me:AddMsg(XT("[NAME]忽而从中捕获了斗法相关的灵感，周围那些特殊的灵气瞬间聚拢，助其突破成功。"));me:AddModifier("Skills_Base_1");
+						else 
+							me:AddMsg(XT("[NAME]似乎感觉到了自己的极限，以这样的方法修炼无法继续斗法的突破了。"));
+						end
+					elseif nR == 2 then
+						if (me:GetSkillLevel("DanQi")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 5 + 24 + me:GetAge() * 1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+							me:AddMsg(XT("[NAME]忽而从中捕获了丹器相关的灵感，周围那些特殊的灵气瞬间聚拢，助其突破成功。"));me:AddModifier("Skills_Base_2");
+						else 
+							me:AddMsg(XT("[NAME]似乎感觉到了自己的极限，以这样的方法修炼无法继续丹器的突破了。"));
+						end
+					elseif nR == 3 then
+						if (me:GetSkillLevel("Fabao")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 5 + 24 + me:GetAge() * 1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+							me:AddMsg(XT("[NAME]忽而从中捕获了御器相关的灵感，周围那些特殊的灵气瞬间聚拢，助其突破成功。"));me:AddModifier("Skills_Base_3");
+						else 
+							me:AddMsg(XT("[NAME]似乎感觉到了自己的极限，以这样的方法修炼无法继续御器的突破了。"));
+						end
+					elseif nR == 4 then
+						if (me:GetSkillLevel("FightSkill")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 5 + 24 + me:GetAge() * 1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+							me:AddMsg(XT("[NAME]忽而从中捕获了术法相关的灵感，周围那些特殊的灵气瞬间聚拢，助其突破成功。"));me:AddModifier("Skills_Base_4");
+						else 
+							me:AddMsg(XT("[NAME]似乎感觉到了自己的极限，以这样的方法修炼无法继续术法的突破了。"));
+						end
+					elseif nR == 5 then
+						if (me:GetSkillLevel("Barrier")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 5 + 24 + me:GetAge() * 1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+							me:AddMsg(XT("[NAME]忽而从中捕获了护体相关的灵感，周围那些特殊的灵气瞬间聚拢，助其突破成功。"));me:AddModifier("Skills_Base_5");
+						else 
+							me:AddMsg(XT("[NAME]似乎感觉到了自己的极限，以这样的方法修炼无法继续护体的突破了。"));
+						end
+					elseif nR == 6 then
+						if (me:GetSkillLevel("Fight")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 5 + 24 + me:GetAge() * 1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+							me:AddMsg(XT("[NAME]忽而从中捕获了战斗相关的灵感，周围那些特殊的灵气瞬间聚拢，助其突破成功。"));me:AddModifier("Skills_Base_6");
+						else 
+							me:AddMsg(XT("[NAME]似乎感觉到了自己的极限，以这样的方法修炼无法继续战斗的突破了。"));
+						end
+					elseif nR == 7 then
+						if (me:GetSkillLevel("Qi")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 5 + 24 + me:GetAge() * 1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+							me:AddMsg(XT("[NAME]忽而从中捕获了气感相关的灵感，周围那些特殊的灵气瞬间聚拢，助其突破成功。"));me:AddModifier("Skills_Base_7");
+						else 
+							me:AddMsg(XT("[NAME]似乎感觉到了自己的极限，以这样的方法修炼无法继续气感的突破了。"));
+						end
+					elseif nR == 8 then
+						if (me:GetSkillLevel("SocialContact")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 5 + 24 + me:GetAge() * 1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+							me:AddMsg(XT("[NAME]忽而从中捕获了处事相关的灵感，周围那些特殊的灵气瞬间聚拢，助其突破成功。"));me:AddModifier("Skills_Base_8");
+						else 
+							me:AddMsg(XT("[NAME]似乎感觉到了自己的极限，以这样的方法修炼无法继续处事的突破了。"));
+						end
+					elseif nR == 9 then
+						if (me:GetSkillLevel("Medicine")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 5 + 24 + me:GetAge() * 1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+							me:AddMsg(XT("[NAME]忽而从中捕获了炼丹相关的灵感，周围那些特殊的灵气瞬间聚拢，助其突破成功。"));me:AddModifier("Skills_Base_9");
+						else 
+							me:AddMsg(XT("[NAME]似乎感觉到了自己的极限，以这样的方法修炼无法继续炼丹的突破了。"));
+						end
+					elseif nR == 10 then
+						if (me:GetSkillLevel("Cooking")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 5 + 24 + me:GetAge() * 1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+							me:AddMsg(XT("[NAME]忽而从中捕获了烹饪相关的灵感，周围那些特殊的灵气瞬间聚拢，助其突破成功。只不过[NAME]在心中吐槽，我都已经修行了，提高这个有什么用？？？"));me:AddModifier("Skills_Base_10");
+						else 
+							me:AddMsg(XT("[NAME]似乎感觉到了自己的极限，以这样的方法修炼无法继续烹饪的突破了。"));
+						end
+					elseif nR == 11 then
+						if (me:GetSkillLevel("Building")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 5 + 24 + me:GetAge() * 1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+							me:AddMsg(XT("[NAME]忽而从中捕获了版筑相关的灵感，周围那些特殊的灵气瞬间聚拢，助其突破成功。只不过[NAME]在心中吐槽，我都已经修行了，提高这个有什么用？？？"));me:AddModifier("Skills_Base_11");
+						else 
+							me:AddMsg(XT("[NAME]似乎感觉到了自己的极限，以这样的方法修炼无法继续版筑的突破了。"));
+						end
+						elseif nR == 12 then
+						if (me:GetSkillLevel("Farming")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 5 + 24 + me:GetAge() * 1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+							me:AddMsg(XT("[NAME]忽而从中捕获了农事相关的灵感，周围那些特殊的灵气瞬间聚拢，助其突破成功。只不过[NAME]在心中吐槽，我都已经修行了，提高这个有什么用？？？"));me:AddModifier("Skills_Base_12");
+						else 
+							me:AddMsg(XT("[NAME]似乎感觉到了自己的极限，以这样的方法修炼无法继续农事的突破了。"));
+						end
+					elseif nR == 13 then
+						if (me:GetSkillLevel("Mining")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 5 + 24 + me:GetAge() * 1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+							me:AddMsg(XT("[NAME]忽而从中捕获了金石相关的灵感，周围那些特殊的灵气瞬间聚拢，助其突破成功。只不过[NAME]在心中吐槽，我都已经踏上修行了，提高这个有什么用？？？"));me:AddModifier("Skills_Base_13");
+						else 
+							me:AddMsg(XT("[NAME]似乎感觉到了自己的极限，以这样的方法修炼无法继续金石的突破了。"));
+						end
+					elseif nR == 14 then
+						if (me:GetSkillLevel("Art")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 5 + 24 + me:GetAge() * 1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+							me:AddMsg(XT("[NAME]忽而从中捕获了雅艺相关的灵感，周围那些特殊的灵气瞬间聚拢，助其突破成功。"));me:AddModifier("Skills_Base_14");
+						else 
+							me:AddMsg(XT("[NAME]似乎感觉到了自己的极限，以这样的方法修炼无法继续雅艺的突破了。"));
+						end
+					elseif nR == 15 then
+						if (me:GetSkillLevel("Manual")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 5 + 24 + me:GetAge() * 1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+							me:AddMsg(XT("[NAME]忽而从中捕获了炼器相关的灵感，周围那些特殊的灵气瞬间聚拢，助其突破成功。"));me:AddModifier("Skills_Base_15");
+						else 
+							me:AddMsg(XT("[NAME]似乎感觉到了自己的极限，以这样的方法修炼无法继续炼器的突破了。"));
+						end
+					elseif nR == 16 then
+						if (me:GetSkillLevel("Zhen")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 5 + 24 + me:GetAge() * 1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+							me:AddMsg(XT("[NAME]忽而从中捕获了阵法相关的灵感，周围那些特殊的灵气瞬间聚拢，助其突破成功。"));me:AddModifier("Skills_Base_16");
+						else 
+							me:AddMsg(XT("[NAME]似乎感觉到了自己的极限，以这样的方法修炼无法继续阵法的突破了。"));
+						end
+					end
+				elseif 
+					( me:GetLuck()) >= 8 and 
+					( me:GetPhysique()) >= 8 and 
+					( me:GetIntelligence()) >= 8 and 
+					( me:GetPerception()) >= 8 and 
+					( me:GetCharisma()) >= 8 then 
+					if nR == 1 then
+						if (me:GetSkillLevel("DouFa")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 1 + 19 + me:GetAge() * 0.1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge()  + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+							me:AddMsg(XT("[NAME]忽而从中捕获了斗法相关的灵感，周围那些特殊的灵气瞬间聚拢，助其突破成功。"));me:AddModifier("Skills_Base_1");
+						else 
+							me:AddMsg(XT("[NAME]似乎感觉到了自己的极限，以这样的方法修炼无法继续斗法的突破了。"));
+						end
+					elseif nR == 2 then
+						if (me:GetSkillLevel("DanQi")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 1 + 19 + me:GetAge() * 0.1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+							me:AddMsg(XT("[NAME]忽而从中捕获了丹器相关的灵感，周围那些特殊的灵气瞬间聚拢，助其突破成功。"));me:AddModifier("Skills_Base_2");
+						else 
+							me:AddMsg(XT("[NAME]似乎感觉到了自己的极限，以这样的方法修炼无法继续丹器的突破了。"));
+						end
+					elseif nR == 3 then
+						if (me:GetSkillLevel("Fabao")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 1 + 19 + me:GetAge() * 0.1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+							me:AddMsg(XT("[NAME]忽而从中捕获了御器相关的灵感，周围那些特殊的灵气瞬间聚拢，助其突破成功。"));me:AddModifier("Skills_Base_3");
+						else 
+							me:AddMsg(XT("[NAME]似乎感觉到了自己的极限，以这样的方法修炼无法继续御器的突破了。"));
+						end
+					elseif nR == 4 then
+						if (me:GetSkillLevel("FightSkill")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 1 + 19 + me:GetAge() * 0.1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+							me:AddMsg(XT("[NAME]忽而从中捕获了术法相关的灵感，周围那些特殊的灵气瞬间聚拢，助其突破成功。"));me:AddModifier("Skills_Base_4");
+						else 
+							me:AddMsg(XT("[NAME]似乎感觉到了自己的极限，以这样的方法修炼无法继续术法的突破了。"));
+						end
+					elseif nR == 5 then
+						if (me:GetSkillLevel("Barrier")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 1 + 19 + me:GetAge() * 0.1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+							me:AddMsg(XT("[NAME]忽而从中捕获了护体相关的灵感，周围那些特殊的灵气瞬间聚拢，助其突破成功。"));me:AddModifier("Skills_Base_5");
+						else 
+							me:AddMsg(XT("[NAME]似乎感觉到了自己的极限，以这样的方法修炼无法继续护体的突破了。"));
+						end
+					elseif nR == 6 then
+						if (me:GetSkillLevel("Fight")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 1 + 19 + me:GetAge() * 0.1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+							me:AddMsg(XT("[NAME]忽而从中捕获了战斗相关的灵感，周围那些特殊的灵气瞬间聚拢，助其突破成功。"));me:AddModifier("Skills_Base_6");
+						else 
+							me:AddMsg(XT("[NAME]似乎感觉到了自己的极限，以这样的方法修炼无法继续战斗的突破了。"));
+						end
+					elseif nR == 7 then
+						if (me:GetSkillLevel("Qi")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 1 + 19 + me:GetAge() * 0.1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+							me:AddMsg(XT("[NAME]忽而从中捕获了气感相关的灵感，周围那些特殊的灵气瞬间聚拢，助其突破成功。"));me:AddModifier("Skills_Base_7");
+						else 
+							me:AddMsg(XT("[NAME]似乎感觉到了自己的极限，以这样的方法修炼无法继续气感的突破了。"));
+						end
+					elseif nR == 8 then
+						if (me:GetSkillLevel("SocialContact")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 1 + 19 + me:GetAge() * 0.1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+							me:AddMsg(XT("[NAME]忽而从中捕获了处事相关的灵感，周围那些特殊的灵气瞬间聚拢，助其突破成功。"));me:AddModifier("Skills_Base_8");
+						else 
+							me:AddMsg(XT("[NAME]似乎感觉到了自己的极限，以这样的方法修炼无法继续处事的突破了。"));
+						end
+					elseif nR == 9 then
+						if (me:GetSkillLevel("Medicine")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 1 + 19 + me:GetAge() * 0.1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+							me:AddMsg(XT("[NAME]忽而从中捕获了炼丹相关的灵感，周围那些特殊的灵气瞬间聚拢，助其突破成功。"));me:AddModifier("Skills_Base_9");
+						else 
+							me:AddMsg(XT("[NAME]似乎感觉到了自己的极限，以这样的方法修炼无法继续炼丹的突破了。"));
+						end
+					elseif nR == 10 then
+						if (me:GetSkillLevel("Cooking")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 1 + 19 + me:GetAge() * 0.1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+							me:AddMsg(XT("[NAME]忽而从中捕获了烹饪相关的灵感，周围那些特殊的灵气瞬间聚拢，助其突破成功。只不过[NAME]在心中吐槽，我都已经修行了，提高这个有什么用？？？"));me:AddModifier("Skills_Base_10");
+						else 
+							me:AddMsg(XT("[NAME]似乎感觉到了自己的极限，以这样的方法修炼无法继续烹饪的突破了。"));
+						end
+					elseif nR == 11 then
+						if (me:GetSkillLevel("Building")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 1 + 19 + me:GetAge() * 0.1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+							me:AddMsg(XT("[NAME]忽而从中捕获了版筑相关的灵感，周围那些特殊的灵气瞬间聚拢，助其突破成功。只不过[NAME]在心中吐槽，我都已经修行了，提高这个有什么用？？？"));me:AddModifier("Skills_Base_11");
+						else 
+							me:AddMsg(XT("[NAME]似乎感觉到了自己的极限，以这样的方法修炼无法继续版筑的突破了。"));
+						end
+						elseif nR == 12 then
+						if (me:GetSkillLevel("Farming")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 1 + 19 + me:GetAge() * 0.1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+							me:AddMsg(XT("[NAME]忽而从中捕获了农事相关的灵感，周围那些特殊的灵气瞬间聚拢，助其突破成功。只不过[NAME]在心中吐槽，我都已经修行了，提高这个有什么用？？？"));me:AddModifier("Skills_Base_12");
+						else 
+							me:AddMsg(XT("[NAME]似乎感觉到了自己的极限，以这样的方法修炼无法继续农事的突破了。"));
+						end
+					elseif nR == 13 then
+						if (me:GetSkillLevel("Mining")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 1 + 19 + me:GetAge() * 0.1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+							me:AddMsg(XT("[NAME]忽而从中捕获了金石相关的灵感，周围那些特殊的灵气瞬间聚拢，助其突破成功。只不过[NAME]在心中吐槽，我都已经修行了，提高这个有什么用？？？"));me:AddModifier("Skills_Base_13");
+						else 
+							me:AddMsg(XT("[NAME]似乎感觉到了自己的极限，以这样的方法修炼无法继续金石的突破了。"));
+						end
+					elseif nR == 14 then
+						if (me:GetSkillLevel("Art")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 1 + 19 + me:GetAge() * 0.1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+							me:AddMsg(XT("[NAME]忽而从中捕获了雅艺相关的灵感，周围那些特殊的灵气瞬间聚拢，助其突破成功。"));me:AddModifier("Skills_Base_14");
+						else 
+							me:AddMsg(XT("[NAME]似乎感觉到了自己的极限，以这样的方法修炼无法继续雅艺的突破了。"));
+						end
+					elseif nR == 15 then
+						if (me:GetSkillLevel("Manual")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 1 + 19 + me:GetAge() * 0.1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+							me:AddMsg(XT("[NAME]忽而从中捕获了炼器相关的灵感，周围那些特殊的灵气瞬间聚拢，助其突破成功。"));me:AddModifier("Skills_Base_15");
+						else 
+							me:AddMsg(XT("[NAME]似乎感觉到了自己的极限，以这样的方法修炼无法继续炼器的突破了。"));
+						end
+					elseif nR == 16 then
+						if (me:GetSkillLevel("Zhen")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 1 + 19 + me:GetAge() * 0.1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+							me:AddMsg(XT("[NAME]忽而从中捕获了阵法相关的灵感，周围那些特殊的灵气瞬间聚拢，助其突破成功。"));me:AddModifier("Skills_Base_16");
+						else 
+							me:AddMsg(XT("[NAME]似乎感觉到了自己的极限，以这样的方法修炼无法继续阵法的突破了。"));
+						end
+					end
+				else 
+					me:AddMsg(XT("这么修炼[NAME]完全承受不住，在神赐殿力量的保护下才得以分毫未伤。"));
+				end
+				]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>大道修炼</Display>
+				<Tip>提升20点道行</Tip>
+				<OKResult><![CDATA[
+				me:AddMsg(XT("[NAME]坐于此地体悟此界大道，不知多久之后，一股玄妙的气息从[IT]身上散出，[IT]感觉到自己的寿元似乎又增长了。"));
+				me:AddModifier("Skills_DaoHang_1");
+				]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>返回</Display>
+				<OKResult><![CDATA[
+				me:TriggerStory("City_Nihilism_Base2");
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+</List></Stories>

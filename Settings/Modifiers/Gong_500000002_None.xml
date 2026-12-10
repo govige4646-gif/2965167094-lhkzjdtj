@@ -1,0 +1,140 @@
+<ModifierDefs><List>
+
+	<Modifier Name="Gong_500000002_None1" Type="Normal">
+		<DisplayName>逍遥炼气期</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="20"/>
+			<li Name="NpcLingMaxValue" AddP="5"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="1"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="1"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="1"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.1"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="2"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="2"/>
+			
+
+			<li Name="ToleranceTMin" AddV="-30"/>
+			<li Name="ToleranceTMax" AddV="120"/>
+			
+			<li Name="FabaoMake_SuccessRateAddV" AddV="0.2"/>
+			
+			<li Name="DanMake_SuccessRateAddV" AddV="0.2"/>
+			
+			<li Name="WorldMapFlySpeedAddP" AddV="2"/>
+			
+			<li Name="NutritionConsumeConstant" AddP="2"/>
+			<li Name="NutritionWaterAutoRecover" AddV="0.4"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="Gong_500000002_None2" Type="Normal">
+		<DisplayName>逍遥结丹期</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="120"/>
+			<li Name="NpcLingMaxValue" AddP="24"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="4"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="4"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="4"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.4"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="6"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="6"/>
+			
+			<li Name="ToleranceTMin" AddV="-60"/>
+			<li Name="ToleranceTMax" AddV="240"/>
+			
+			<li Name="FabaoMake_SuccessRateAddV" AddV="0.4"/>
+			
+			<li Name="DanMake_SuccessRateAddV" AddV="0.2"/>
+			
+			<li Name="WorldMapFlySpeedAddP" AddV="4"/>
+			
+			<li Name="NutritionWaterAutoRecover" AddV="1.6"/>
+			<li Name="FatigueConsumeConstant" AddV="-0.5"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="Gong_500000002_None3" Type="Normal">
+		<DisplayName>逍遥金丹期</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="240"/>
+			<li Name="NpcLingMaxValue" AddP="48"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="10"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="10"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="10"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.6"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="10"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="10"/>
+			
+			<li Name="ToleranceTMin" AddV="-80"/>
+			<li Name="ToleranceTMax" AddV="400"/>
+			
+			<li Name="FabaoMake_SuccessRateAddV" AddV="0.5"/>
+			
+			<li Name="DanMake_SuccessRateAddV" AddV="0.2"/>
+			
+			<li Name="WorldMapFlySpeedAddP" AddV="6"/>
+			
+			
+			<li Name="NutritionConsumeConstant" AddP="12"/>
+			<li Name="NutritionWaterAutoRecover" AddV="3.2"/>
+			<li Name="FatigueConsumeConstant" AddV="-0.3"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="Gong_500000002_None4" Type="Normal">
+		<DisplayName>逍遥元神期</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="1800"/>
+			<li Name="NpcLingMaxValue" AddP="400"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="100"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="100"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="100"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="4"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="80"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="80"/>
+			
+			<li Name="ToleranceTMin" AddV="-450"/>
+			<li Name="ToleranceTMax" AddV="5500"/>
+			
+			<li Name="FabaoMake_SuccessRateAddV" AddV="3"/>
+			
+			<li Name="DanMake_SuccessRateAddV" AddV="1"/>
+			
+			<li Name="WorldMapFlySpeedAddP" AddV="50"/>
+			
+			<li Name="MindStateBaseValue" AddV="1000"/>
+			<li Name="BaseEmotionAddV" AddV="2000"/>
+			<li Name="RecoveryPower" AddP="200"/>
+			<li Name="PainTolerance" AddP="200"/>
+			<li Name="MagicDamageRecoveryPowerAddV" AddV="10"/>
+
+			<li Name="NutritionConsumeConstant" AddP="100"/>
+			<li Name="NutritionWaterAutoRecover" AddV="100"/>
+			<li Name="WaterConsumeConstant" AddV="-100"/>
+			<li Name="HappyConsumeConstant" AddV="-100"/>
+		</Properties>
+	</Modifier>
+	
+	
+
+</List></ModifierDefs>

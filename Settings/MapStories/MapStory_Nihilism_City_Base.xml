@@ -1,0 +1,89 @@
+﻿<Stories><List>	
+
+	<Story Name="City_Nihilism_Base1"  Parent="BaseFillingStory">
+		<DisplayName>虚无古城</DisplayName>
+		<Desc>[NAME]来到了虚无古城中，引入眼帘的就是那奢华无比的虚无神殿，其护殿大阵中骇人的威能隐隐运转，而古城内也是繁华异常。</Desc>
+		<Selections>
+			<li>
+				<Display>进入虚无神殿</Display>
+				<Tip>五维任意两项达到5点，其余不低于2点</Tip>
+				<OKResult><![CDATA[
+				local n = 0;
+				if
+				( me:GetLuck()) >= 2 and 
+				( me:GetPhysique()) >= 2 and 
+				( me:GetIntelligence()) >= 2 and 
+				( me:GetPerception()) >= 2 and 
+				( me:GetCharisma()) >= 2 then 
+					if ( me:GetLuck()) >= 5 then 
+						n = n + 1 
+					end
+					if ( me:GetPhysique()) >= 5 then 
+						n = n + 1 
+					end 
+					if ( me:GetIntelligence()) >= 5 then 
+						n = n + 1 
+					end 
+					if ( me:GetPerception()) >= 5 then 
+						n = n + 1 
+					end 
+					if ( me:GetCharisma()) >= 5 then 
+						n = n + 1 
+					end 
+					if n >= 2 then
+					me:TriggerStory("City_Nihilism_Base2");
+					else 
+					me:AddMsg("[NAME]想要进入其中，却被护殿大阵挡了下来，看来并非是有缘之人，[NAME]只能返回[PLACE]。");
+					me:TriggerStory("City_Base");
+					end 
+				else 
+				me:AddMsg("[NAME]想要进入其中，却被护殿大阵直接弹开，看来并非是有缘之人，[NAME]只能返回[PLACE]。");
+				me:TriggerStory("City_Base");
+				end 
+				]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>进入虚无古城</Display>
+				<OKResult><![CDATA[	
+				me:TriggerStory("City_Base");
+				]]></OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+	<Story Name="City_Nihilism_Base2"  Parent="BaseFillingStory">
+		<DisplayName>虚无神殿中央大道</DisplayName>
+		<Desc>[NAME]进入其中，其内奢华异常，虽称为神殿，但实际上却是比虚无古城还要大上千万倍，络绎不绝的仙人们彰显着这座神殿的独到之处。两座巨大的殿堂一左一右，左边是传承殿，可进入其中获取世间道统的传承；右边是神赐殿，那是一块修行宝地，无数仙人趋之若鹜。</Desc>
+		<Selections>
+			<li>
+				<Display>前往传承殿</Display>
+				<OKResult><![CDATA[	
+					me:TriggerStory("Gong_Nihilism_Base2");
+				]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>前往神赐殿</Display>
+				<OKResult><![CDATA[
+				me:TriggerStory("Skills_Nihilism_Base1");
+				]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>采购聚灵物</Display>
+				<OKResult>me:TriggerStory("Business_Nihilism_Base1");</OKResult>
+			</li>
+			<li>
+				<Display>离去</Display>
+				<OKResult><![CDATA[
+				me:AddMsg(XT("[NAME]什么都不想做，还是离开这里吧。"));
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+
+	
+</List></Stories>

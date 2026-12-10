@@ -1,0 +1,114 @@
+﻿<Esotericas><List>
+
+        <Esoterica Name="Gong14_LvUpEsoterica_1">
+		<DisplayName>心法口诀</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>1</Hide>
+		<StarLevel>0</StarLevel>
+		<Difficulty>3</Difficulty>
+		<Desc>归妹趋无妄、无妄趋同人、同人趋大有、甲转丙，丙转庚、庚转癸、子丑之交、辰巳之交、午未之 交、风雷是一变、山泽是一变、水火是一变、乾坤相激、震兑相激、离巽相激、三增而成五、五增而成九。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]提高五维和灵气最大值[/color][/size]</EffectDesc>
+		<Modifier>Gong14_Esoterica_1</Modifier>
+	</Esoterica>
+
+        <Esoterica Name="Gong14_LvUpEsoterica_2">
+		<DisplayName>剑心</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>1</Hide>
+		<StarLevel>0</StarLevel>
+		<Difficulty>3</Difficulty>
+		<Desc>剑随心动，以心御剑。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]提高心境\n提高灵气最大值\n从根本上提高法宝威力\n领悟御剑真意，突破御剑技能极限1级[/color][/size]</EffectDesc>
+		<Modifier>Gong14_Esoterica_9</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="Gong14_LvUpEsoterica_3">
+		<DisplayName>剑势</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>1</Hide>
+		<StarLevel>1</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc>心之所向，剑随势起。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]提高心境\n提高灵气最大值\n从根本上提高法宝威力\n从根本上提高法宝灵气值\n领悟御剑真意，突破御剑技能极限1级[/color][/size]</EffectDesc>
+		<Modifier>Gong14_Esoterica_10</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="Gong14_LvUpEsoterica_4">
+		<DisplayName>剑意</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>1</Hide>
+		<StarLevel>1</StarLevel>
+		<Difficulty>7</Difficulty>
+		<Desc>势之极致，入微化意。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]提高心境\n提高灵气最大值\n从根本上提高法宝威力\n从根本上提高法宝灵气恢复速度\n领悟御剑真意，突破御剑技能极限1级[/color][/size]</EffectDesc>
+		<Modifier>Gong14_Esoterica_11</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="Gong14_LvUpEsoterica_5">
+		<DisplayName>剑灵</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>1</Hide>
+		<StarLevel>2</StarLevel>
+		<Difficulty>9</Difficulty>
+		<Desc>意之纯粹，凝聚成灵。</Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]法宝数量加一\n从根本上巨幅提高法宝威力\n从根本上巨幅提高灵气最大值\n领悟御剑真意，突破御剑技能极限3级[/color][/size]</EffectDesc>
+		<Modifier>Gong14_Esoterica_12</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="Gong14_LvUpEsoterica_6">
+		<DisplayName>剑神</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>1</Hide>
+		<StarLevel>2</StarLevel>
+		<Difficulty>11</Difficulty>
+		<Desc>灵之通明，证道封神。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]从根本上超巨幅提高法宝威力\n从根本上超巨幅提高灵气最大值\n领悟御剑真意，突破御剑技能极限9级[/color][/size]</EffectDesc>
+		<Modifier>Gong14_Esoterica_13</Modifier>
+	</Esoterica>
+
+        <Esoterica Name="Gong14_LvUpEsoterica_7">
+		<DisplayName>总诀式·二阶</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>6</Difficulty>
+		<Desc>将总诀式修炼至第六式小成，进一步提高法宝回灵倍率。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]提高法宝回灵倍率[/color][/size]</EffectDesc>
+		<Modifier>Gong14_Esoterica_3</Modifier>	
+	</Esoterica>
+
+        <Esoterica Name="Gong14_LvUpEsoterica_8">
+		<DisplayName>总诀式·三阶</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>9</Difficulty>
+		<Desc>将总诀式修炼至第九式大成，法宝回灵倍率提升到极致。</Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]提高法宝回灵倍率[/color][/size]</EffectDesc>
+		<Modifier>Gong14_Esoterica_4</Modifier>	
+	</Esoterica>
+</List></Esotericas>

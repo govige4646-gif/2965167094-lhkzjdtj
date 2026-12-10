@@ -1,0 +1,408 @@
+<ThingDefs><List>
+
+<ThingDef Type="Plant" Name="LingZhi_Huo" Parent="LingZhiBase">
+	<ThingName>火灵根-朱果树</ThingName>
+	<TonglingHair>hairzhuguo</TonglingHair>
+	<Desc>五行神药朱果的植株，需要生长在灵气浓烈，五行相应，土壤丰饶之地。</Desc>
+	<TexPath>res/Sprs/scene_TemperateForest_plant/scene_zhuguoLV01</TexPath>
+	<ElementKind>Huo</ElementKind>
+	<Plant> 
+		<TexLing>
+			<GrowTex1>res/Sprs/scene_TemperateForest_plant/scene_zhuguoLV02</GrowTex1>
+			<HarvestTex0>res/Sprs/scene_TemperateForest_plant/scene_zhuguoLV03</HarvestTex0>
+			<HarvestTex1>res/Sprs/scene_TemperateForest_plant/scene_zhuguoLV04</HarvestTex1>
+			<HarvestTex2>res/Sprs/scene_TemperateForest_plant/scene_zhuguoLV05</HarvestTex2>
+		</TexLing>
+		<SnowRenderData>
+			<x>2.8</x>
+			<y>2.8</y>
+			<z>2</z>
+		</SnowRenderData>
+		
+		<BaseLingCost>0.0004</BaseLingCost>
+		<HarvestDays>25</HarvestDays>
+		<LingMin>0</LingMin>
+		<LingMax>500</LingMax>
+		<TempMin>-999</TempMin>
+		<TempMax>9999</TempMax>
+		<ElementRange>
+			<ElementKind>Huo</ElementKind>
+			<Min>1</Min>
+			<Max>2</Max>
+		</ElementRange>	
+		
+        <PlantSeed>Item_HuoEssence</PlantSeed>
+		<LingShaSpeed>-0.002</LingShaSpeed>
+		<LingZhiR>5</LingZhiR>
+		<JiaoGanModifierGT0>Modifier_LingZhi_GT0_Huo</JiaoGanModifierGT0>
+		<JiaoGanModifierLT0>Modifier_LingZhi_LT0_Huo</JiaoGanModifierLT0> 
+	</Plant>
+	
+	
+	<Heat>
+		<Value>200</Value>
+		<RoomValue>600</RoomValue>
+		<Radius>5</Radius>
+		<FailRadius>1</FailRadius>
+		<Failing>0.9</Failing>
+		<SkipSelf>1</SkipSelf>
+	</Heat>
+	
+	<Light>
+		<Value>50</Value>
+		<Failing>0.8</Failing>
+		<FailRadius>1</FailRadius>
+		<Radius>3</Radius>
+		<Color>FF8383FF</Color>
+	</Light>
+	
+	<Harvest>
+		<HarvestTag>
+			<li>Cut</li>
+			<li>StandCollection</li>
+		</HarvestTag>
+
+		<HarvestItems>
+			<li>
+				<ThingDef>Item_HuoEssence</ThingDef>
+				<Count>1</Count>
+				<Rate>1</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_HuoEssence</ThingDef>
+				<Count>1</Count>
+				<Rate>0.5</Rate>
+			</li>
+		</HarvestItems>
+		
+		<DropItems>
+			<li>
+				<ThingDef>Item_Wood</ThingDef>
+				<Count>1</Count>
+			</li>
+		</DropItems>  
+	</Harvest>
+</ThingDef>
+	
+<ThingDef Type="Plant" Name="LingZhi_Jin" Parent="LingZhiBase">
+	<ThingName>金灵根-琅琊神木</ThingName>
+	<Desc>五行神药琅琊果的植株，需要生长在灵气浓烈，五行相应，土壤丰饶之地。</Desc>
+	<TonglingHair>hairlangyaguo</TonglingHair>
+	<TexPath>res/Sprs/scene_TemperateForest_plant/scene_langyaguoLV01</TexPath>
+	<ElementKind>Jin</ElementKind>
+	<Light>
+		<Value>50</Value>
+		<Failing>0.8</Failing>
+		<FailRadius>1</FailRadius>
+		<Radius>3</Radius>
+		<Color>F0E168FF</Color>
+	</Light>
+	<Plant>
+		<TexLing>
+			<GrowTex1>res/Sprs/scene_TemperateForest_plant/scene_langyaguoLV02</GrowTex1>
+			<HarvestTex0>res/Sprs/scene_TemperateForest_plant/scene_langyaguoLV03</HarvestTex0>
+			<HarvestTex1>res/Sprs/scene_TemperateForest_plant/scene_langyaguoLV04</HarvestTex1>
+			<HarvestTex2>res/Sprs/scene_TemperateForest_plant/scene_langyaguoLV05</HarvestTex2>
+		</TexLing>
+		<SnowRenderData>
+			<x>2.8</x>
+			<y>3.8</y>
+			<z>2</z>
+		</SnowRenderData>
+		<BaseLingCost>0.0004</BaseLingCost>
+		<HarvestDays>90</HarvestDays>
+		<LingMin>0</LingMin>
+		<LingMax>500</LingMax>
+		<TempMin>-300</TempMin>
+		<TempMax>9920</TempMax>
+		<ElementRange>
+			<ElementKind>Jin</ElementKind>
+			<Min>1</Min>
+			<Max>2</Max>
+		</ElementRange>	
+
+        <PlantSeed>Item_JinEssence</PlantSeed>
+		<LingShaSpeed>-0.001</LingShaSpeed>
+		<LingZhiR>5</LingZhiR>
+		<JiaoGanModifierGT0>Modifier_LingZhi_GT0_Jin</JiaoGanModifierGT0>
+		<JiaoGanModifierLT0>Modifier_LingZhi_LT0_Jin</JiaoGanModifierLT0> 
+	</Plant>
+	
+	<Harvest>
+		<HarvestTag>
+			<li>Cut</li>
+			<li>StandCollection</li>
+		</HarvestTag>
+
+		<HarvestItems>
+			<li>
+				<ThingDef>Item_JinEssence</ThingDef>
+				<Count>4</Count>
+				<Rate>1</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_JinEssence</ThingDef>
+				<Count>1</Count>
+				<Rate>0.75</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_JinEssence</ThingDef>
+				<Count>1</Count>
+				<Rate>0.5</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_JinEssence</ThingDef>
+				<Count>2</Count>
+				<Rate>0.25</Rate>
+			</li>
+		</HarvestItems>
+		
+		<DropItems>
+			<li>
+				<ThingDef>Item_Wood</ThingDef>
+				<Count>1</Count>
+			</li>
+		</DropItems>  
+	</Harvest>
+	</ThingDef>
+	
+	<ThingDef Type="Plant" Name="LingZhi_Mu" Parent="LingZhiBase">
+	<ThingName>木灵根-木枯藤</ThingName>
+	<TonglingHair>hairmukuteng</TonglingHair>
+	<Desc>五行神药木枯藤的植株，需要生长在灵气浓烈，五行相应，土壤丰饶之地。</Desc>
+	
+	<TexPath>res/Sprs/scene_TemperateForest_plant/scene_mukutengLV01</TexPath>
+	<ElementKind>Mu</ElementKind>
+	<Light>
+		<Value>50</Value>
+		<Failing>0.8</Failing>
+		<FailRadius>1</FailRadius>
+		<Radius>3</Radius>
+		<Color>80FF56C6</Color>
+	</Light>
+	<Plant>
+		<TexLing>
+			<GrowTex1>res/Sprs/scene_TemperateForest_plant/scene_mukutengLV02</GrowTex1>
+			<HarvestTex0>res/Sprs/scene_TemperateForest_plant/scene_mukutengLV03</HarvestTex0>
+			<HarvestTex1>res/Sprs/scene_TemperateForest_plant/scene_mukutengLV04</HarvestTex1>
+			<HarvestTex2>res/Sprs/scene_TemperateForest_plant/scene_mukutengLV05</HarvestTex2>
+		</TexLing>
+		<SnowRenderData>
+			<x>3.1</x>
+			<y>4.0</y>
+			<z>1.5</z>
+		</SnowRenderData>
+		<BaseLingCost>0.0004</BaseLingCost>
+		<HarvestDays>60</HarvestDays>
+		<LingMin>0</LingMin>
+		<LingMax>500</LingMax>
+		<TempMin>-315</TempMin>
+		<TempMax>9935</TempMax>
+		<ElementRange>
+			<ElementKind>Mu</ElementKind>
+			<Min>1</Min>
+			<Max>2</Max>
+		</ElementRange>	
+
+        <PlantSeed>Item_MuEssence</PlantSeed>
+		<LingShaSpeed>0.0005</LingShaSpeed>
+		<LingZhiR>5</LingZhiR>
+		<JiaoGanModifierGT0>Modifier_LingZhi_GT0_Mu</JiaoGanModifierGT0>
+		<JiaoGanModifierLT0>Modifier_LingZhi_LT0_Mu</JiaoGanModifierLT0> 
+	</Plant>
+	
+	<Harvest>
+		<HarvestTag>
+			<li>Cut</li>
+			<li>StandCollection</li>
+		</HarvestTag>
+
+		<HarvestItems>
+			<li>
+				<ThingDef>Item_MuEssence</ThingDef>
+				<Count>3</Count>
+				<Rate>1</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_MuEssence</ThingDef>
+				<Count>1</Count>
+				<Rate>0.75</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_MuEssence</ThingDef>
+				<Count>1</Count>
+				<Rate>0.5</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_MuEssence</ThingDef>
+				<Count>1</Count>
+				<Rate>0.25</Rate>
+			</li>
+		</HarvestItems>
+		
+		<DropItems>
+			<li>
+				<ThingDef>Item_Wood</ThingDef>
+				<Count>1</Count>
+			</li>
+		</DropItems>  
+	</Harvest>
+	</ThingDef>
+	
+	
+	<ThingDef Type="Plant" Name="LingZhi_Shui" Parent="LingZhiBase">
+	<ThingName>水灵根-五色金莲</ThingName>
+	<Desc>五行神药五色金莲的植株，需要生长在灵气浓烈，五行相应，土壤丰饶的水中。</Desc>
+	<TonglingHair>hairwucailian</TonglingHair>
+	<TexPath>res/Sprs/scene_TemperateForest_plant/scene_wucailianLV02</TexPath>
+	<ElementKind>Shui</ElementKind>
+	<Light>
+		<Value>50</Value>
+		<Failing>0.8</Failing>
+		<FailRadius>1</FailRadius>
+		<Radius>3</Radius>
+		<Color>20B5FFC6</Color>
+	</Light>
+	<Plant>
+		<TexLing>
+			<GrowTex1>res/Sprs/scene_TemperateForest_plant/scene_wucailianLV02</GrowTex1>
+			<HarvestTex0>res/Sprs/scene_TemperateForest_plant/scene_wucailianLV03</HarvestTex0>
+			<HarvestTex1>res/Sprs/scene_TemperateForest_plant/scene_wucailianLV04</HarvestTex1>
+			<HarvestTex2>res/Sprs/scene_TemperateForest_plant/scene_wucailianLV05</HarvestTex2>
+		</TexLing>
+		<SnowRenderData>
+			<x>3.4</x>
+			<y>4.2</y>
+			<z>1</z>
+		</SnowRenderData>
+		<BaseLingCost>0.0004</BaseLingCost>
+		<HarvestDays>25</HarvestDays>
+		<LingMin>0</LingMin>
+		<LingMax>500</LingMax>
+		<TempMin>-300</TempMin>
+		<TempMax>9120</TempMax>
+		<ElementRange>
+			<ElementKind>Shui</ElementKind>
+			<Min>1</Min>
+			<Max>2</Max>
+		</ElementRange>	
+
+		<SowPlaceKind>ShallowWater</SowPlaceKind>
+		
+        <PlantSeed>Item_ShuiEssence</PlantSeed>
+		<LingShaSpeed>0.001</LingShaSpeed>
+		<LingZhiR>5</LingZhiR>
+		<JiaoGanModifierGT0>Modifier_LingZhi_GT0_Shui</JiaoGanModifierGT0>
+		<JiaoGanModifierLT0>Modifier_LingZhi_LT0_Shui</JiaoGanModifierLT0> 
+	</Plant>
+	
+	<Harvest>
+		<HarvestTag>
+			<li>Cut</li>
+			<li>StandCollection</li>
+		</HarvestTag>
+
+		<HarvestItems>
+			<li>
+				<ThingDef>Item_ShuiEssence</ThingDef>
+				<Count>1</Count>
+				<Rate>1</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_ShuiEssence</ThingDef>
+				<Count>1</Count>
+				<Rate>0.75</Rate>
+			</li>
+		</HarvestItems>
+		
+		<DropItems>
+			<li>
+				<ThingDef>Item_Wood</ThingDef>
+				<Count>1</Count>
+			</li>
+		</DropItems>  
+	</Harvest>
+	</ThingDef>
+	
+	<ThingDef Type="Plant" Name="LingZhi_Tu" Parent="LingZhiBase">
+	<ThingName>土灵根-赭黄精</ThingName>
+	<Desc>五行神药赭黄精的植株，需要生长在灵气浓烈，五行相应，土壤丰饶之地。</Desc>
+	<TonglingHair>hairhuangjing</TonglingHair>
+	<TexPath>res/Sprs/scene_TemperateForest_plant/scene_hehuang jingLV01</TexPath>
+	<ElementKind>Tu</ElementKind>
+	<Light>
+		<Value>50</Value>
+		<Failing>0.8</Failing>
+		<FailRadius>1</FailRadius>
+		<Radius>3</Radius>
+		<Color>9E9E9EC6</Color>
+	</Light>
+	<Plant>
+		<TexLing>
+			<GrowTex1>res/Sprs/scene_TemperateForest_plant/scene_hehuang jingLV02</GrowTex1>
+			<HarvestTex0>res/Sprs/scene_TemperateForest_plant/scene_hehuang jingLV03</HarvestTex0>
+			<HarvestTex1>res/Sprs/scene_TemperateForest_plant/scene_hehuang jingLV04</HarvestTex1>
+			<HarvestTex2>res/Sprs/scene_TemperateForest_plant/scene_hehuang jingLV05</HarvestTex2>
+		</TexLing>
+		<SnowRenderData>
+			<x>3.2</x>
+			<y>4.1</y>
+			<z>2</z>
+		</SnowRenderData>
+		<BaseLingCost>0.0004</BaseLingCost>
+		<HarvestDays>85</HarvestDays>
+		<LingMin>0</LingMin>
+		<LingMax>500</LingMax>
+		<TempMin>-300</TempMin>
+		<TempMax>9999</TempMax>
+		<ElementRange>
+			<ElementKind>Tu</ElementKind>
+			<Min>1</Min>
+			<Max>2</Max>
+		</ElementRange>	
+
+        <PlantSeed>Item_TuEssence</PlantSeed>
+		<LingShaSpeed>0</LingShaSpeed>
+		<LingZhiR>5</LingZhiR>
+		<JiaoGanModifierGT0>Modifier_LingZhi_GT0_Tu</JiaoGanModifierGT0>
+		<JiaoGanModifierLT0>Modifier_LingZhi_LT0_Tu</JiaoGanModifierLT0> 
+	</Plant>
+	
+	<Harvest>
+		<HarvestTag>
+			<li>Cut</li>
+			<li>StandCollection</li>
+		</HarvestTag>
+
+		<HarvestItems>
+			<li>
+				<ThingDef>Item_TuEssence</ThingDef>
+				<Count>1</Count>
+				<Rate>1</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_TuEssence</ThingDef>
+				<Count>1</Count>
+				<Rate>0.75</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_TuEssence</ThingDef>
+				<Count>1</Count>
+				<Rate>0.5</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_TuEssence</ThingDef>
+				<Count>1</Count>
+				<Rate>0.5</Rate>
+			</li>
+		</HarvestItems>
+		
+		<DropItems>
+			<li>
+				<ThingDef>Item_Wood</ThingDef>
+				<Count>1</Count>
+			</li>
+		</DropItems>  
+	</Harvest>
+	</ThingDef>
+</List></ThingDefs>

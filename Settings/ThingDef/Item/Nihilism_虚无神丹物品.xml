@@ -1,0 +1,175 @@
+<ThingDefs><List>
+
+	<ThingDef Type="Item" Name="虚无神丹" Parent="DanBase">
+		<MaxStack>99999999</MaxStack>
+		<ThingName>虚无神丹</ThingName>
+		<TexPath>res\Sprs\object\object_DAdanyao01</TexPath>
+		<Desc>虚无灭生符箓法中的逆天神丹，吃完之后将获得逆天神力，但只可服用一枚，多服无用。</Desc>	
+		<Rate>1</Rate>
+		<Beauty>100</Beauty>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+			<Prices>
+				<TalkType>1</TalkType>
+				<BaseCount>1</BaseCount>
+				<li PriceTag="School">
+					<BuyPrice Value="1" FriendPoint="0"/>
+					<SalePrice Value="2500000" />
+				</li>
+				<li PriceTag="Trade">
+					<BuyPrice Value="1" />
+					<SalePrice Value="2500000" />
+				</li>
+				<li PriceTag="Auction">
+					<BuyPrice Value="1" />
+					<SalePrice Value="2500000" />
+				</li>
+			</Prices>
+			<NotRandom>1</NotRandom>
+			<PhysicalLables>
+			</PhysicalLables>
+			<Equip>
+				<Modifier>虚无痛苦记忆</Modifier>
+			</Equip>
+			<Food>
+				<PracticeNutrition>1000</PracticeNutrition>
+			</Food>	
+			<Elixir>
+				<Ling>1</Ling>
+				<Modifier>虚无神丹</Modifier>
+				<GodSoulCount>64</GodSoulCount>
+				<TreeExp>100000000</TreeExp>
+				<ZhuJi>25000</ZhuJi>
+				<Fesistance>0</Fesistance>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>10</WorkToMake>
+				<CostItems>
+					<Item name = "Item_LingStone" count = "1"/>
+				</CostItems>
+			</BeMade> 
+			<DevourDatas>
+				<!--金精-->
+				<li Name="Item_BodyPractice_Jin" Count="99" Rate="1"/>
+				<!--木精-->
+				<li Name="Item_BodyPractice_Mu" Count="99" Rate="1"/>
+				<!--水精-->
+				<li Name="Item_BodyPractice_Shui" Count="99" Rate="1"/>
+				<!--火精-->
+				<li Name="Item_BodyPractice_Huo" Count="99" Rate="1"/>
+				<!--土精-->
+				<li Name="Item_BodyPractice_Tu" Count="99" Rate="1"/>
+
+
+				<!--生机精华-->
+				<li Name="Item_BodyPractice_ShengMingLv1" Count="99" Rate="1"/>
+				<!--生命本源-->
+				<li Name="Item_BodyPractice_ShengMingLv2" Count="99" Rate="1"/>
+				<!--造化命元-->
+				<li Name="Item_BodyPractice_ShengMingLv3" Count="99" Rate="1"/>
+				<!--死灵之息-->
+				<li Name="Item_BodyPractice_SiWang" Count="99" Rate="1"/>
+				<!--污秽之精华-->
+				<li Name="Item_BodyPractice_WuHui" Count="99" Rate="1"/>
+
+				<!--无形之精-->
+				<li Name="Item_BodyPractice_WuXing" Count="99" Rate="1"/>
+
+				<!--妖兽精华-->
+				<!--古兽骨粉-->
+				<li Name="Item_BodyPractice_GuShouGuFen" Count="99" Rate="1"/>
+				<!--古兽精血-->
+				<li Name="Item_BodyPractice_GuShouJingXue" Count="99" Rate="1"/>
+				<!--大妖元精-->
+				<li Name="Item_BodyPractice_DaYaoYuanJing" Count="99" Rate="1"/>
+				<!--蛟龙元精-->
+				<li Name="Item_BodyPractice_JiaoLongYuanJing" Count="99" Rate="1"/>
+				<!--凶凤元精-->
+				<li Name="Item_BodyPractice_XiongFengYuanJing" Count="99" Rate="1"/>
+				<!--烛龙元精-->
+				<li Name="Item_BodyPractice_ZhuLongYuanJing" Count="99" Rate="1"/>
+
+				<!--先天金精-->
+				<li Name="Item_BodyPractice_EXJin" Count="99" Rate="1"/>
+				<!--先天木精-->
+				<li Name="Item_BodyPractice_EXMu" Count="99" Rate="1"/>
+				<!--先天水精-->
+				<li Name="Item_BodyPractice_EXShui" Count="99" Rate="1"/>
+				<!--先天火精-->
+				<li Name="Item_BodyPractice_EXHuo" Count="99" Rate="1"/>
+				<!--先天土精-->
+				<li Name="Item_BodyPractice_EXTu" Count="99" Rate="1"/>
+				<!--风水灵机-->
+				<li Name="Item_BodyPractice_FengShuiLing" Count="99" Rate="1"/>
+				<!--风水煞力-->
+				<li Name="Item_BodyPractice_FengShuiSha" Count="99" Rate="1"/>
+				<!--萌发之精华-->
+				<li Name="Item_BodyPractice_Chun" Count="99" Rate="1"/>
+				<!--盛放之精华-->
+				<li Name="Item_BodyPractice_Xia" Count="99" Rate="1"/>
+				<!--衰亡之精华-->
+				<li Name="Item_BodyPractice_Qiu" Count="99" Rate="1"/>
+				<!--归藏之精华-->
+				<li Name="Item_BodyPractice_Dong" Count="99" Rate="1"/>
+				<!--永寂之精髓-->
+				<li Name="Item_BodyPractice_YongYe" Count="99" Rate="1"/>
+
+				
+				<!--劫灭精华-->
+				<li Name="Item_BodyPractice_JieMie" Count="99" Rate="1"/>
+				<!--太虚精华-->
+				<li Name="Item_BodyPractice_TaiXu" Count="99" Rate="1"/>
+				<!--玄天紫气-->
+				<li Name="Item_BodyPractice_XuanTian" Count="99" Rate="1"/>
+				<!--九阳真华-->
+				<li Name="Item_BodyPractice_JiuYang" Count="99" Rate="1"/>
+				<!--玄月真精-->
+				<li Name="Item_BodyPractice_XuanYue" Count="99" Rate="1"/>
+				<!--太阳精华-->
+				<li Name="Item_BodyPractice_TaiYang" Count="99" Rate="1"/>
+				<!--太阴精华-->
+				<li Name="Item_BodyPractice_TaiYin" Count="99" Rate="1"/>
+				<!--仙髓-->
+				<li Name="Item_BodyPractice_XianSui" Count="99" Rate="1"/>
+				<!--神髓-->
+				<li Name="Item_BodyPractice_ShenSui" Count="99" Rate="1"/>
+
+				<!--吃奇观核心-->
+				<!--宇宙之精华-->
+				<li Name="Item_BodyPractice_BaBao" Count="99" Rate="1"/>
+				<!--天地开辟之精华-->
+				<li Name="Item_BodyPractice_WanDao" Count="99" Rate="1"/>
+				<!--阴阳之精华-->
+				<li Name="Item_BodyPractice_QiQing" Count="99" Rate="1"/>
+				<!--时空衍生之精华-->
+				<li Name="Item_BodyPractice_ZhouTian" Count="99" Rate="1"/>
+				<!--始终之精华-->
+				<li Name="Item_BodyPractice_XuanYang" Count="99" Rate="1"/>
+				<!--生灭之精华-->
+				<li Name="Item_BodyPractice_Jian" Count="99" Rate="1"/>
+				<!--万灵生发之精华-->
+				<li Name="Item_BodyPractice_LingYu" Count="99" Rate="1"/>
+				<!--时空尽衰之精华-->
+				<li Name="Item_BodyPractice_WanGu" Count="99" Rate="1"/>
+				<!--天地归寂之精华-->
+				<li Name="Item_BodyPractice_XuanCi" Count="99" Rate="1"/>
+				<!--万物陨灭之精华-->
+				<li Name="Item_BodyPractice_QiSha" Count="99" Rate="1"/>
+				<!--造化之精华-->
+				<li Name="Item_BodyPractice_XuanYin" Count="99" Rate="1"/>
+				<!--宇宙之精华-->
+				<li Name="Item_BodyPractice_BaBao" Count="99" Rate="1"/>
+				<!--宇宙之精华-->
+				<li Name="Item_BodyPractice_BaBao" Count="99" Rate="1"/>
+				<!--宇宙之精华-->
+				<li Name="Item_BodyPractice_BaBao" Count="99" Rate="1"/>
+
+			</DevourDatas>
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>0</Value>   
+		</Element>
+	</ThingDef>
+
+</List></ThingDefs>

@@ -1,0 +1,91 @@
+<Properties><List>
+	<!--NPC灵气最大值-->
+	<Property Name="NpcLingMaxValue">
+		<DisplayName>灵气最大值</DisplayName>
+		<DisplayValue>{0:N2}</DisplayValue>
+		<Desc></Desc>
+		<ShowInUI>1</ShowInUI>	
+		<GenerateRandom>0</GenerateRandom>	
+		
+		<BaseValue>500</BaseValue>
+		<MinValue>0</MinValue> 
+		<MaxValue>999999999999999999999999999</MaxValue> 
+		<PracticeStage Base="1" Addion="0"/>
+		<Functions>
+			<li Name="Meridian" Weight="1"/>
+		</Functions>
+		<FiveBase>
+			<li Name="Perception" Weight="0.1" Base="0.6" Addion="0.08"/>
+			<li Name="Physique" Weight="0.25" Base="0.4" Addion="0.12"/>
+			<li Name="Intelligence" Weight="0.25" Base="0.4" Addion="0.12"/>
+		</FiveBase>
+		<Skills>
+			<li Name="Qi" Weight="0.4" Base="0.4" Addion="0.06"/>
+		</Skills>
+	</Property>
+	
+	
+	<Property Name="MaxAge">
+		<DisplayName>寿元</DisplayName>
+		<DisplayValue>{0}年</DisplayValue>
+		<Desc>人物的可以活到的最高年龄。</Desc>
+		<ShowInUI>0</ShowInUI>	
+		<GenerateRandom>0</GenerateRandom>
+		
+		<MinValue>-999</MinValue> 
+		<MaxValue>999999999999</MaxValue>
+		<BaseValueS>RaceMaxAge</BaseValueS>
+	</Property>
+	
+
+	<Property Name="ComfyTMin">
+		<DisplayName>最低舒适温度</DisplayName>
+		<DisplayValue>{0}℃</DisplayValue>
+		<Desc>人物感到舒适的最低温度。</Desc>
+		<ShowInUI>1</ShowInUI>	
+		<GenerateRandom>1</GenerateRandom>
+		
+		<MinValue>-273</MinValue> 
+		<MaxValue>99999</MaxValue>
+		<BaseValueS>RaceComfyTMin</BaseValueS>
+	</Property>	
+
+	<Property Name="ComfyTMax">
+		<DisplayName>最高舒适温度</DisplayName>
+		<DisplayValue>{0}℃</DisplayValue>
+		<Desc>人物感到舒适的最高温度。</Desc>
+		<ShowInUI>1</ShowInUI>	
+		<GenerateRandom>1</GenerateRandom>
+		
+		<MinValue>-273</MinValue> 
+		<MaxValue>99999</MaxValue>
+		<BaseValueS>RaceComfyTMax</BaseValueS>
+	</Property>	
+	
+	<Property Name="ToleranceTMin">
+		<DisplayName>最低极限温度</DisplayName>
+		<DisplayValue>{0}℃</DisplayValue>
+		<Desc>不影响人物健康的最低温度。</Desc>
+		<ShowInUI>1</ShowInUI>	
+		<GenerateRandom>1</GenerateRandom>
+		
+		<MinValue>-273</MinValue> 
+		<MaxValue>99999</MaxValue>
+		<BaseValueS>RaceToleranceTMin</BaseValueS>
+	</Property>	
+	
+	<Property Name="ToleranceTMax">
+		<DisplayName>最高极限温度</DisplayName>
+		<DisplayValue>{0}℃</DisplayValue>
+		<Desc>不影响人物健康的最高温度。</Desc>
+		<ShowInUI>1</ShowInUI>	
+		<GenerateRandom>1</GenerateRandom>
+		
+		<MinValue>-273</MinValue> 
+		<MaxValue>99999</MaxValue>
+		<BaseValueS>RaceToleranceTMax</BaseValueS>
+	</Property>	
+	
+
+
+</List></Properties>

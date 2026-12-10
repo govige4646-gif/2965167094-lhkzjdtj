@@ -1,0 +1,60 @@
+﻿<Stories><List>	
+
+	<Story Name="Business_Nihilism_Base1"  Parent="BaseFillingStory">
+		<DisplayName>采购聚灵物</DisplayName>
+		<Desc>[NAME]看到有着极强的聚灵之物，打算采购一些带回宗门,然而殿中人表示此些物资在神殿之中国为俗物，可以直接赠送给[NAME]。</Desc>
+		<Selections>
+			<li>
+				<Display>带走金属性聚灵物</Display>
+				<OKResult><![CDATA[
+				me:DropAwardItem("Item_LingOriginalJin", 1);
+				]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>带走木属性聚灵物</Display>
+				<OKResult><![CDATA[
+				me:DropAwardItem("Item_LingOriginalMu", 1);
+				]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>带走水属性聚灵物</Display>
+				<OKResult><![CDATA[
+				me:DropAwardItem("Item_LingOriginalShui", 1);
+				]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>带走火属性聚灵物</Display>
+				<OKResult><![CDATA[
+				me:DropAwardItem("Item_LingOriginalHuo", 1);
+				]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>带走土属性聚灵物</Display>
+				<OKResult><![CDATA[
+				me:DropAwardItem("Item_LingOriginalTu", 1);
+				]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>带走无属性聚灵物</Display>
+				<OKResult><![CDATA[
+				me:DropAwardItem("Item_LingOriginalWu", 1);
+				]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>返回</Display>
+				<OKResult><![CDATA[
+				me:AddMsg("[NAME]谢绝了他们的好意，返回了神殿的中央大道上。");
+				me:TriggerStory("City_Nihilism_Base2");
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+</List></Stories>

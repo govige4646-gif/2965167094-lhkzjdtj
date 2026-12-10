@@ -1,0 +1,70 @@
+<ThingDefs><List>
+	
+	<ThingDef Type="Item" Name="Item_MiBao_GS" Parent="MiBaoBase">
+	<ThingName>古神钉</ThingName>
+	<TexPath>res\Sprs\object_zhengfatianxia\object_PTdingzi01</TexPath>	
+	<FabaoTexPath>res\Sprs\object_zhengfatianxia\object_MBdingzi01</FabaoTexPath>
+	<Desc>古之秘宝，威能极其恐怖。但需神邪仙念四四十六缕，配同数狼尖牙，配合千方灵石方能炼成。</Desc>
+	<ElementKind>None</ElementKind>
+	<Item Kind="Equipment">
+		<PhysicalLables>
+			<li>GreatThing_Attack_TianLang</li>
+		</PhysicalLables>
+		<BeMade>
+			<CostItems>
+				<Item name = "Item_XianDaoShenNian" count = "16"/>
+				<Item name = "Item_XianDaoXieNian" count = "16"/>
+				<Item name = "Item_Yao_WolfAtk" count = "16"/>
+				<Item name = "Item_LingStone" count = "1000"/>
+			</CostItems>
+		</BeMade> 
+		<Fabao>
+		    <ActiveCondition>
+			    <Condition eventid = "Other" des = "可激活" needcount = "0"/>
+			</ActiveCondition>
+			<SpecialAbility>
+			     <Ability Kind="HitCountAddMirror" nParam1="1" nParam2="16" fParam1="16" Desc="每攻击1次，产生16道虚无分形，持续16秒。"/>
+			</SpecialAbility>
+		</Fabao>
+		<UseLua>GameMain:GetMod('_FabaoHelper'):FeedSelf()</UseLua>
+	</Item>
+	<Element>
+		<Kind>None</Kind>
+	</Element>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="Item_MiBao_Nihilism" Parent="MiBaoBase">
+	<ThingName>虚无古神钉</ThingName>
+	<TexPath>res\Sprs\object_zhengfatianxia\object_PTdingzi01</TexPath>	
+	<FabaoTexPath>res\Sprs\object_zhengfatianxia\object_MBdingzi01</FabaoTexPath>
+	<Desc>虚无古神所传秘宝，一击而化百数，威能极其恐怖。但需神邪仙念九九八十一缕，配同数狼尖牙，配合百万灵石方能炼成。</Desc>
+	<ElementKind>None</ElementKind>
+	<Item Kind="Equipment">
+		<PhysicalLables>
+			<li>GreatThing_Attack_TianLang</li>
+		</PhysicalLables>
+		<BeMade>
+			<CostItems>
+				<Item name = "Item_XianDaoShenNian" count = "81"/>
+				<Item name = "Item_XianDaoXieNian" count = "81"/>
+				<Item name = "Item_Yao_WolfAtk" count = "81"/>
+				<Item name = "Item_LingStone" count = "1000000"/>
+			</CostItems>
+		</BeMade> 
+		<Fabao>
+		    <ActiveCondition>
+			    <Condition eventid = "Other" des = "可激活" needcount = "0"/>
+			</ActiveCondition>
+			<SpecialAbility>
+			     <Ability Kind="HitCountAddMirror" nParam1="1" nParam2="81" fParam1="81" Desc="每攻击1次，产生81道虚无分形，持续8100秒。"/>
+			</SpecialAbility>
+		</Fabao>
+		<UseLua>GameMain:GetMod('_FabaoHelper'):FeedSelf()</UseLua>
+	</Item>
+	<Element>
+		<Kind>None</Kind>
+	</Element>
+	</ThingDef>
+
+	
+</List></ThingDefs>

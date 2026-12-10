@@ -1,0 +1,171 @@
+﻿<Esotericas><List>
+
+	<Esoterica Name="God2_Dan">
+		<DisplayName>天道神丹</DisplayName>
+		<Hide>1</Hide>
+		<StarLevel>2</StarLevel>
+		<Difficulty>10</Difficulty>
+		<GLevel>God2</GLevel>
+		<Desc>既度天劫，洞彻天道。如炼丹造诣登峰造极，即可领悟窃天道炼制神丹之术。</Desc>
+		<Element>None</Element>
+		<Type>Dan</Type>
+		<EffectDesc>[size=10][color=#D06508]习得 丹方：\n天道神丹[/color][/size]</EffectDesc>
+		<Dans>
+			<li>Dan_TreeEXP</li>
+		</Dans>
+	</Esoterica> 
+		
+	<Esoterica Name="Gong14_Esoterica_1">
+		<DisplayName>总决式·一阶</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<Hide>1</Hide>
+		<StarLevel>0</StarLevel>
+		<Difficulty>3</Difficulty>
+		<Desc>有种种变化，用以体演总诀，共有三百六十种变化。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]提高法宝回灵倍率[/color][/size]</EffectDesc>
+		<Modifier>Gong14_Esoterica_2</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="Gong14_Esoterica_2">
+		<DisplayName>平剑式</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<Hide>1</Hide>
+		<StarLevel>1</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc>平剑行云水。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>Fabao</Type>
+		<EffectDesc>[size=10][color=#D06508]小幅提高法宝威力\n小幅提高法宝速度\n小幅提高法宝转向速度[/color][/size]</EffectDesc>
+		<Modifier>Gong14_Esoterica_6</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="Gong14_Esoterica_3">
+		<DisplayName>荡剑式</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<Hide>1</Hide>
+		<StarLevel>1</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc>荡剑水波涛。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>Fabao</Type>
+		<EffectDesc>[size=10][color=#D06508]小幅提高法宝威力\n小幅提高法宝速度\n小幅提高法宝转向速度[/color][/size]</EffectDesc>
+		<Modifier>Gong14_Esoterica_6</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="Gong14_Esoterica_4">
+		<DisplayName>撩剑式</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<Hide>1</Hide>
+		<StarLevel>1</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc>撩剑花满天。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>Fabao</Type>
+		<EffectDesc>[size=10][color=#D06508]小幅提高法宝威力\n小幅提高法宝速度\n小幅提高法宝转向速度[/color][/size]</EffectDesc>
+		<Modifier>Gong14_Esoterica_6</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="Gong14_Esoterica_5">
+		<DisplayName>落剑式</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<Hide>1</Hide>
+		<StarLevel>1</StarLevel>
+		<Difficulty>7</Difficulty>
+		<Desc>落剑九天星。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>Fabao</Type>
+		<EffectDesc>[size=10][color=#D06508]中幅提高法宝威力\n中幅提高法宝击退距离\n中幅提高法宝抗击退能力[/color][/size]</EffectDesc>
+		<Modifier>Gong14_Esoterica_7</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="Gong14_Esoterica_6">
+		<DisplayName>沉剑式</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<Hide>1</Hide>
+		<StarLevel>1</StarLevel>
+		<Difficulty>7</Difficulty>
+		<Desc>沉剑山河震。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>Fabao</Type>
+		<EffectDesc>[size=10][color=#D06508]中幅提高法宝威力\n中幅提高法宝击退距离\n中幅提高法宝抗击退能力[/color][/size]</EffectDesc>
+		<Modifier>Gong14_Esoterica_7</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="Gong14_Esoterica_7">
+		<DisplayName>堕剑式</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<Hide>1</Hide>
+		<StarLevel>1</StarLevel>
+		<Difficulty>7</Difficulty>
+		<Desc>堕剑天地崩。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>Fabao</Type>
+		<EffectDesc>[size=10][color=#D06508]中幅提高法宝威力\n中幅提高法宝击退距离\n中幅提高法宝抗击退能力[/color][/size]</EffectDesc>
+		<Modifier>Gong14_Esoterica_7</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="Gong14_Esoterica_8">
+		<DisplayName>破剑式</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<Hide>1</Hide>
+		<StarLevel>2</StarLevel>
+		<Difficulty>9</Difficulty>
+		<Desc>破剑万法空。</Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>Fabao</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高法宝威力\n领悟御剑真意，突破御剑技能极限1级[/color][/size]</EffectDesc>
+		<Modifier>Gong14_Esoterica_8</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="Gong14_Esoterica_9">
+		<DisplayName>离剑式</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<Hide>1</Hide>
+		<StarLevel>2</StarLevel>
+		<Difficulty>9</Difficulty>
+		<Desc>离剑分光影。</Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>Fabao</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高法宝威力\n领悟御剑真意，突破御剑技能极限1级[/color][/size]</EffectDesc>
+		<Modifier>Gong14_Esoterica_8</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="Gong14_Esoterica_10">
+		<DisplayName>乱剑式</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<Hide>1</Hide>
+		<StarLevel>2</StarLevel>
+		<Difficulty>9</Difficulty>
+		<Desc>乱剑碎千光。</Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>Fabao</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高法宝威力\n领悟御剑真意，突破御剑技能极限1级[/color][/size]</EffectDesc>
+		<Modifier>Gong14_Esoterica_8</Modifier>
+	</Esoterica>
+
+        <Esoterica Name="Gong14_Esoterica_11">
+		<DisplayName>万法归流</DisplayName>
+		<Icon>res/Sprs/ui/icon_zhandoufashu</Icon>
+		<Hide>1</Hide>
+		<StarLevel>2</StarLevel>
+		<Difficulty>11</Difficulty>
+		<Desc>引天地之灵气,归万法之流源。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]巨幅提高法术威力\n巨幅提高灵气恢复速度[/color][/size]</EffectDesc>
+		<Modifier>Gong14_Esoterica_5</Modifier>
+	</Esoterica>
+</List></Esotericas>

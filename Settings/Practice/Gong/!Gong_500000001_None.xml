@@ -1,0 +1,114 @@
+﻿<Gongs><List>
+	<Gong Name="Gong_500000001_None">
+		<DisplayName>独孤九剑</DisplayName>
+		<Desc>剑魔独孤求败所创的至高剑决,此功法主攻伐与破势,只攻不守----要旨在于「悟性」!入门及其艰难,但大成后可以身化剑,以剑证道。然而奇怪的是，就这样杀伐决绝的功法之中，竟然有一门夺灵之术，实乃……</Desc>
+		<SelectDesc>此功法讲究一个悟字，以无招胜有招著称，然而结丹时需频繁历练领悟无痕之剑意方能成功。是否要选择修习此功法？</SelectDesc>
+		<FiveBaseNeed>9, 3, 5, 9, 7</FiveBaseNeed>
+		<SkillSetName></SkillSetName>
+		<ElementKind>None</ElementKind>
+		<Skill> <!--chumo jiangdao guanding ciqi kaiguang cuiti bihu-->
+			<li>chumo</li>
+			<li>ciqi</li>
+			<li>jiangdao</li>
+		</Skill>
+		<Hide>1</Hide>
+		<Stages>
+			<Stage Name="Stage1" Level="3">
+				<DisplayName>利剑</DisplayName>
+				<Desc>此乃九剑第一重境界。心中有招，能将剑招发挥到极致，依靠超前的意识反应，发现对手的破绽并击败对手。</Desc>
+				<Value>8000</Value>
+				<Necks>
+					<Neck Location="1" Kind="Explore">
+						<DisplayName>灵犀</DisplayName>
+						<Desc>心有灵犀，剑招极致。</Desc>
+						<ExploreValue>1</ExploreValue>
+						<AddModifier>Gong_Qi</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			<Stage Name="Stage2" Level="6">
+				<DisplayName>软剑</DisplayName>
+				<Desc>此乃九剑第二重境界。在剑招发挥到极致的基础上，在追求变化的极致，做到随心而变， “变换”无常。</Desc>
+				<Value>68000</Value>
+				<Necks>
+					<Neck Location="0.9" Kind="Explore">
+						<DisplayName>无常</DisplayName>
+						<Desc>剑技无常，变换莫测。</Desc>
+						<ExploreValue>2</ExploreValue>
+					</Neck>
+					<Neck Location="1" Kind="Gold">
+						<DisplayName>无意</DisplayName>
+						<Desc>剑意无痕，轻灵无迹。</Desc>
+						<AddModifier>Gong_Gold</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>	
+			
+			<Stage Name="Stage3" Level="9">
+				<DisplayName>重剑</DisplayName>
+				<Desc>此乃九剑第三重境界。舍去了剑的招式，凭借自身强劲的功力，做到以最简单、最刚猛、最霸道强悍的方式击败对手。</Desc>
+				<Value>150000</Value>
+				<Necks>
+					<Neck Location="0.95" Kind="Chance">
+						<DisplayName>大巧</DisplayName>
+						<Desc>[color=#D06508]此瓶颈需反复磨砺自身内力，让内力充实沉稳方能突破成功。[/color]</Desc>
+						<CostTime>10</CostTime>
+						<SuccessChange>Charisma_1_1_10</SuccessChange>
+						<FailedChangeAdd>Charisma_1_1_10</FailedChangeAdd>
+					</Neck>
+					<Neck Location="1" Kind="Explore">
+						<DisplayName>不工</DisplayName>
+						<Desc>劲力刚猛，势如沉山。</Desc>
+						<ExploreValue>3</ExploreValue>
+						<AddModifier>Gong_Thunder1</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			<Stage Name="Stage4" Level="10">
+				<DisplayName>木剑</DisplayName>
+				<Desc>此乃九剑第四重境界。在重剑的基础上，将内力提升到巅峰的极致。草木皆可为剑，剑风可劈山岳断巨浪。</Desc>
+				<Value>2550000</Value>
+				<Necks>
+					
+					<Neck Location="0.95" Kind="Chance">
+						<DisplayName>七星</DisplayName>
+						<Desc>[color=#D06508]此瓶颈需将内力提升至犹如七星耀世般凝实方能突破。[/color]</Desc>
+						<CostTime>10</CostTime>
+						<SuccessChange>Charisma_1_1_10</SuccessChange>
+						<FailedChangeAdd>Charisma_1_1_10</FailedChangeAdd>
+					</Neck>
+					<Neck Location="1" Kind="Explore">
+						<DisplayName>流火</DisplayName>
+						<Desc>内力之极至,犹如辉月流火般充盈凝实。</Desc>
+						<ExploreValue>4</ExploreValue>
+						<AddModifier>Gong_Thunder2</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			<Stage Name="Stage5" Level="12">
+				<DisplayName>无剑</DisplayName>
+				<Desc>此乃九剑的最终境界。"剑"至极致，返璞归真。无招无式，无敌无我。</Desc>
+				<Value>4500000</Value>
+				<Necks>
+					
+					<Neck Location="0.9" Kind="Chance">
+						<DisplayName>无招</DisplayName>
+						<Desc>[color=#D06508]\n此瓶颈很难突破，且无经验加成。[/color]</Desc>
+						<CostTime>10</CostTime>
+						<SuccessChange>0.1</SuccessChange>
+					</Neck>
+					<Neck Location="1" Kind="God">
+						<DisplayName>无我</DisplayName>
+						<Desc>天人合一，无敌无我。</Desc>
+						<ThunderValue>580000</ThunderValue>
+						<NeckCountdown>60000000</NeckCountdown>
+						<AddModifier>Gong_Thunder3</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+		</Stages>
+	</Gong>
+</List></Gongs>

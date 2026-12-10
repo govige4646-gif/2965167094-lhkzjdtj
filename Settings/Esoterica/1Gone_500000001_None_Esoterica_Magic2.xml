@@ -1,0 +1,19 @@
+﻿<Esotericas><List>
+	
+	<Esoterica Name="FightSkillEsoterica_Gong14_1">
+		<DisplayName>九剑归一</DisplayName>
+		<Icon>res/Sprs/ui/icon_shufa</Icon>
+		<Hide>1</Hide>
+		<StarLevel>2</StarLevel>
+		<Difficulty>11</Difficulty>
+		<Desc>分光化影，九九归一。对所有敌对目标造成巨量伤害。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]习得秘术：九剑归一[/color][/size]</EffectDesc>
+		<Skills>
+			<li>DamageSkill_Gong14_1</li>
+		</Skills>
+	</Esoterica> 
+	
+</List></Esotericas>

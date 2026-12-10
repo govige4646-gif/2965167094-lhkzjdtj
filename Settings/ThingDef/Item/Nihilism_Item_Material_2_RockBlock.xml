@@ -1,0 +1,281 @@
+﻿<ThingDefs><List>
+
+	<ThingDef Type="Item" Name="Item_LingOriginalJin" Parent="RockBlockBase">
+	<TexPath>Spr\ChaoJin.png</TexPath>
+	<ThingName>超灵源·金</ThingName>	
+	<Desc>沟通天地间金属性灵源的通道，向四周散发着强烈的金属性气息，附带超强聚灵效果</Desc>
+	<Rate>12</Rate>
+	<Beauty>25</Beauty>
+	<ElementKind>Jin</ElementKind>
+	<Item Lable="LingStone">
+		<PhysicalLables>
+			<li>Heavy1</li>
+			<li>Hard2</li>
+			<li>GreatThing_Ling</li>
+		</PhysicalLables>
+		<BeMade>
+			<WorkToMake>200</WorkToMake>
+			<CostItems>
+				<Item name = "Item_LingStone" count = "1"/>
+			</CostItems>
+		</BeMade> 
+	</Item>
+	<Ling>
+		<AddionLing>500</AddionLing>
+		<AddionRadius>5</AddionRadius>
+		<AddionFailing>0.4</AddionFailing>
+		<AddionFailRadius>5</AddionFailRadius>
+		
+		<Attenuation>0.1</Attenuation>
+		<Absorption>0.8</Absorption>
+		<Accommodate>50000</Accommodate>
+		<LingSource>50000</LingSource>
+	</Ling>
+	<Element>
+		<Kind>Jin</Kind>
+		<Value>20</Value>         
+		<Radius>900</Radius>
+		<Failing>0.6</Failing>
+		<FailRadius>1</FailRadius>
+	</Element>
+	<Light>
+		<Value>100</Value>
+		<Failing>0.6</Failing>
+		<FailRadius>1</FailRadius>
+		<Radius>3</Radius>
+		<Color>0082ACFF</Color>
+	</Light>
+	</ThingDef>
+		
+	<ThingDef Type="Item" Name="Item_LingOriginalMu" Parent="RockBlockBase">
+	<TexPath>Spr\ChaoMu.png</TexPath>
+	<ThingName>超灵源·木</ThingName>	
+	<Desc>沟通天地间木属性灵源的通道，向四周散发着强烈的木属性气息，附带超强聚灵效果</Desc>
+	<Rate>12</Rate>
+	<Beauty>25</Beauty>
+	<ElementKind>Mu</ElementKind>
+	<Item Lable="LingStone">
+		<PhysicalLables>
+			<li>Heavy1</li>
+			<li>Hard2</li>
+			<li>GreatThing_Ling</li>
+		</PhysicalLables>
+		<BeMade>
+			<WorkToMake>200</WorkToMake>
+			<CostItems>
+				<Item name = "Item_LingStone" count = "1"/>
+			</CostItems>
+		</BeMade> 
+	</Item>
+	<Ling>
+		<AddionLing>500</AddionLing>
+		<AddionRadius>5</AddionRadius>
+		<AddionFailing>0.4</AddionFailing>
+		<AddionFailRadius>5</AddionFailRadius>
+		
+		<Attenuation>0.1</Attenuation>
+		<Absorption>0.8</Absorption>
+		<Accommodate>50000</Accommodate>
+		<LingSource>50000</LingSource>
+	</Ling>
+	<Element>
+		<Kind>Mu</Kind>
+		<Value>20</Value>         
+		<Radius>900</Radius>
+		<Failing>0.6</Failing>
+		<FailRadius>1</FailRadius>
+	</Element>
+	<Light>
+		<Value>100</Value>
+		<Failing>0.6</Failing>
+		<FailRadius>1</FailRadius>
+		<Radius>3</Radius>
+		<Color>0082ACFF</Color>
+	</Light>
+	</ThingDef>	
+	<ThingDef Type="Item" Name="Item_LingOriginalShui" Parent="RockBlockBase">
+	<TexPath>Spr\ChaoShui.png</TexPath>
+	<ThingName>超灵源·水</ThingName>	
+	<Desc>沟通天地间水属性灵源的通道，向四周散发着强烈的水属性气息，附带超强聚灵效果</Desc>
+	<Rate>12</Rate>
+	<Beauty>25</Beauty>
+	<ElementKind>Shui</ElementKind>
+	<Item Lable="LingStone">
+		<PhysicalLables>
+			<li>Heavy1</li>
+			<li>Hard2</li>
+			<li>GreatThing_Ling</li>
+		</PhysicalLables>
+		<BeMade>
+			<WorkToMake>200</WorkToMake>
+			<CostItems>
+				<Item name = "Item_LingStone" count = "1"/>
+			</CostItems>
+		</BeMade> 
+	</Item>
+	<Ling>
+		<AddionLing>500</AddionLing>
+		<AddionRadius>5</AddionRadius>
+		<AddionFailing>0.4</AddionFailing>
+		<AddionFailRadius>5</AddionFailRadius>
+		
+		<Attenuation>0.1</Attenuation>
+		<Absorption>0.8</Absorption>
+		<Accommodate>50000</Accommodate>
+		<LingSource>50000</LingSource>
+	</Ling>
+	<Element>
+		<Kind>Shui</Kind>
+		<Value>20</Value>         
+		<Radius>900</Radius>
+		<Failing>0.6</Failing>
+		<FailRadius>1</FailRadius>
+	</Element>
+	<Light>
+		<Value>100</Value>
+		<Failing>0.6</Failing>
+		<FailRadius>1</FailRadius>
+		<Radius>3</Radius>
+		<Color>0082ACFF</Color>
+	</Light>
+	</ThingDef>	
+	<ThingDef Type="Item" Name="Item_LingOriginalHuo" Parent="RockBlockBase">
+	<TexPath>Spr\ChaoHuo.png</TexPath>
+	<ThingName>超灵源·火</ThingName>	
+	<Desc>沟通天地间火属性灵源的通道，向四周散发着强烈的火属性气息，附带超强聚灵效果</Desc>
+	<Rate>12</Rate>
+	<Beauty>25</Beauty>
+	<ElementKind>Huo</ElementKind>
+	<Item Lable="LingStone">
+		<PhysicalLables>
+			<li>Heavy1</li>
+			<li>Hard2</li>
+			<li>GreatThing_Ling</li>
+		</PhysicalLables>
+		<BeMade>
+			<WorkToMake>200</WorkToMake>
+			<CostItems>
+				<Item name = "Item_LingStone" count = "1"/>
+			</CostItems>
+		</BeMade> 
+	</Item>
+	<Ling>
+		<AddionLing>500</AddionLing>
+		<AddionRadius>5</AddionRadius>
+		<AddionFailing>0.4</AddionFailing>
+		<AddionFailRadius>5</AddionFailRadius>
+		
+		<Attenuation>0.1</Attenuation>
+		<Absorption>0.8</Absorption>
+		<Accommodate>50000</Accommodate>
+		<LingSource>50000</LingSource>
+	</Ling>
+	<Element>
+		<Kind>Huo</Kind>
+		<Value>20</Value>         
+		<Radius>900</Radius>
+		<Failing>0.6</Failing>
+		<FailRadius>1</FailRadius>
+	</Element>
+	<Light>
+		<Value>100</Value>
+		<Failing>0.6</Failing>
+		<FailRadius>1</FailRadius>
+		<Radius>3</Radius>
+		<Color>0082ACFF</Color>
+	</Light>
+	</ThingDef>	
+	<ThingDef Type="Item" Name="Item_LingOriginalTu" Parent="RockBlockBase">
+	<TexPath>Spr\ChaoTu.png</TexPath>
+	<ThingName>超灵源·土</ThingName>	
+	<Desc>沟通天地间土属性灵源的通道，向四周散发着强烈的土属性气息，附带超强聚灵效果</Desc>
+	<Rate>12</Rate>
+	<Beauty>25</Beauty>
+	<ElementKind>Tu</ElementKind>
+	<Item Lable="LingStone">
+		<PhysicalLables>
+			<li>Heavy1</li>
+			<li>Hard2</li>
+			<li>GreatThing_Ling</li>
+		</PhysicalLables>
+		<BeMade>
+			<WorkToMake>200</WorkToMake>
+			<CostItems>
+				<Item name = "Item_LingStone" count = "1"/>
+			</CostItems>
+		</BeMade> 
+	</Item>
+	<Ling>
+		<AddionLing>500</AddionLing>
+		<AddionRadius>5</AddionRadius>
+		<AddionFailing>0.4</AddionFailing>
+		<AddionFailRadius>5</AddionFailRadius>
+		
+		<Attenuation>0.1</Attenuation>
+		<Absorption>0.8</Absorption>
+		<Accommodate>50000</Accommodate>
+		<LingSource>50000</LingSource>
+	</Ling>
+	<Element>
+		<Kind>Tu</Kind>
+		<Value>20</Value>         
+		<Radius>900</Radius>
+		<Failing>0.6</Failing>
+		<FailRadius>1</FailRadius>
+	</Element>
+	<Light>
+		<Value>100</Value>
+		<Failing>0.6</Failing>
+		<FailRadius>1</FailRadius>
+		<Radius>3</Radius>
+		<Color>0082ACFF</Color>
+	</Light>
+	</ThingDef>
+	<ThingDef Type="Item" Name="Item_LingOriginalWu" Parent="RockBlockBase">
+	<TexPath>Spr\ChaoWu.png</TexPath>
+	<ThingName>超灵源·无</ThingName>	
+	<Desc>沟通天地间纯粹灵源的通道，不附带任何五行属性，附带超强聚灵效果</Desc>
+	<Rate>12</Rate>
+	<Beauty>25</Beauty>
+	<NoElementKind>1</NoElementKind>
+	<ElementKind>None</ElementKind>
+	<Item Lable="LingStone">
+		<PhysicalLables>
+			<li>Heavy1</li>
+			<li>Hard2</li>
+			<li>GreatThing_Ling</li>
+		</PhysicalLables>
+		<BeMade>
+			<WorkToMake>200</WorkToMake>
+			<CostItems>
+				<Item name = "Item_LingStone" count = "1"/>
+			</CostItems>
+		</BeMade> 
+	</Item>
+	<Ling>
+		<AddionLing>500</AddionLing>
+		<AddionRadius>5</AddionRadius>
+		<AddionFailing>0.4</AddionFailing>
+		<AddionFailRadius>5</AddionFailRadius>
+		
+		<Attenuation>0.1</Attenuation>
+		<Absorption>0.8</Absorption>
+		<Accommodate>50000</Accommodate>
+		<LingSource>50000</LingSource>
+	</Ling>
+	<Element>
+		<Kind>None</Kind>
+		<Value>20</Value>         
+		<Radius>900</Radius>
+		<Failing>0.6</Failing>
+		<FailRadius>1</FailRadius>
+	</Element>
+	<Light>
+		<Value>100</Value>
+		<Failing>0.6</Failing>
+		<FailRadius>1</FailRadius>
+		<Radius>3</Radius>
+		<Color>0082ACFF</Color>
+	</Light>
+	</ThingDef>
+</List></ThingDefs>

@@ -1,0 +1,250 @@
+﻿<FeatureDefs><List>
+
+		<Feature Name="灵魂栈主" Type="Backstory">
+		<DisplayName>灵魂栈主</DisplayName>
+		<Desc>此人幼时便是灵魂客栈的栈主，虽然实力强悍，但是他的身体却因为客栈……</Desc>
+		<HideInUI>1</HideInUI>
+		<ModifierDef>
+			<GiveFavours>
+				<li>Loyal</li>
+				<li>DongShiZhang</li>
+				<li>HaoShuang</li>
+				<li>BeReceived</li>
+			</GiveFavours>
+			<BaseFive>10,10,10,10,10</BaseFive>
+			<Skills>
+				<!-- 人物技能 -->
+				<li Name="DouFa" LevelOver="480"/><!-- 斗法 -->
+				<li Name="DanQi" LevelOver="480"/><!-- 丹器 -->
+				<li Name="Fabao" LevelOver="480"/><!-- 法宝 -->
+				<li Name="FightSkill" LevelOver="480"/><!-- 术法 -->
+				<li Name="Barrier" LevelOver="480"/><!-- 护体 -->
+				<li Name="Fight" LevelOver="480"/><!-- 御物 -->
+				<li Name="Qi" LevelOver="480"/><!-- 气感 -->
+				<li Name="SocialContact" LevelOver="480"/><!-- 社交 -->
+				<li Name="Medicine" LevelOver="480"/><!-- 岐黄 -->
+				<li Name="Cooking" LevelOver="480"/><!-- 烹饪 -->
+				<li Name="Building" LevelOver="480"/><!-- 建筑 -->
+				<li Name="Farming" LevelOver="480"/><!-- 农事 -->
+				<li Name="Mining" LevelOver="480"/><!-- 采掘 -->
+				<li Name="Art" LevelOver="480"/><!-- 巧匠 -->
+				<li Name="Manual" LevelOver="480"/><!-- 制造 -->
+				<li Name="Zhen" LevelOver="480"/><!-- 阵法 -->
+			</Skills>
+			<Properties>
+				<!-- 属性 -->
+				<li Name="MaxAge" AddV="9999"/><!--寿元-->
+				<li Name="BaseEmotionAddV" AddV="500"/><!--心情基础值-->
+				<li Name="IntelligenceSkillEXPConstant" AddP="500"/><!--学习速度-->
+				<li Name="MoveSpeed" AddP="100"/><!--移动速度-->
+				<li Name="RecoveryPower" AddP="100"/><!--自然恢复力-->
+				<li Name="MagicDamageRecoveryPowerAddV" AddV="100"/><!--内门伤自然恢复力-->
+				<li Name="FatigueConsumeConstant" AddP="-1"/><!--精力消耗速度加成-->
+				<li Name="NutritionConsumeConstant" AddP="-1"/><!--食物消耗速度加成-->
+				<li Name="WaterConsumeConstant" AddP="-1"/><!--饮水消耗速度加成-->
+				<li Name="HappyConsumeConstant" AddP="-1"/><!--娱乐消耗速度加成-->
+				<li Name="ToleranceTMin" AddV="-9999"/><!--最低极限温度-->
+				<li Name="ToleranceTMax" AddV="9999"/><!--最高极限温度-->
+				<li Name="ComfyTMin" AddV="-9999"/><!--最低舒适温度-->
+				<li Name="ComfyTMax" AddV="9999"/><!--最高舒适温度-->
+				<!-- 修仙 -->
+				<li Name="GodPenaltyAddV" AddV="-2000"/><!--天谴-->
+				<li Name="MindStateBaseValue" AddV="2000"/><!--心境的基础值-->
+				<li Name="SpeedOfMindStateCoefficient" AddP="-1"/><!--心境稳定程度-->
+				<li Name="InspirationCoefficient" AddP="2000"/><!--领悟悟性倍率，悟性越高的人越容易在生活中发生领悟。-->
+				<li Name="NpcLingMaxValue" BAddV="1000"/><!--灵气值-->
+				<li Name="LingAbsorbSpeed" AddV="5000"/><!--灵气恢复-->
+				<li Name="WorldMapFlySpeedAddP" AddV="100"/><!--历练速度-->
+				<!-- 战斗 -->
+				<li Name="NpcFight_FabaoLingRecoverK" AddV="1000000"/><!--法宝回灵倍率-->
+				<li Name="NpcFight_ShieldConversionRate" AddP="10000"/><!--护盾强度加值-->
+				<li Name="NpcFight_ShieldConversionRateAddP" AddV="10000"/><!--护盾强度加成-->
+				<li Name="NpcFight_FabaoNum" AddV="5"/>
+			</Properties>
+		</ModifierDef>
+	</Feature>
+	
+		<Feature Name="最终兵器" Type="Backstory">
+		<DisplayName>最终兵器</DisplayName>
+		<Desc>[NAME]是人族的最终兵器。</Desc>
+		<HideInUI>1</HideInUI>
+		<ModifierDef>
+			<GiveFavours>
+				<li>Loyal</li>
+				<li>DongShiZhang</li>
+				<li>HaoShuang</li>
+				<li>BeReceived</li>
+			</GiveFavours>
+			<BaseFive>10,10,10,10,10</BaseFive>
+			<Skills>
+				<!-- 人物技能 -->
+				<li Name="DouFa" LevelOver="80"/><!-- 斗法 -->
+				<li Name="DanQi" LevelOver="80"/><!-- 丹器 -->
+				<li Name="Fabao" LevelOver="80"/><!-- 法宝 -->
+				<li Name="FightSkill" LevelOver="80"/><!-- 术法 -->
+				<li Name="Barrier" LevelOver="80"/><!-- 护体 -->
+				<li Name="Fight" LevelOver="80"/><!-- 御物 -->
+				<li Name="Qi" LevelOver="80"/><!-- 气感 -->
+				<li Name="SocialContact" LevelOver="80"/><!-- 社交 -->
+				<li Name="Medicine" LevelOver="80"/><!-- 岐黄 -->
+				<li Name="Cooking" LevelOver="80"/><!-- 烹饪 -->
+				<li Name="Building" LevelOver="80"/><!-- 建筑 -->
+				<li Name="Farming" LevelOver="80"/><!-- 农事 -->
+				<li Name="Mining" LevelOver="80"/><!-- 采掘 -->
+				<li Name="Art" LevelOver="80"/><!-- 巧匠 -->
+				<li Name="Manual" LevelOver="80"/><!-- 制造 -->
+				<li Name="Zhen" LevelOver="80"/><!-- 阵法 -->
+			</Skills>
+			<Properties>
+				<!-- 属性 -->
+				<li Name="MaxAge" AddV="9999"/><!--寿元-->
+				<li Name="BaseEmotionAddV" AddV="500"/><!--心情基础值-->
+				<li Name="IntelligenceSkillEXPConstant" AddP="500"/><!--学习速度-->
+				<li Name="MoveSpeed" AddP="100"/><!--移动速度-->
+				<li Name="RecoveryPower" AddP="100"/><!--自然恢复力-->
+				<li Name="MagicDamageRecoveryPowerAddV" AddV="100"/><!--内门伤自然恢复力-->
+				<li Name="FatigueConsumeConstant" AddP="-1"/><!--精力消耗速度加成-->
+				<li Name="NutritionConsumeConstant" AddP="-1"/><!--食物消耗速度加成-->
+				<li Name="WaterConsumeConstant" AddP="-1"/><!--饮水消耗速度加成-->
+				<li Name="HappyConsumeConstant" AddP="-1"/><!--娱乐消耗速度加成-->
+				<li Name="ToleranceTMin" AddV="-999"/><!--最低极限温度-->
+				<li Name="ToleranceTMax" AddV="999"/><!--最高极限温度-->
+				<li Name="ComfyTMin" AddV="-999"/><!--最低舒适温度-->
+				<li Name="ComfyTMax" AddV="999"/><!--最高舒适温度-->
+				<!-- 修仙 -->
+				<li Name="GodPenaltyAddV" AddV="-200"/><!--天谴-->
+				<li Name="MindStateBaseValue" AddV="200"/><!--心境的基础值-->
+				<li Name="SpeedOfMindStateCoefficient" AddP="-1"/><!--心境稳定程度-->
+				<li Name="InspirationCoefficient" AddP="200"/><!--领悟悟性倍率，悟性越高的人越容易在生活中发生领悟。-->
+				<li Name="NpcLingMaxValue" BAddV="1000"/><!--灵气值-->
+				<li Name="LingAbsorbSpeed" AddV="5000"/><!--灵气恢复-->
+				<li Name="WorldMapFlySpeedAddP" AddV="100"/><!--历练速度-->
+				<!-- 战斗 -->
+				<li Name="NpcFight_FabaoLingRecoverK" AddV="1000000"/><!--法宝回灵倍率-->
+			</Properties>
+		</ModifierDef>
+	</Feature>
+
+	<Feature Name="500000001" Type="Backstory">
+		<DisplayName>独孤血脉</DisplayName>
+		<Desc>此人是独孤家的弟子，自幼学剑的他对于剑道有着独特的理解，似乎与七杀魔宫与青莲剑宗有着别样的渊源……</Desc>
+		<HideInUI>0</HideInUI>
+		<ModifierDef>
+			<BaseFive>10,10,10,10,10</BaseFive>
+			<Skills>
+				<!-- 人物技能 -->
+				<li Name="DouFa" LevelOver="10"/><!-- 斗法 -->
+				<li Name="Fabao" LevelOver="15"/><!-- 法宝 -->
+				<li Name="Barrier" LevelOver="5"/><!-- 护体 -->
+				<li Name="Fight" LevelOver="15"/><!-- 御物 -->
+				<li Name="Qi" LevelOver="12"/><!-- 气感 -->
+				<li Name="Medicine" LevelOver="5"/><!-- 岐黄 -->
+				<li Name="Zhen" LevelOver="5"/><!-- 阵法 -->
+			</Skills>
+			<Properties>
+				<!-- 属性 -->
+				<li Name="MaxAge" AddV="20"/><!--寿元-->
+				<li Name="BaseEmotionAddV" AddV="50"/><!--心情基础值-->
+				<li Name="IntelligenceSkillEXPConstant" AddP="100"/><!--学习速度-->
+				<li Name="MoveSpeed" AddP="10"/><!--移动速度-->
+				<li Name="RecoveryPower" AddP="1"/><!--自然恢复力-->
+				<li Name="MagicDamageRecoveryPowerAddV" AddV="1"/><!--内门伤自然恢复力-->
+				<li Name="ToleranceTMin" AddV="-50"/><!--最低极限温度-->
+				<li Name="ToleranceTMax" AddV="50"/><!--最高极限温度-->
+				<li Name="ComfyTMin" AddV="-50"/><!--最低舒适温度-->
+				<li Name="ComfyTMax" AddV="50"/><!--最高舒适温度-->
+				<li Name="FatigueConsumeConstant" AddP="-0.75"/><!--精力消耗速度加成-->
+				<!-- 修仙 -->
+				<li Name="GodPenaltyAddV" AddV="-20"/><!--天谴-->
+				<li Name="MindStateBaseValue" AddV="100"/><!--心境的基础值-->
+				<li Name="InspirationCoefficient" AddP="2000"/><!--领悟悟性倍率，悟性越高的人越容易在生活中发生领悟。-->
+				<li Name="NpcLingMaxValue" BAddV="50"/><!--灵气值-->
+				<li Name="LingAbsorbSpeed" AddV="100"/><!--灵气恢复-->
+				<li Name="WorldMapFlySpeedAddP" AddV="100"/><!--历练速度-->
+				<!-- 战斗 -->
+				<li Name="NpcFight_FabaoLingRecoverK" AddV="10"/><!--法宝回灵倍率-->
+				<li Name="NpcFight_FabaoNum" AddV="5"/>
+			</Properties>
+		</ModifierDef>
+	</Feature>
+	
+	<Feature Name="500000002" Type="Backstory">
+		<DisplayName>逍遥之意</DisplayName>
+		<Desc>此人拥有逍遥之意，是修炼逍遥残卷的最佳人选。</Desc>
+		<HideInUI>0</HideInUI>
+		<ModifierDef>
+			<BaseFive>10,10,10,10,10</BaseFive>
+			<Skills>
+				<!-- 人物技能 -->
+				<li Name="DouFa" LevelOver="5"/><!-- 斗法 -->
+				<li Name="Fabao" LevelOver="5"/><!-- 法宝 -->
+				<li Name="Barrier" LevelOver="15"/><!-- 护体 -->
+				<li Name="Fight" LevelOver="5"/><!-- 御物 -->
+				<li Name="Qi" LevelOver="25"/><!-- 气感 -->
+				<li Name="Medicine" LevelOver="10"/><!-- 岐黄 -->
+				<li Name="Zhen" LevelOver="10"/><!-- 阵法 -->
+			</Skills>
+			<Properties>
+				<!-- 属性 -->
+				<li Name="MaxAge" AddV="20"/><!--寿元-->
+				<li Name="BaseEmotionAddV" AddV="50"/><!--心情基础值-->
+				<li Name="IntelligenceSkillEXPConstant" AddP="100"/><!--学习速度-->
+				<li Name="MoveSpeed" AddP="10"/><!--移动速度-->
+				<li Name="RecoveryPower" AddP="1"/><!--自然恢复力-->
+				<li Name="MagicDamageRecoveryPowerAddV" AddV="1"/><!--内门伤自然恢复力-->
+				<li Name="ToleranceTMin" AddV="-50"/><!--最低极限温度-->
+				<li Name="ToleranceTMax" AddV="50"/><!--最高极限温度-->
+				<li Name="ComfyTMin" AddV="-50"/><!--最低舒适温度-->
+				<li Name="ComfyTMax" AddV="50"/><!--最高舒适温度-->
+				<li Name="FatigueConsumeConstant" AddP="-0.75"/><!--精力消耗速度加成-->
+				<!-- 修仙 -->
+				<li Name="GodPenaltyAddV" AddV="-20"/><!--天谴-->
+				<li Name="MindStateBaseValue" AddV="100"/><!--心境的基础值-->
+				<li Name="InspirationCoefficient" AddP="2000"/><!--领悟悟性倍率，悟性越高的人越容易在生活中发生领悟。-->
+				<li Name="NpcLingMaxValue" BAddV="50"/><!--灵气值-->
+				<li Name="LingAbsorbSpeed" AddV="100"/><!--灵气恢复-->
+				<li Name="WorldMapFlySpeedAddP" AddV="100"/><!--历练速度-->
+				<!-- 战斗 -->
+				<li Name="NpcFight_ShieldConversionRate" AddP="10"/><!--护盾强度加值-->
+				<li Name="NpcFight_ShieldConversionRateAddP" AddV="10"/><!--护盾强度加成-->
+			</Properties>
+		</ModifierDef>
+	</Feature>
+	
+	<Feature Name="500000003" Type="Backstory">
+		<DisplayName>秘宝化形</DisplayName>
+		<Desc>[NAME]是由异界秘宝——古神钉化形而生，有着绝佳的修行资质，正也是因为[IT]的出身，[IT]只会用一件法宝，但能更好施展出法宝的威能。</Desc>
+		<HideInUI>0</HideInUI>
+		<ModifierDef>
+			<Skills>
+				<!-- 人物技能 -->
+				<li Name="Fabao" LevelOver="10"/><!-- 法宝 -->
+			</Skills>
+			<Properties>
+				<!-- 属性 -->
+				<li Name="MaxAge" AddV="2000"/><!--寿元-->
+				<li Name="MoveSpeed" AddP="10"/><!--移动速度-->
+				<li Name="RecoveryPower" AddP="1"/><!--自然恢复力-->
+				<li Name="MagicDamageRecoveryPowerAddV" AddV="1"/><!--内门伤自然恢复力-->
+				<li Name="ToleranceTMin" AddV="-50"/><!--最低极限温度-->
+				<li Name="ToleranceTMax" AddV="50"/><!--最高极限温度-->
+				<li Name="ComfyTMin" AddV="-50"/><!--最低舒适温度-->
+				<li Name="ComfyTMax" AddV="50"/><!--最高舒适温度-->
+				<li Name="FatigueConsumeConstant" AddP="-0.75"/><!--精力消耗速度加成-->
+				<!-- 修仙 -->
+				<li Name="GodPenaltyAddV" AddV="-20"/><!--天谴-->
+				<li Name="MindStateBaseValue" AddV="100"/><!--心境的基础值-->
+				<li Name="InspirationCoefficient" AddP="2000"/><!--领悟悟性倍率，悟性越高的人越容易在生活中发生领悟。-->
+				<li Name="NpcLingMaxValue" BAddV="50"/><!--灵气值-->
+				<li Name="LingAbsorbSpeed" AddV="100"/><!--灵气恢复-->
+				<li Name="WorldMapFlySpeedAddP" AddV="100"/><!--历练速度-->
+				<!-- 战斗 -->
+				<li Name="NpcFight_FabaoLingRecoverK" AddV="100"/><!--法宝回灵倍率-->
+				<li Name="NpcFight_FabaoNum" AddV="-9999"/>
+				<li Name="NpcFight_FabaoPowerAddP" BAddP="10"/><!--法宝威力加成-->
+				<li Name="NpcFight_FabaoLingRecoverAddP" AddP="10"/><!--法宝灵气恢复速度加成-->
+			</Properties>
+		</ModifierDef>
+	</Feature>
+
+</List></FeatureDefs>

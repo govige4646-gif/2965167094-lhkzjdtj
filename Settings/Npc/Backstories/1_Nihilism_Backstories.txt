@@ -1,0 +1,6 @@
+﻿ID	Race	Grades	Sex	Name	Desc	BeginYear	Perception	Physique	Charisma	Intelligence	Luck	Fight	Qi	SocialContact	Medicine	Cooking	Building	Farming	Mining	Art	Manual	DouFa	DanQi	Fabao	FightSkill	Barrier	Zhen	F1	F2	F3	F4	F5	F6	IsCreat
+ID	种族	阶段 0童年 1成年 2重大事件 	性别 0均可 1男 2女	名字	描述	触发开始年份	感知	体质	魅力	悟性	运气	战斗	气感	社交 （所有技能等级后面可以附加,X。X为热爱程度 1为热爱 2为痴迷）	医术	厨艺	建筑	农事	采掘	艺术	制造	斗法	丹器	御物	术法	护体	阵法	特性1	特性2	特性3	特性4	特性5	特性6
+100000001	YGPanda	2	0	虚无座下	[NAME]乃虚无古神弟子，是所有修仙者的最终幻想，然此天道有缺，无法承受[IT]迈入修仙之境时的威压，为天道所不容。	-1	10	10	10	10	10	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	虚无血脉	虚空血脉	异界转世	FinalFantasy	WhosYourDaddy	SonOfDestiny	1
+100000002	YGPanda	2	0	虚空传承	[NAME]幼时获得了虚空传承，[IT]踏入仙修那一刻便可达到此世界之顶点，是所有修仙者的云霓之望。	-1	10	10	10	10	10	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	虚空血脉	异界转世	FinalFantasy	WhosYourDaddy	SonOfDestiny		1
+100000003	Human	0	0	灵魂栈主	[NAME]幼时便是灵魂客栈的栈主，虽然实力强悍，但是他的身体却因为客栈……	-1	10	10	10	10	10	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	灵魂栈主	FinalFantasy	WhosYourDaddy	SonOfDestiny			1
+100000004	Human	0	0	最终兵器	[NAME]是人族的最终兵器。	-1	10	10	10	10	10	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	最终兵器	FinalFantasy	WhosYourDaddy	SonOfDestiny			1

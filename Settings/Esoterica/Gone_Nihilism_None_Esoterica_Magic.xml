@@ -1,0 +1,80 @@
+﻿<Esotericas><List>
+
+	<Esoterica Name="Magic_ZTB">
+		<DisplayName>遮天大法</DisplayName>
+		<Hide>0</Hide>
+		<Icon>res/Sprs/ui/icon_tihu01</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>100</Difficulty>
+		<Desc>三清之徒受天道宠爱，允以真仙之姿行于世间，然一魔头勘破其中玄妙，以百万灵气为引，凭天道本源之力以遮蔽天道，逍遥于世间，且逆施功法可使自身重回天道之下，然其法有缺，每次施展都将天谴加身，且因脱离天道而无法修炼，谨慎使用。</Desc>
+		<GLevel>God2</GLevel>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]习得神通：遮天大法[/color][/size]</EffectDesc>
+		<Magics>
+			<li>Magic_ZTB</li>
+		</Magics>
+	</Esoterica>
+
+	<Esoterica Name="Magic_DLS">
+		<DisplayName>夺灵术</DisplayName>
+		<Icon>res/Sprs/ui/icon_xixing01</Icon>
+		<Hide>2</Hide>
+		<StarLevel>1</StarLevel>
+		<Difficulty>0</Difficulty>
+		<GLevel>Qi</GLevel>
+		<EffectDesc>[size=10][color=#D06508]习得神通：\n夺灵术[/color][/size]</EffectDesc>
+		<Magics>
+			<li>GS_DLS</li>
+		</Magics>
+	</Esoterica>
+
+	<Esoterica Name="Magic_GS">
+		<DisplayName>古术</DisplayName>
+		<Icon>res/Sprs/ui/icon_xixing01</Icon>
+		<Hide>2</Hide>
+		<StarLevel>1</StarLevel>
+		<Difficulty>0</Difficulty>
+		<GLevel>Qi</GLevel>
+		<EffectDesc>[size=10][color=#D06508]习得神通：\n夺灵术\n解锁符图：\n古符\n解锁秘宝：\n古神钉[/color][/size]</EffectDesc>
+		<Magics>
+			<li>GS_DLS</li>
+		</Magics>
+		<Spells>
+			<li>GS_Spell</li>
+		</Spells>
+		<Fabaos>
+			<li>Item_MiBao_GS</li>
+		</Fabaos>
+	</Esoterica>
+
+	<Esoterica Name="Magic_Nihilism">
+		<DisplayName>虚无古术</DisplayName>
+		<Icon>res/Sprs/ui/icon_xixing01</Icon>
+		<Hide>2</Hide>
+		<StarLevel>1</StarLevel>
+		<Difficulty>0</Difficulty>
+		<GLevel>Qi</GLevel>
+		<EffectDesc>[size=10][color=#D06508]习得神通：\n虚无摘脊术\n虚无夺灵术\n虚无搜魂术\n虚无改命术\n虚无搜身术\n虚无续命术\n虚无重生法\n解锁符图：\n虚无血符\n解锁丹药：\n虚无神丹\n解锁秘宝：\n虚无古神钉[/color][/size]</EffectDesc>
+		<Magics>
+			<li>Nihilism_ZJS</li>
+			<li>Nihilism_DLS</li>
+			<li>Nihilism_SHS</li>
+			<li>Nihilism_GMS</li>
+			<li>Nihilism_SSS</li>
+			<li>Nihilism_XMS</li>
+			<li>Nihilism_CSF</li>
+		</Magics>
+		<Spells>
+			<li>Nihilism_Spell</li>
+		</Spells>
+		<Fabaos>
+			<li>Item_MiBao_Nihilism</li>
+		</Fabaos>
+		<Dans>
+			<li>虚无神丹</li>
+		</Dans>
+	</Esoterica>
+	
+
+
+</List></Esotericas>

@@ -1,0 +1,5 @@
+Group	Area	Name
+所属组	所属区域	植物名
+Normal	Plant	GLWheat
+Normal	Plant	GLRaspberry
+Normal	Plant	GLpozhu

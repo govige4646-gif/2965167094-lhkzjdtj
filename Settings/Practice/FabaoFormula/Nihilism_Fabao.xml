@@ -1,0 +1,21 @@
+<FabaoFormulas><List>
+
+	<Fabao Name="Item_MiBao_GS">
+		<Normal>0</Normal>
+		<ItemName>Item_MiBao_GS</ItemName>
+		<Level>20</Level>
+		<SuccessRate>-1</SuccessRate>
+		<Count>1</Count>
+	</Fabao>
+	
+	<Fabao Name="Item_MiBao_Nihilism">
+		<Normal>0</Normal>
+		<ItemName>Item_MiBao_Nihilism</ItemName>
+		<Level>500</Level>
+		<SuccessRate>-1</SuccessRate>
+		<Count>1</Count>
+	</Fabao>
+	
+
+	
+</List></FabaoFormulas>

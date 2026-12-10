@@ -1,0 +1,109 @@
+﻿<Stories><List>	
+
+	<Story Name="Nihilism_NPCStory_Begin2"  Parent="BaseFillingStory">
+		<DisplayName>裂缝剑意</DisplayName>
+		<Desc>[NAME]来到异界裂缝，感受到了那份剑意，[NAME]打算……</Desc>
+		<Selections>
+			<li>
+				<Display>以独孤剑意回应</Display>
+				<Condition>
+				<![CDATA[	
+				me:GetGongName() == "Gong_500000001_None"
+				]]>
+				</Condition>
+				<Tip>独孤九剑功法修炼者</Tip>
+				<OKResult><![CDATA[	
+					me:AddMsg(XT("[NAME]以独孤剑意斩向异界裂缝之中。")); 
+					me:AddMsg(XT("片刻之后，裂缝之中的那股剑意竟然开始消散，而后跟上一个满头红发的怪物。")); 
+					me:AddMsg(XT("那怪物看了[NAME]一眼，嘶哑道：“不愧是独孤家的小辈，剑意十分凝练，但还少了些味道，九剑之中应有一夺灵之术，你是否有在人前使用过？”")); 
+					me:AddMsg(XT("[NAME]惊惧不已，这怪物竟然知道独孤九剑之中有一门夺灵之术，要知道这术法诡异无比，夺取他人灵气本应是逆天之事，然而此术却能够增加功德，[NAME]自是不敢在外人面前使用，这怪物如何得知？")); 
+					me:AddMsg(XT("那怪物似乎看到了[NAME]眼中的情绪，狞笑道：“那夺灵之术自是我传于后代独孤，这方天地本就有缺，不以此法如何反攻魔界？七杀魔宫跟那群青莲剑宗的混账，受本座恩惠，却在本座入裂缝之时灭我独孤全门，还对外宣称我独孤一家受魔界蛊惑，真是可笑！幸好有神尊相助，护独孤家传承不绝。如今我的仙躯已完全融入这异界裂缝的世界之中，无法再回来。现在我传你独孤真意，好好感受。”"));
+					me:AddMsg(XT("[NAME]听得云里雾里，但那独孤老祖似乎并不在意[IT]是否理解，只见一道纯粹的剑意传来，[NAME]便晕了过去。")); 
+					me:AddModifier("Nihilism_NPCStory_Begin2");
+					story:FinishSecret(); 
+				]]>
+				</OKResult>
+				<NOResult><![CDATA[	
+					me:AddMsg(XT("[NAME]刚面对这份剑意，只见那道剑意直刺于[NAME]的心脏之中，[NAME]惊骇不已，连忙逃走。")); 
+					me:AddDamage("VisceralRupture","Heart",1,XT("剑意"));
+					me:AddDamage("VisceralRupture","Heart",1,XT("剑意"));
+					me:AddDamage("VisceralRupture","Heart",1,XT("剑意"));
+					me:AddDamage("VisceralRupture","Heart",1,XT("剑意"));
+					me:AddDamage("VisceralRupture","Heart",1,XT("剑意"));
+					me:AddDamage("VisceralRupture","Heart",1,XT("剑意"));
+					me:AddDamage("VisceralRupture","Heart",1,XT("剑意"));
+					me:AddDamage("VisceralRupture","Heart",1,XT("剑意"));
+					me:AddDamage("VisceralRupture","Heart",1,XT("剑意"));
+				]]></NOResult>
+			</li>
+			<li>
+				<Display>离开</Display>
+				<OKResult>me:AddMsg(XT("[NAME]不愿意多管闲事，离开了此地。"));</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+	<Story Name="Nihilism_NPCStory_Begin3"  Parent="BaseFillingStory">
+		<DisplayName>癫狂老人</DisplayName>
+		<Desc>[NAME]来到南屏村，看到了那位癫狂的老人，[NAME]打算……</Desc>
+		<Selections>
+			<li>
+				<Display>以逍遥道意回应老人</Display>
+				<Condition>
+				<![CDATA[	
+				me:GetGongName() == "Gong_500000002_None"
+				]]>
+				</Condition>
+				<Tip>逍遥残卷功法修炼者</Tip>
+				<OKResult><![CDATA[	
+					me:AddMsg(XT("[NAME]以逍遥之意回应老人。")); 
+					me:AddMsg(XT("那老人身形一顿，回头看向了[NAME]，喃喃道：“逍遥道意，真的是逍遥道意。逍遥派如今怎样了？”")); 
+					me:AddMsg(XT("[NAME]叹了口气，如实告知老人逍遥派被灭门的消息。”")); 
+					me:AddMsg(XT("老人愣了许久，最终眼中流出浑浊的泪，道：“天道如此，天道如此啊！自是进这方天地，逍遥之道当真是走到了尽头，当真是……”沉默了半晌，这老头突然发狠，对着自己天灵之处即是一掌，当即毙命于此地。")); 
+					me:AddMsg(XT("[NAME]被惊到了，看着老人的尸体，[IT]打算……”"));
+					story:FinishSecret(); 
+					me:TriggerStory("Nihilism_NPCStory_Begin31");
+				]]>
+				</OKResult>
+				<NOResult><![CDATA[		
+					me:AddMsg(XT("[NAME]想展现出逍遥道意，却发现自己根本不会，只能溜走了。")); 
+				]]></NOResult>
+			</li>
+			<li>
+				<Display>离开</Display>
+				<OKResult>me:AddMsg(XT("[NAME]不愿意多管闲事，离开了此地。"));</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+	<Story Name="Nihilism_NPCStory_Begin31"  Parent="BaseFillingStory">
+		<DisplayName>抉择</DisplayName>
+		<Desc>面对老人的尸体，[NAME]打算……</Desc>
+		<Selections>
+			<li>
+				<Display>好生安葬</Display>
+				<OKResult><![CDATA[	
+					me:AddMsg(XT("[NAME]好生安葬了老人，似乎天道有应，周围竟然凝结出了天道本源。")); 
+					me:DropAwardItem("Item_BenYuan_None", 1);
+					me:DropAwardItem("Item_BenYuan_Jin", 1);
+					me:DropAwardItem("Item_BenYuan_Mu", 1);
+					me:DropAwardItem("Item_BenYuan_Shui", 1);
+					me:DropAwardItem("Item_BenYuan_Huo", 1);
+					me:DropAwardItem("Item_BenYuan_Tu", 1);
+					story:FinishSecret(); 
+				]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>摸索老人的尸体</Display>
+				<OKResult><![CDATA[	
+					me:AddMsg(XT("[NAME]摸索了老人的尸体，谁知还未触碰，老人的尸体便化为一座枯骨。")); 
+					me:DropAwardItem("Item_XianBone", 1);
+					story:FinishSecret(); 
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+</List></Stories>

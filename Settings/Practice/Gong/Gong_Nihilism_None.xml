@@ -1,0 +1,170 @@
+﻿<Gongs><List>
+	<Gong Name="Gong_Nihilism_None"><!--功法ID-->
+		<DisplayName>虚无灭神诀</DisplayName><!--功法显示名字-->
+		<Desc>虚无古神为使得分身为这个世界的天道所容而创造的功法，历经十二大关以得逆天神力。</Desc>
+		<SelectDesc>此功法神乎其技，是否进行修炼？</SelectDesc>
+		<FiveBaseNeed>8,8,8,8,8</FiveBaseNeed>
+		<SkillSetName></SkillSetName>
+		<ElementKind>None</ElementKind>
+		<Hide>3</Hide>
+		<Skill> <!--飞升后可用技能--><!--chumo jiangdao guanding ciqi kaiguang cuiti bihu-->
+			<li>chumo</li>
+			<li>jiangdao</li>
+			<li>guanding</li>
+			<li>ciqi</li>
+			<li>kaiguang</li>
+			<li>cuiti</li>
+			<li>bihu</li>
+		</Skill>
+		
+		<Stages>
+			<Stage Name="Stage1" Level="3"><!--炼气期为Level=“1-3"-->
+					<DisplayName>三心凝虚</DisplayName>
+				<Desc>以天地人三心凝法则之虚。</Desc>
+				<Value>100000</Value>
+				<Necks>
+					<Neck Location="0.2" Kind="Chance">
+						<DisplayName>法庇人心</DisplayName>
+						<Desc>[color=#D06508]以法则之力化为护心之力，补全身体之缺。[/color]</Desc>
+						<CostTime>5</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Gong_Nihilism</AddModifier>
+					</Neck>
+					<Neck Location="0.4" Kind="Chance">
+						<DisplayName>法庇地心</DisplayName>
+						<Desc>[color=#D06508]以法则之力化为护心之力，补全身体之缺。[/color]</Desc>
+						<CostTime>5</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Gong_Nihilism</AddModifier>
+					</Neck>
+					<Neck Location="0.6" Kind="Chance">
+						<DisplayName>法庇天心</DisplayName>
+						<Desc>[color=#D06508]以法则之力化为护心之力，补全身体之缺。[/color]</Desc>
+						<CostTime>5</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Gong_Nihilism</AddModifier>
+					</Neck>
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>法则庇虚</DisplayName>
+						<Desc>[color=#D06508]以法则之力化为护心之力，补全身体之缺。[/color]</Desc>
+						<CostTime>5</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Gong_Nihilism</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+
+			<Stage Name="Stage3" Level="6"><!--炼气期为Level=“3-6"-->
+				<DisplayName>三尸凝虚</DisplayName>
+				<Desc>以三尸化法则之力，以强仙躯。</Desc>
+				<Value>300000</Value>
+				<Necks>
+					<Neck Location="0.2" Kind="Chance">
+						<DisplayName>法则庇虚</DisplayName>
+						<Desc>[color=#D06508]以法则之力化为护尸之力，补全身体之缺。[/color]</Desc>
+						<CostTime>5</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Gong_Nihilism</AddModifier>
+					</Neck>
+					<Neck Location="0.4" Kind="Chance">
+						<DisplayName>法则庇虚</DisplayName>
+						<Desc>[color=#D06508]以法则之力化为护尸之力，补全身体之缺。[/color]</Desc>
+						<CostTime>5</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Gong_Nihilism</AddModifier>
+					</Neck>
+					<Neck Location="0.6" Kind="Chance">
+						<DisplayName>法则庇虚</DisplayName>
+						<Desc>[color=#D06508]以法则之力化为护尸之力，补全身体之缺。[/color]</Desc>
+						<CostTime>5</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Gong_Nihilism</AddModifier>
+					</Neck>
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>法则庇虚</DisplayName>
+						<Desc>[color=#D06508]以法则之力化为护丹之力，补全身体之缺。[/color]</Desc>
+						<CostTime>5</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Gong_Nihilism</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+
+			<Stage Name="Stage9" Level="9"><!--金丹期为Level=“7-9"-->
+				<DisplayName>虚空凝神</DisplayName>
+				<Desc>以虚空之力化法则之力庇体，以凝元神。</Desc>
+				<Value>30000000</Value>
+				<Necks>
+					<Neck Location="0.2" Kind="Chance">
+						<DisplayName>法则庇虚</DisplayName>
+						<Desc>[color=#D06508]以法则之力化为护体之力，补全身体之缺。[/color]</Desc>
+						<CostTime>5</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Gong_Nihilism</AddModifier>
+					</Neck>
+					<Neck Location="0.4" Kind="Chance">
+						<DisplayName>法则庇虚</DisplayName>
+						<Desc>[color=#D06508]以法则之力化为护体之力，补全身体之缺。[/color]</Desc>
+						<CostTime>5</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Gong_Nihilism</AddModifier>
+					</Neck>
+					<Neck Location="0.6" Kind="Chance">
+						<DisplayName>法则庇虚</DisplayName>
+						<Desc>[color=#D06508]以法则之力化为护体之力，补全身体之缺。[/color]</Desc>
+						<CostTime>5</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Gong_Nihilism</AddModifier>
+					</Neck>
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>法则庇虚</DisplayName>
+						<Desc>[color=#D06508]以法则之力化为护体之力，补全身体之缺。[/color]</Desc>
+						<CostTime>5</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Gong_Nihilism</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+
+			<Stage Name="Stage12" Level="12"><!--元神期为Level=“10-12"-->
+				<DisplayName>虚无化仙</DisplayName>
+				<Desc>以虚无之力凝聚真仙之体，以法则之力庇体，以成仙位。</Desc>
+				<Value>300000000</Value>
+				<Necks>
+					<Neck Location="0.2" Kind="Chance">
+						<DisplayName>法则庇虚</DisplayName>
+						<Desc>[color=#D06508]以法则之力化为护体之力，补全身体之缺。[/color]</Desc>
+						<CostTime>5</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Gong_Nihilism</AddModifier>
+					</Neck>
+					<Neck Location="0.4" Kind="Chance">
+						<DisplayName>法则庇虚</DisplayName>
+						<Desc>[color=#D06508]以法则之力化为护体之力，补全身体之缺。[/color]</Desc>
+						<CostTime>5</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Gong_Nihilism</AddModifier>
+					</Neck>
+					<Neck Location="0.6" Kind="Chance">
+						<DisplayName>法则庇虚</DisplayName>
+						<Desc>[color=#D06508]以法则之力化为护体之力，补全身体之缺。[/color]</Desc>
+						<CostTime>5</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Gong_Nihilism</AddModifier>
+					</Neck>
+					<Neck Location="1" Kind="God">
+						<DisplayName>神雷降世</DisplayName>
+						<Desc>[color=#D06508]以神雷之力，补全身体之缺，成真仙之位。[/color]</Desc>
+						<ThunderValue>9000000000</ThunderValue>
+						<NeckCountdown>9000000000</NeckCountdown>
+						<AddModifier>Gong_Nihilism</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+		</Stages>
+	</Gong>
+</List></Gongs>

@@ -1,0 +1,54 @@
+﻿<Stories><List>	
+	<Story Name="Magic_ZTB"  Parent="BaseFillingStory">
+		<DisplayName>遮天大法</DisplayName>
+		<Desc>以天道本源为引，遮蔽天机以得逍遥，或以真仙之姿展露于天道之前。</Desc>
+		<Selections>
+			<li>
+				<Display>正运大法</Display>
+				<Condition>
+					<![CDATA[
+					me:CheckFeature("Magic_ZTB") == false 
+					]]>
+				</Condition>
+				<OKResult><![CDATA[
+				me.npcObj.PropertyMgr:AddFeature("Magic_ZTB");
+				me:AddMsg("[NAME]正运遮天大法，屏蔽了天道的监管。");
+				]]>
+				</OKResult>
+				<NOResult><![CDATA[
+					me:AddMsg(XT("[NAME]已经屏蔽了天道了，天道本源也因施法失败而重新凝结回原来的样子。"));
+					me:DropAwardItem("Item_BenYuan_None", 1);
+					me:DropAwardItem("Item_BenYuan_Jin", 1);
+					me:DropAwardItem("Item_BenYuan_Mu", 1);
+					me:DropAwardItem("Item_BenYuan_Shui", 1);
+					me:DropAwardItem("Item_BenYuan_Huo", 1);
+					me:DropAwardItem("Item_BenYuan_Tu", 1);
+				]]>
+				</NOResult>
+			</li>
+			<li>
+				<Display>逆运大法</Display>
+				<Condition>
+					<![CDATA[
+					me:CheckFeature("Magic_ZTB") == true 
+					]]>
+				</Condition>
+				<OKResult><![CDATA[
+				me.npcObj.PropertyMgr:RemoveFeature("Magic_ZTB");
+				me:AddMsg("[NAME]逆运遮天大法，回到了天道的监管之中。");
+				]]>
+				</OKResult>
+				<NOResult><![CDATA[
+					me:AddMsg(XT("[NAME]已经在天道的监管之下了，天道本源也因施法失败而重新凝结回原来的样子。"));
+					me:DropAwardItem("Item_BenYuan_None", 1);
+					me:DropAwardItem("Item_BenYuan_Jin", 1);
+					me:DropAwardItem("Item_BenYuan_Mu", 1);
+					me:DropAwardItem("Item_BenYuan_Shui", 1);
+					me:DropAwardItem("Item_BenYuan_Huo", 1);
+					me:DropAwardItem("Item_BenYuan_Tu", 1);
+				]]>
+				</NOResult>
+			</li>
+		</Selections>
+	</Story>
+</List></Stories>

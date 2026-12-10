@@ -1,0 +1,552 @@
+﻿<Stories><List>	
+
+	<Story Name="Gong_Nihilism_Base2"  Parent="BaseFillingStory">
+		<DisplayName>传承殿</DisplayName>
+		<Desc>[NAME]进入了传承殿之中，其内有诸多玄妙功法传承，只要体质符合，皆可获得。[NAME]决定先去进行……</Desc>
+		<Selections>
+			<li>
+				<Display>道统传承</Display>
+				<OKResult>
+					<![CDATA[	
+					me:TriggerStory("Gong_Nihilism_Base3");
+					]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>血统传承</Display>
+				<Tip>最终兵器|独孤|逍遥书生</Tip>
+				<OKResult><![CDATA[
+				if  me:CheckFeature("最终兵器") == true then 
+					me:AddMsg("[NAME]进入阵法，不一会，阵法便产生了反应，只见一道金光进入[NAME]的神识之中，[IT]感觉脑中海量信息涌来，一时间竟然昏了过去。");
+					me:UnLockGong("Gong_SanQing_None");
+					local npcmgr = me.npcObj.PropertyMgr;
+					local npc = me.npcObj;
+					npc:LeaveFlying();
+					npc:LeaveMapExplore();
+					NpcMgr:RebornNpc(npc);
+					npc.JobEngine:ClearJob();
+					npcmgr.Practice:Up2Disciple("Gong_SanQing_None");
+					npc:LeaveFlying();
+					if npc.LuaHelper:CheckFeature("最终兵器") == true then
+						npcmgr:RemoveFeature("最终兵器");
+					end
+					if npc.LuaHelper:CheckFeature("FinalFantasy") == true then
+						npcmgr:RemoveFeature("FinalFantasy");
+					end
+					if npc.LuaHelper:CheckFeature("WhosYourDaddy") == true then
+						npcmgr:RemoveFeature("WhosYourDaddy");
+					end
+					if npc.LuaHelper:CheckFeature("SonOfDestiny") == true then
+						npcmgr:RemoveFeature("SonOfDestiny");
+					end
+					npcmgr:AddFeature("最终兵器");
+					npcmgr:AddFeature("FinalFantasy");
+					npcmgr:AddFeature("WhosYourDaddy");
+					npcmgr:AddFeature("SonOfDestiny");
+					npc.LuaHelper:AddTitle("最终兵器","昔日仙界三清的传人，是守卫人族的最终兵器。",4);
+				elseif
+					me:GetSkillLevel("DouFa") >= 30 and 
+					me:GetSkillLevel("Fabao") >= 35 and 
+					me:GetSkillLevel("Barrier") >= 25 and 
+					me:GetSkillLevel("Fight") >= 35 and 
+					me:GetSkillLevel("Qi") >= 32 and 
+					me:GetSkillLevel("Medicine") >= 25 and 
+					me:GetSkillLevel("Zhen") >= 25 then 
+					me:AddMsg("[NAME]进入阵法，不一会，阵法便产生了反应，只见一道金光进入[NAME]的神识之中，[IT]感觉脑中海量信息涌来，一时间竟然昏了过去。");
+					me:UnLockGong("Gong_500000001_None");
+					local npcmgr = me.npcObj.PropertyMgr;
+					local npc = me.npcObj;
+					npc:LeaveFlying();
+					npc:LeaveMapExplore();
+					NpcMgr:RebornNpc(npc);
+					npc.JobEngine:ClearJob();
+					npcmgr.Practice:Up2Disciple("Gong_500000001_None");
+					npc:LeaveFlying();
+					if npc.LuaHelper:CheckFeature("500000001") == true then
+						npcmgr:RemoveFeature("500000001");
+					end
+					if npc.LuaHelper:CheckFeature("FinalFantasy") == true then
+						npcmgr:RemoveFeature("FinalFantasy");
+					end
+					if npc.LuaHelper:CheckFeature("WhosYourDaddy") == true then
+						npcmgr:RemoveFeature("WhosYourDaddy");
+					end
+					if npc.LuaHelper:CheckFeature("SonOfDestiny") == true then
+						npcmgr:RemoveFeature("SonOfDestiny");
+					end
+					npcmgr:AddFeature("500000001");
+					npcmgr:AddFeature("FinalFantasy");
+					npcmgr:AddFeature("WhosYourDaddy");
+					npcmgr:AddFeature("SonOfDestiny");
+					npc.LuaHelper:AddTitle("独孤九剑","体内含有独孤家的血脉，是独孤九剑的传承者。",4);
+				elseif
+					me:GetSkillLevel("DouFa") >= 25 and 
+					me:GetSkillLevel("Fabao") >= 25 and 
+					me:GetSkillLevel("Barrier") >= 35 and 
+					me:GetSkillLevel("Fight") >= 25 and 
+					me:GetSkillLevel("Qi") >= 45 and 
+					me:GetSkillLevel("Medicine") >= 30 and 
+					me:GetSkillLevel("Zhen") >= 30 then 
+					me:AddMsg("[NAME]进入阵法，不一会，阵法便产生了反应，只见一道金光进入[NAME]的神识之中，[IT]感觉脑中海量信息涌来，一时间竟然昏了过去。");
+					me:UnLockGong("Gong_500000002_None");
+					local npcmgr = me.npcObj.PropertyMgr;
+					local npc = me.npcObj;
+					npc:LeaveFlying();
+					npc:LeaveMapExplore();
+					NpcMgr:RebornNpc(npc);
+					npc.JobEngine:ClearJob();
+					npcmgr.Practice:Up2Disciple("Gong_500000002_None");
+					npc:LeaveFlying();
+					if npc.LuaHelper:CheckFeature("500000002") == true then
+						npcmgr:RemoveFeature("500000002");
+					end
+					if npc.LuaHelper:CheckFeature("FinalFantasy") == true then
+						npcmgr:RemoveFeature("FinalFantasy");
+					end
+					if npc.LuaHelper:CheckFeature("WhosYourDaddy") == true then
+						npcmgr:RemoveFeature("WhosYourDaddy");
+					end
+					if npc.LuaHelper:CheckFeature("SonOfDestiny") == true then
+						npcmgr:RemoveFeature("SonOfDestiny");
+					end
+					npcmgr:AddFeature("500000002");
+					npcmgr:AddFeature("FinalFantasy");
+					npcmgr:AddFeature("WhosYourDaddy");
+					npcmgr:AddFeature("SonOfDestiny");
+					npc.LuaHelper:AddTitle("逍遥之道","领悟了逍遥之意，是逍遥之道的传承者。",4);
+				else 
+					me:AddMsg(XT("阵法没有丝毫的反应，[NAME]只能放弃获取传承。"));
+					me:TriggerStory("Gong_Nihilism_Base2");
+				end
+				]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>特殊传承</Display>
+				<Tip>似乎不对外开放</Tip>
+				<Condition>
+					<![CDATA[
+					me:CheckFeature("虚无血脉") == true or 
+					me:CheckFeature("虚空血脉") == true or 
+					me:CheckFeature("异界转世") == true or 
+					me:CheckFeature("灵魂栈主") == true 
+					]]>
+				</Condition>
+				<OKResult><![CDATA[
+				me:AddMsg("[NAME]刚刚准备尝试传承，一只手便将[IT]托起，[IT]十分惊讶，回头看去，只见一名看不清面容的人在其身后，但不知怎的，[IT]能知道对方在笑。");
+				me:AddMsg("“竟然有着与我同源的血脉，这份传承可以继承下去了。”");
+				me:AddMsg("[NAME]惊诧不已，[IT]与对方竟然是同一血脉！");
+				me:AddMsg("[NAME]尊敬道：“请问前辈您是？”");
+				me:AddMsg("对方笑了笑，单手在[IT]面前一挥，虚无古城包含虚无神殿的全貌呈现在眼前。");
+				me:AddMsg("牠淡声道：“这座城是我的分身一手打造，如今找到传承者，我的这具分身也可以收回了。”");
+				me:AddMsg("神尊分身打量着[NAME]，似乎颇为满意。");
+				me:AddMsg("[NAME]不知所措，一时间竟然愣在原地。");
+				me:AddMsg("牠道：“那这具分身所学传承，也一手传给你吧。”");
+				me:AddMsg("[NAME]面对如此大礼，只能够深鞠一躬表达对这位前辈的尊敬");
+				me:AddMsg("牠微微一笑道：“勿要分神，这就传授给你。”");
+				me:AddMsg("只见神尊分身单手一挥，一道金光进入[NAME]的神识之中，[IT]感觉脑中海量信息涌来，一时间竟然昏了过去。");
+				me:UnLockGong("Gong_Nihilism_None");
+				world:UnlockBuilding("GLBuilding_MagicCushion");
+				world:UnlockBuilding("Nihilism_Building_MagicCushion");
+				world:UnlockBuilding("GLFillSoil");
+				world:UnlockBuilding("GLFillShallowWater");
+				world:UnlockBuilding("GLFillFertileSoil");
+				world:UnlockBuilding("GLFillLingSoil");
+				world:UnlockBuilding("GLFillDepthWater");
+				world:UnlockBuilding("GLFillLingWater");
+				world:UnlockBuilding("ChaoFanPlace");
+				local npcmgr = me.npcObj.PropertyMgr;
+				local npc = me.npcObj;
+				npc:LeaveFlying();
+				npc:LeaveMapExplore();
+				NpcMgr:RebornNpc(npc);
+				npc.JobEngine:ClearJob();
+				npcmgr.Practice:Up2Disciple("Gong_Nihilism_None");
+				npc:LeaveFlying();
+				if npc.LuaHelper:CheckFeature("虚空血脉") == true then
+					npcmgr:RemoveFeature("虚空血脉");
+				end
+				if npc.LuaHelper:CheckFeature("FinalFantasy") == true then
+					npcmgr:RemoveFeature("FinalFantasy");
+				end
+				if npc.LuaHelper:CheckFeature("WhosYourDaddy") == true then
+					npcmgr:RemoveFeature("WhosYourDaddy");
+				end
+				if npc.LuaHelper:CheckFeature("SonOfDestiny") == true then
+					npcmgr:RemoveFeature("SonOfDestiny");
+				end
+				npcmgr:AddFeature("虚空血脉");
+				npcmgr:AddFeature("FinalFantasy");
+				npcmgr:AddFeature("WhosYourDaddy");
+				npcmgr:AddFeature("SonOfDestiny");
+				npc.LuaHelper:AddTitle("虚无神殿殿主","虚无神尊的传人，虚无神殿的继承者。",4);
+				]]>
+				</OKResult>
+				<NOResult><![CDATA[
+					me:AddMsg(XT("守卫拦下了[NAME]，表示说此处不对外开放，[NAME]不能进入其中，[IT]只能原道返回。"));
+					me:TriggerStory("Gong_Nihilism_Base2");
+				]]>
+				</NOResult>
+			</li>
+			<li>
+				<Display>随机功法传承</Display> 
+				<OKResult>
+				<![CDATA[	
+				if me:GetLuck() >= me:RandomInt(8, 10)  then
+					me:AddMsg(XT("[NAME]上前接受阵法的检测，顺利接受了道统的传承。"));
+					WorldLua:UnlockRandomGong(4);
+				else
+					me:AddMsg(XT("[NAME]上前接受阵法的检测，但可惜最终并没有通过阵法的检测，只能无奈离去。"));
+				end
+				]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>返回</Display>
+				<OKResult><![CDATA[	
+				me:TriggerStory("City_Nihilism_Base2");
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+	<Story Name="Gong_Nihilism_Base3"  Parent="BaseFillingStory">
+		<DisplayName>道统传承</DisplayName>
+		<Desc>[NAME]进入了普通传承殿之中，其内有诸多玄妙功法传承，只要体质符合，皆可获得。如果复合条件[NAME]决定先去……</Desc>
+		<Selections>
+			<li>
+				<Display>仙修传承</Display>
+				<OKResult><![CDATA[	
+				me:TriggerStory("Gong_Nihilism_Xian1");
+				]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>体修传承</Display>
+				<OKResult><![CDATA[	
+				me:TriggerStory("Gong_Nihilism_Ti1");
+				]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>神修传承</Display>
+				<OKResult><![CDATA[	
+				me:TriggerStory("Gong_Nihilism_Shen1");
+				]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>复合传承大阵</Display>
+				<Tip>一次性获取所有可传承道统</Tip>
+				<OKResult><![CDATA[	
+				if 
+					( me:GetLuck()) >= 2 and 
+					( me:GetPhysique()) >= 2 and 
+					( me:GetIntelligence()) >= 2 and 
+					( me:GetPerception()) >= 2 and 
+					( me:GetCharisma()) >= 2 then 
+					if me:GetMatchingWithGong("Gong_1_Shui") >= 1 then
+					me:UnLockGong("Gong_1_Shui");
+					end 
+					if me:GetMatchingWithGong("Gong_2_Mu") >= 1 then
+					me:UnLockGong("Gong_2_Mu");
+					end
+					if me:GetMatchingWithGong("Gong_3_Jin") >= 1 then
+					me:UnLockGong("Gong_3_Jin");
+					end
+					if me:GetMatchingWithGong("Gong_4_None") >= 1 then
+					me:UnLockGong("Gong_4_None");
+					end
+					if me:GetMatchingWithGong("Gong_5_Tu") >= 1 then
+					me:UnLockGong("Gong_5_Tu");
+					end
+					if me:GetMatchingWithGong("Gong_6_Huo") >= 1 then
+					me:UnLockGong("Gong_6_Huo");
+					end
+					if me:GetMatchingWithGong("Gong_7_Huo") >= 1 then
+					me:UnLockGong("Gong_7_Huo");
+					end
+					if me:GetMatchingWithGong("Gong_8_Jin") >= 1 then
+					me:UnLockGong("Gong_8_Jin");
+					end
+					if me:GetMatchingWithGong("Gong_9_Mu") >= 1 then
+					me:UnLockGong("Gong_9_Mu");
+					end
+					if me:GetMatchingWithGong("Gong_10_Huo") >= 1 then
+					me:UnLockGong("Gong_10_Huo");
+					end
+					if me:GetMatchingWithGong("Gong_11_Tu") >= 1 then
+					me:UnLockGong("Gong_11_Tu");
+					end
+					if me:GetMatchingWithGong("Gong_12_None") >= 1 then
+					me:UnLockGong("Gong_12_None");
+					end
+					if me:GetMatchingWithGong("Gong_13_None") >= 1 then
+					me:UnLockGong("Gong_13_None");
+					end
+					if me:GetMatchingWithGong("Body_Gong_1") >= 1 then
+					me:UnLockGong("Body_Gong_1");
+					end
+					if me:GetMatchingWithGong("Body_Gong_2") >= 1 then
+					me:UnLockGong("Body_Gong_2");
+					end
+					if me:GetMatchingWithGong("Body_Gong_3") >= 1 then
+					me:UnLockGong("Body_Gong_3");
+					end
+					if me:GetMatchingWithGong("Body_Gong_5") >= 1 then
+					me:UnLockGong("Body_Gong_5");
+					end
+					if me:GetMatchingWithGong("God_Gong_1") >= 1 then
+					me:UnLockGong("God_Gong_1");
+					end
+					if me:GetMatchingWithGong("God_Gong_2") >= 1 then
+					me:UnLockGong("God_Gong_2");
+					end
+					if me:GetMatchingWithGong("God_Gong_3") >= 1 then
+					me:UnLockGong("God_Gong_3");
+					end
+					me:AddMsg(XT("[NAME]上前接受阵法的检测，顺利接受了其所能接受的道统传承。"));
+				else 
+				me:AddMsg(XT("[NAME]上前接受阵法的检测，但可惜最终并没有任何一个可以继承的道统，只能无奈离去。"));
+				me:TriggerStory("Gong_Nihilism_Base3");
+				end 
+				]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>返回</Display>
+				<OKResult><![CDATA[	
+				me:TriggerStory("Gong_Nihilism_Base2");
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+	<Story Name="Gong_Nihilism_Xian1"  Parent="BaseFillingStory">
+		<DisplayName>仙修传承</DisplayName>
+		<Desc>仙修的各大道统传承皆在其中，[NAME]只要能通过阵法的检测，皆可获得。</Desc>
+		<Selections>
+			<li>
+				<Display>《己寅九冲多宝真解》传承</Display> 
+				<OKResult>
+				<![CDATA[	
+				if me:GetMatchingWithGong("Gong_2_Mu") >= 1 then
+					me:AddMsg(XT("[NAME]上前接受阵法的检测，顺利接受了道统的传承。"));
+					me:UnLockGong("Gong_2_Mu");
+				else
+					me:AddMsg(XT("[NAME]上前接受阵法的检测，但可惜最终并没有通过阵法的检测，只能无奈离去。"));
+				end
+				]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>《玉清仙法》传承</Display> 
+				<OKResult>
+				<![CDATA[	
+				if me:GetMatchingWithGong("Gong_4_None") >= 1 then
+					me:AddMsg(XT("[NAME]上前接受阵法的检测，顺利接受了道统的传承。"));
+					me:UnLockGong("Gong_4_None");
+				else
+					me:AddMsg(XT("[NAME]上前接受阵法的检测，但可惜最终并没有通过阵法的检测，只能无奈离去。"));
+				end
+				]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>《偷天诀》传承</Display> 
+				<OKResult>
+				<![CDATA[	
+				if me:GetMatchingWithGong("Gong_5_Tu") >= 1 then
+					me:AddMsg(XT("[NAME]上前接受阵法的检测，顺利接受了道统的传承。"));
+					me:UnLockGong("Gong_5_Tu");
+				else
+					me:AddMsg(XT("[NAME]上前接受阵法的检测，但可惜最终并没有通过阵法的检测，只能无奈离去。"));
+				end
+				]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>《九转金丹直指》传承</Display> 
+				<OKResult>
+				<![CDATA[	
+				if me:GetMatchingWithGong("Gong_6_Huo") >= 1 then
+					me:AddMsg(XT("[NAME]上前接受阵法的检测，顺利接受了道统的传承。"));
+					me:UnLockGong("Gong_6_Huo");
+				else
+					me:AddMsg(XT("[NAME]上前接受阵法的检测，但可惜最终并没有通过阵法的检测，只能无奈离去。"));
+				end
+				]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>《太上忘情道》传承</Display> 
+				<OKResult>
+				<![CDATA[	
+				if me:GetMatchingWithGong("Gong_7_Huo") >= 1 then
+					me:AddMsg(XT("[NAME]上前接受阵法的检测，顺利接受了道统的传承。"));
+					me:UnLockGong("Gong_7_Huo");
+				else
+					me:AddMsg(XT("[NAME]上前接受阵法的检测，但可惜最终并没有通过阵法的检测，只能无奈离去。"));
+				end
+				]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>《太元五符云箓》传承</Display> 
+				<OKResult>
+				<![CDATA[	
+				if me:GetMatchingWithGong("Gong_12_None") >= 1 then
+					me:AddMsg(XT("[NAME]上前接受阵法的检测，顺利接受了道统的传承。"));
+					me:UnLockGong("Gong_12_None");
+				else
+					me:AddMsg(XT("[NAME]上前接受阵法的检测，但可惜最终并没有通过阵法的检测，只能无奈离去。"));
+				end
+				]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>《玄天真武两仪妙道》传承</Display> 
+				<Tip>武当DLC</Tip>
+				<OKResult>
+				<![CDATA[	
+				if me:GetMatchingWithGong("Gong_13_None") >= 1 then
+					me:AddMsg(XT("[NAME]上前接受阵法的检测，顺利接受了道统的传承。"));
+					me:UnLockGong("Gong_13_None");
+				else
+					me:AddMsg(XT("[NAME]上前接受阵法的检测，但可惜最终并没有通过阵法的检测，只能无奈离去。"));
+				end
+				]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>返回</Display>
+				<OKResult><![CDATA[	
+				me:TriggerStory("Gong_Nihilism_Base2");
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+	<Story Name="Gong_Nihilism_Ti1"  Parent="BaseFillingStory">
+		<DisplayName>体修传承</DisplayName>
+		<Desc>体修的各大道统传承皆在其中，[NAME]只要能通过阵法的检测，皆可获得。</Desc>
+		<Selections>
+			<li>
+				<Display>《太古形意六合真体》传承</Display> 
+				<OKResult>
+				<![CDATA[	
+				if me:GetMatchingWithGong("Body_Gong_1") >= 1 then
+					me:AddMsg(XT("[NAME]上前接受阵法的检测，顺利接受了道统的传承。"));
+					me:UnLockGong("Body_Gong_1");
+				else
+					me:AddMsg(XT("[NAME]上前接受阵法的检测，但可惜最终并没有通过阵法的检测，只能无奈离去。"));
+				end
+				]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>《蛮极金身》传承</Display> 
+				<OKResult>
+				<![CDATA[	
+				if me:GetMatchingWithGong("Body_Gong_2") >= 1 then
+					me:AddMsg(XT("[NAME]上前接受阵法的检测，顺利接受了道统的传承。"));
+					me:UnLockGong("Body_Gong_2");
+				else
+					me:AddMsg(XT("[NAME]上前接受阵法的检测，但可惜最终并没有通过阵法的检测，只能无奈离去。"));
+				end
+				]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>《妖祖圣体》传承</Display> 
+				<OKResult>
+				<![CDATA[	
+				if me:GetMatchingWithGong("Body_Gong_3") >= 1 then
+					me:AddMsg(XT("[NAME]上前接受阵法的检测，顺利接受了道统的传承。"));
+					me:UnLockGong("Body_Gong_3");
+				else
+					me:AddMsg(XT("[NAME]上前接受阵法的检测，但可惜最终并没有通过阵法的检测，只能无奈离去。"));
+				end
+				]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>《败灭邪体》传承</Display> 
+				<OKResult>
+				<![CDATA[	
+				if me:GetMatchingWithGong("Body_Gong_5") >= 1 then
+					me:AddMsg(XT("[NAME]上前接受阵法的检测，顺利接受了道统的传承。"));
+					me:UnLockGong("Body_Gong_5");
+				else
+					me:AddMsg(XT("[NAME]上前接受阵法的检测，但可惜最终并没有通过阵法的检测，只能无奈离去。"));
+				end
+				]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>返回</Display>
+				<OKResult><![CDATA[	
+				me:TriggerStory("Gong_Nihilism_Base2");
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+	<Story Name="Gong_Nihilism_Shen1"  Parent="BaseFillingStory">
+		<DisplayName>神修传承</DisplayName>
+		<Desc>神修的各大道统传承皆在其中，[NAME]只要能通过阵法的检测，皆可获得。</Desc>
+		<Selections>
+			<li>
+				<Display>《九天应元雷声普化玉书》传承</Display> 
+				<OKResult>
+				<![CDATA[	
+				if me:GetMatchingWithGong("God_Gong_1") >= 1 then
+					me:AddMsg(XT("[NAME]上前接受阵法的检测，顺利接受了道统的传承。"));
+					me:UnLockGong("God_Gong_1");
+				else
+					me:AddMsg(XT("[NAME]上前接受阵法的检测，但可惜最终并没有通过阵法的检测，只能无奈离去。"));
+				end
+				]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>《诸天八部成就法》传承</Display> 
+				<OKResult>
+				<![CDATA[	
+				if me:GetMatchingWithGong("God_Gong_2") >= 1 then
+					me:AddMsg(XT("[NAME]上前接受阵法的检测，顺利接受了道统的传承。"));
+					me:UnLockGong("God_Gong_2");
+				else
+					me:AddMsg(XT("[NAME]上前接受阵法的检测，但可惜最终并没有通过阵法的检测，只能无奈离去。"));
+				end
+				]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>《幽冥十方太乙救苦经》传承</Display> 
+				<OKResult>
+				<![CDATA[	
+				if me:GetMatchingWithGong("God_Gong_3") >= 1 then
+					me:AddMsg(XT("[NAME]上前接受阵法的检测，顺利接受了道统的传承。"));
+					me:UnLockGong("God_Gong_3");
+				else
+					me:AddMsg(XT("[NAME]上前接受阵法的检测，但可惜最终并没有通过阵法的检测，只能无奈离去。"));
+				end
+				]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>返回</Display>
+				<OKResult><![CDATA[	
+				me:TriggerStory("Gong_Nihilism_Base2");
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+</List></Stories>

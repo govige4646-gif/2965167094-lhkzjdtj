@@ -1,0 +1,105 @@
+﻿<Stories><List>
+	
+	<Story Name="Nihilism_God_Base"  Parent="BaseFillingStory">
+		<DisplayName>神境</DisplayName>
+		<Desc>以逆天之力，逆转轮回，干涉因果。</Desc>
+		<Selections>
+			<li>
+				<Display>五维全满</Display>
+				<OKResult><![CDATA[
+					me.npcObj.PropertyMgr:AddFeature("100000000");
+					me.npcObj.PropertyMgr:AddAge(-(me:GetAge()-12));
+					]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>技能全满</Display>
+				<OKResult><![CDATA[
+					me.npcObj.PropertyMgr:AddFeature("100000001");
+					me.npcObj.PropertyMgr:AddAge(-(me:GetAge()-12));
+					]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>水火不惧</Display>
+				<OKResult><![CDATA[
+					me.npcObj.PropertyMgr:AddFeature("100000002");
+					me.npcObj.PropertyMgr:AddAge(-(me:GetAge()-12));
+					]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>五维全满，技能全满，水火不惧</Display>
+				<OKResult><![CDATA[
+					me.npcObj.PropertyMgr:AddFeature("100000000");
+					me.npcObj.PropertyMgr:AddFeature("100000001");
+					me.npcObj.PropertyMgr:AddFeature("100000002");
+					me.npcObj.PropertyMgr:AddAge(-(me:GetAge()-12));
+					]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>增加全门派好感与人情</Display>
+				<Tip>全门派好感+10000，全门派人情+100。</Tip>
+				<OKResult><![CDATA[
+					me:AddSchoolRelation(1,10000);
+					me:AddSchoolRelation(2,10000);
+					me:AddSchoolRelation(3,10000);
+					me:AddSchoolRelation(4,10000);
+					me:AddSchoolRelation(5,10000);
+					me:AddSchoolRelation(6,10000);
+					me:AddSchoolRelation(7,10000);
+					me:AddSchoolRelation(8,10000);
+					me:AddSchoolRelation(9,10000);
+					me:AddSchoolRelation(10,10000);
+					me:AddSchoolRelation(11,10000);
+					me:AddSchoolRelation(12,10000);
+					me:AddSchoolRelation(13,10000);
+					me:AddSchoolRelation(14,10000);
+					TradeMgr.SchoolTrade:AddFriendPoint(1, 100);
+					TradeMgr.SchoolTrade:AddFriendPoint(2, 100);
+					TradeMgr.SchoolTrade:AddFriendPoint(3, 100);
+					TradeMgr.SchoolTrade:AddFriendPoint(4, 100);
+					TradeMgr.SchoolTrade:AddFriendPoint(5, 100);
+					TradeMgr.SchoolTrade:AddFriendPoint(6, 100);
+					TradeMgr.SchoolTrade:AddFriendPoint(7, 100);
+					TradeMgr.SchoolTrade:AddFriendPoint(8, 100);
+					TradeMgr.SchoolTrade:AddFriendPoint(9, 100);
+					TradeMgr.SchoolTrade:AddFriendPoint(10, 100);
+					TradeMgr.SchoolTrade:AddFriendPoint(11, 100);
+					TradeMgr.SchoolTrade:AddFriendPoint(12, 100);
+					TradeMgr.SchoolTrade:AddFriendPoint(13, 100);
+					TradeMgr.SchoolTrade:AddFriendPoint(14, 100);
+					]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>召唤蛟龙</Display>
+				<OKResult><![CDATA[
+					GameUlt.CallBoss("Boss_Long", nil, world:RandomInt(600, 900));
+					]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>召唤凶凤</Display>
+				<OKResult><![CDATA[
+					GameUlt.CallBoss("Boss_Feng", nil, world:RandomInt(600, 900));
+					]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>召唤烛龙</Display>
+				<OKResult><![CDATA[
+					GameUlt.CallBoss("Boss_Zhulong", nil, world:RandomInt(600, 900));
+					]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>容我再想想</Display>
+				<OKResult></OKResult>
+			</li>
+			</Selections>
+	</Story>
+
+  </List>
+</Stories>

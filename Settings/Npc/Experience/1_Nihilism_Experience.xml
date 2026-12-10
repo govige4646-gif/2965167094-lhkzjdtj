@@ -1,0 +1,167 @@
+﻿<Experiences><List>
+
+	<Experience Name="Nihilism_Gong_None">
+	    <DisplayName>虚无神卷</DisplayName>
+	    <Desc>此人记忆之中存有虚无古神留下虚无的传承，以此镇守灵魂客栈以防外人入侵。\n\n\n[size=10]初始增加：[color=#D06508]双龙魔影剑[/color][/size]\n[size=10]\n[size=10]解锁功法：[color=#D06508]《虚无灭神符箓法》《三清秘传》《独孤九剑》《逍遥残卷》《太元五符云箓》《玄天真武两仪妙道》[/color]\n解锁秘籍：[color=#D06508]《遮天大法》[/color][/size]</Desc>
+	    <Point>0</Point>
+	    <Hide>1</Hide>
+		<Equips>
+			<li Name= "Item_FormalClothes" Stuff="Item_YaoLeather1" Quality="1"/>
+			<li Name= "Item_FormalTrousers" Stuff="Item_YaoLeather1" Quality="1"/>
+			<li Name= "SP_Sword4" Stuff="Item_Other_BuZhiMing" Quality="10"/>
+		</Equips>
+	    <Gongs>
+		<li>Gong_Nihilism_None</li>
+		<li>Gong_SanQing_None</li>
+		<li>Gong_500000001_None</li>
+		<li>Gong_500000002_None</li>
+		<li>Gong_12_None</li>
+		<li>Gong_13_None</li>
+	    </Gongs>
+	    <Items>
+	    </Items>
+	    <Esoterics>
+			<li>Magic_ZTB</li>
+	    </Esoterics>
+		<NpcSlot>1</NpcSlot>
+  	</Experience>
+	
+	<Experience Name="200000002">
+	    <DisplayName>最终兵器</DisplayName>
+	    <Desc>人族最终兵器之一，如今隐居在灵魂客栈。\n\n\n[size=10]解锁功法：[color=#D06508]《三清秘传》《太元五符云箓》[/color][/size]</Desc>
+	    <Point>0</Point>
+	    <Hide>1</Hide>
+		<Equips>
+			<li Name= "Item_FormalClothes" Stuff="Item_YaoLeather1" Quality="1"/>
+			<li Name= "Item_FormalTrousers" Stuff="Item_YaoLeather1" Quality="1"/>
+			<li Name= "SP_Sword4" Stuff="Item_Other_BuZhiMing" Quality="10"/>
+		</Equips>
+	    <Gongs>
+		<li>Gong_SanQing_None</li>
+		<li>Gong_12_None</li>
+	    </Gongs>
+	    <Items>
+	    </Items>
+		<NpcSlot>0</NpcSlot>
+  	</Experience>
+	
+	<Experience Name="500000001">
+		<DisplayName>独孤长子</DisplayName>
+		<Desc>此人乃独孤家的长子，曾于不知名之地获得了一把绝世名剑，自幼便整日佩戴在身上，这也练就了他精妙绝伦的剑术，并被族内传授无上大法。\n\n\n[size=10]初始增加：[color=#D06508]双龙魔影剑[/color][/size]\n[size=10]解锁功法：[color=#D06508]《独孤九剑》[/color][/size]</Desc>
+		<Point>5</Point>
+		<RaceKind>Human</RaceKind>
+		<Hide>1</Hide>
+		<Equips>
+			<li Name= "Item_FormalClothes" Stuff="Item_YaoLeather1" Quality="1"/>
+			<li Name= "Item_FormalTrousers" Stuff="Item_YaoLeather1" Quality="1"/>
+			<li Name= "SP_Sword4" Stuff="Item_Other_BuZhiMing" Quality="10"/>
+		</Equips>
+		<Gongs>
+			<li>Gong_500000001_None</li>
+		</Gongs>
+		<NpcSlot>-2</NpcSlot>
+	</Experience>
+	
+	<Experience Name="500000002">
+		<DisplayName>逍遥书生</DisplayName>
+		<Desc>此人乃逍遥书生，行于人世之间，被昔日掌门收入门下，却也终日不入修行之途，只有一本神秘书册陪伴于身。哪怕灭门之日，也不曾忘记带于身旁。\n\n\n[size=10]解锁功法：[color=#D06508]《逍遥残卷》[/color][/size]</Desc>
+		<Point>5</Point>
+		<RaceKind>Human</RaceKind>
+		<Hide>1</Hide>
+		<Equips>
+			<li Name= "Item_FormalClothes" Stuff="Item_YaoLeather1" Quality="1"/>
+			<li Name= "Item_FormalTrousers" Stuff="Item_YaoLeather1" Quality="1"/>
+		</Equips>
+		<Gongs>
+			<li>Gong_500000002_None</li>
+		</Gongs>
+		<NpcSlot>-2</NpcSlot>
+	</Experience>
+	
+	<Experience Name="500000003">
+		<DisplayName>炼制秘宝</DisplayName>
+		<Desc>此人乃秘宝化形而成，因而备受炼器长老宠爱，在灭门之日时正是长老炼制秘宝的紧要关头，最终凭借着门中弟子的遮掩，成功炼制而成，但那位长老却也因耗尽心力而亡，而此人因敌人的搜寻，不得不带着秘宝，拼死逃出太一门。\n\n\n[size=10]增加秘宝：[color=#D06508]古神钉[/color][/size]</Desc>
+		<Point>5</Point>
+		<RaceKind>Human</RaceKind>
+		<Hide>1</Hide>
+		<Items>
+			<li Name= "Item_MiBao_GS" Count="1"/>
+		</Items>
+		<NpcSlot>-2</NpcSlot>
+	</Experience>
+	
+	<Experience Name="None0">
+		<DisplayName>独孤旁支</DisplayName>
+		<Desc>此人乃独孤一脉的旁支，血脉微薄，后因天赋较好被昔日掌门收入门下，直至灭门之日时，血脉中的力量才激发而出，感受到了独属于其血脉的剑意。\n\n\n[size=10]解锁功法：[color=#D06508]《独孤九剑》[/color][/size]</Desc>
+		<Point>5</Point>
+		<RaceKind>Human</RaceKind>
+		<Hide>0</Hide>
+		<Gongs>
+			<li>Gong_500000001_None</li>
+		</Gongs>
+	</Experience>
+	
+	<Experience Name="None1">
+		<DisplayName>逍遥之意</DisplayName>
+		<Desc>此人只意图逍遥，在门派之中也以清闲著称，灭门之日时，一道光点钻入神识之中，便晕了过去，再醒来时，脑中已经多了一份功法。\n\n\n[size=10]解锁功法：[color=#D06508]《逍遥残卷》[/color][/size]</Desc>
+		<Point>5</Point>
+		<RaceKind>Human</RaceKind>
+		<Hide>0</Hide>
+		<Gongs>
+			<li>Gong_500000002_None</li>
+		</Gongs>
+	</Experience>
+	
+	<Experience Name="None">
+	    <DisplayName>五维淬体</DisplayName>
+	    <Desc>此人曾被高人淬炼过身体，身体素质异于常人。</Desc>
+	    <Point>0</Point>
+	    <Hide>0</Hide>
+		<ModifierDef>
+			<BaseFive>10,10,10,10,10</BaseFive>
+			<Skills>
+				<!-- 人物技能 -->
+				<li Name="DouFa" Level="20"/><!-- 斗法 -->
+				<li Name="DanQi" Level="20"/><!-- 丹器 -->
+				<li Name="Fabao" Level="20"/><!-- 法宝 -->
+				<li Name="FightSkill" Level="20"/><!-- 术法 -->
+				<li Name="Barrier" Level="20"/><!-- 护体 -->
+				<li Name="Fight" Level="20"/><!-- 御物 -->
+				<li Name="Qi" Level="20"/><!-- 气感 -->
+				<li Name="SocialContact" Level="20"/><!-- 社交 -->
+				<li Name="Medicine" Level="20"/><!-- 岐黄 -->
+				<li Name="Cooking" Level="20"/><!-- 烹饪 -->
+				<li Name="Building" Level="20"/><!-- 建筑 -->
+				<li Name="Farming" Level="20"/><!-- 农事 -->
+				<li Name="Mining" Level="20"/><!-- 采掘 -->
+				<li Name="Art" Level="20"/><!-- 巧匠 -->
+				<li Name="Manual" Level="20"/><!-- 制造 -->
+				<li Name="Zhen" Level="20"/><!-- 阵法 -->
+			</Skills>
+			<Properties>
+				<li Name="BasepracticeSpeedCoefficient" AddP="-1000000"/><!--筑基速度加成-->
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="-1000000"/><!--修炼速度加成-->
+				<li Name="MindStateBaseValue" AddV="-1000000"/><!--心境的基础值-->
+				<li Name="MaxAge" AddV="9999"/><!--寿元-->
+				<li Name="BaseEmotionAddV" AddV="500"/><!--心情基础值-->
+				<li Name="IntelligenceSkillEXPConstant" AddP="500"/><!--学习速度-->
+				<li Name="MoveSpeed" AddP="100"/><!--移动速度-->
+				<li Name="RecoveryPower" AddP="100"/><!--自然恢复力-->
+				<li Name="MagicDamageRecoveryPowerAddV" AddV="100"/><!--内门伤自然恢复力-->
+				<li Name="ToleranceTMin" AddV="-9999"/><!--最低极限温度-->
+				<li Name="ToleranceTMax" AddV="9999"/><!--最高极限温度-->
+				<li Name="ComfyTMin" AddV="-9999"/><!--最低舒适温度-->
+				<li Name="ComfyTMax" AddV="9999"/><!--最高舒适温度-->
+				<li Name="FatigueConsumeConstant" AddP="-1"/><!--精力消耗速度加成-->
+				<li Name="NpcFight_BaseHitChance" AddV="1000000"/><!--战斗命中-->
+				<li Name="NpcFight_BaseDodgeChance" AddV="1000000"/><!--战斗闪避-->
+			</Properties>
+		</ModifierDef>
+	    <Gongs>
+	    </Gongs>
+	    <Items>
+	    </Items>
+		<NpcSlot>0</NpcSlot>
+  	</Experience>
+	
+</List></Experiences>

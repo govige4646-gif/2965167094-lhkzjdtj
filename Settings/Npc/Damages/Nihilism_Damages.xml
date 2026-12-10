@@ -1,0 +1,47 @@
+<DamageDefs><List>
+	<Damage Name="CutOff">
+		<DisplayName>摘除</DisplayName>
+		<TreatConstant>0</TreatConstant>
+		<ValueMin>1</ValueMin>
+		<ValueMax>1</ValueMax>
+		<Pain>0</Pain>
+		<Trend>0</Trend>
+	</Damage>
+	
+	<Damage Name="Lu_Cutoff">
+		<DisplayName>六道噬灭</DisplayName>
+		<Lable>None</Lable>
+		<TreatConstant>0</TreatConstant>
+		<ValueMin>1</ValueMin>
+		<ValueMax>1</ValueMax>
+		<Pain>0</Pain>
+		<Trend>0</Trend>
+		<Previous></Previous>
+		<Next></Next>
+	</Damage>
+	
+	<Damage Name="Void_Cutoff">
+		<DisplayName>虚空噬灭</DisplayName>
+		<Lable>None</Lable>
+		<TreatConstant>0</TreatConstant>
+		<ValueMin>1</ValueMin>
+		<ValueMax>1</ValueMax>
+		<Pain>1</Pain>
+		<Trend>0</Trend>
+		<Previous></Previous>
+		<Next></Next>
+	</Damage>
+
+	<Damage Name="Nihilism_Cutoff">
+		<DisplayName>虚无噬灭</DisplayName>
+		<Lable>None</Lable>
+		<TreatConstant>0</TreatConstant>
+		<ValueMin>1</ValueMin>
+		<ValueMax>1</ValueMax>
+		<Pain>1</Pain>
+		<Trend>1</Trend>
+		<Previous></Previous>
+		<Next></Next>
+	</Damage>
+	
+</List></DamageDefs>

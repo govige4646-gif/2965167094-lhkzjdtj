@@ -1,0 +1,459 @@
+﻿<FeatureDefs><List>
+	
+	<Feature Name="虚无血脉" Type="Backstory">
+		<DisplayName>虚无血脉</DisplayName>
+		<Desc>此人拥有了虚无血脉，是所有修仙者的最终幻想。</Desc>
+		<HideInUI>1</HideInUI>
+		<ModifierDef>
+			<BaseFive>10,10,10,10,10</BaseFive>
+			<GiveFavours>
+				<li>Loyal</li>
+				<li>DongShiZhang</li>
+				<li>HaoShuang</li>
+				<li>BeReceived</li>
+			</GiveFavours>
+			<Skills>
+			<!-- 人物技能 -->
+				<li Name="DouFa" LevelOver="1000000"/><!-- 斗法 -->
+				<li Name="DanQi" LevelOver="1000000"/><!-- 丹器 -->
+				<li Name="Fabao" LevelOver="1000000"/><!-- 法宝 -->
+				<li Name="FightSkill" LevelOver="1000000"/><!-- 术法 -->
+				<li Name="Barrier" LevelOver="1000000"/><!-- 护体 -->
+				<li Name="Fight" LevelOver="1000000"/><!-- 御物 -->
+				<li Name="Qi" LevelOver="1000000"/><!-- 气感 -->
+				<li Name="SocialContact" LevelOver="1000000"/><!-- 社交 -->
+				<li Name="Medicine" LevelOver="1000000"/><!-- 岐黄 -->
+				<li Name="Cooking" LevelOver="1000000"/><!-- 烹饪 -->
+				<li Name="Building" LevelOver="1000000"/><!-- 建筑 -->
+				<li Name="Farming" LevelOver="1000000"/><!-- 农事 -->
+				<li Name="Mining" LevelOver="1000000"/><!-- 采掘 -->
+				<li Name="Art" LevelOver="1000000"/><!-- 巧匠 -->
+				<li Name="Manual" LevelOver="1000000"/><!-- 制造 -->
+				<li Name="Zhen" LevelOver="1000000"/><!-- 阵法 -->
+			</Skills>
+			<Properties>
+				<!--属性相关-->
+				<li Name="MaxAge" AddV="1000000"/><!--寿元-->
+				<li Name="MaxHp" AddV="1000000"/>
+				<li Name="BaseEmotionAddV" AddV="1000000"/><!--心情基础值-->
+				<li Name="IntelligenceSkillEXPConstant" AddP="1000000"/><!--学习速度-->
+				<li Name="VisionRadius" AddP="1000000"/><!--感知范围-->
+				<li Name="MoveSpeed" AddP="1000000"/><!--移动速度-->
+				<li Name="RecoveryPower" AddP="1000000"/><!--自然恢复力-->
+				<li Name="PainTolerance" AddV="1000000" AddP="1000000"/><!--疼痛极限-->
+				<li Name="NightmareHappenPercent" AddP="-1000000"/><!--噩梦发生几率-->
+				<li Name="NiceDreamHappenPercent" AddP="1000000"/><!--美梦发生几率-->
+				<li Name="FatigueConsumeConstant" AddP="-1000000"/><!--精力消耗速度加成-->
+				<li Name="FatigueRecoveryConstant" AddP="1000000"/><!--精力补充加成-->
+				<li Name="NutritionConsumeConstant" AddP="-1000000"/><!--食物消耗速度加成-->
+				<li Name="NutritionRecoveryConstant" AddP="1000000"/><!--食物补充加成-->
+				<li Name="WaterConsumeConstant" AddP="-1000000"/><!--饮水消耗速度加成-->
+				<li Name="WaterRecoveryConstant" AddP="1000000"/><!--饮水补充加成-->
+				<li Name="HappyConsumeConstant" AddP="-1000000"/><!--娱乐消耗速度加成-->
+				<li Name="HappyRecoveryConstant" AddP="1000000"/><!--娱乐补充加成-->
+				<li Name="PracticeFoodConsumeConstant" AddP="-1000000"/><!--精元消耗速度加成-->
+				<li Name="PracticeFoodRecoveryConstant" AddP="1000000"/><!--精元补充加成-->
+				<li Name="MagicDamageRecoveryPowerAddV" AddV="1000000"/><!--内门伤自然恢复力-->
+				<li Name="ComfyTMin" AddV="-1000000"/><!--最低舒适温度-->
+				<li Name="ComfyTMax" AddV="1000000"/><!--最高舒适温度-->
+				<li Name="ToleranceTMin" AddV="-1000000"/><!--最低极限温度-->
+				<li Name="ToleranceTMax" AddV="1000000"/><!--最高极限温度-->
+				<!--工作相关-->
+				<li Name="GlobalEfficiency" AddP="1000000"/><!--全局工作速度-->
+				<li Name="ButcherYieldEfficiency" AddP="1000000"/><!--屠宰技巧，皮毛肉类的产量比率-->
+				<li Name="PlantHarvestYieldEfficiency" AddP="1000000"/><!--收获技巧，农作物的产量比率。-->
+				<li Name="MiningYieldEfficiency" AddP="1000000"/><!--采掘技巧，金属的产量比率。注意只有在挖矿时才有，挖岩石时不生效。-->                                
+				<li Name="MadeQualityAddValue" AddP="1000000"/><!--制作品质加值，成品完成时的品质加值。这个加值在执行任何产物有品质值的制作任务时都会生效，例如打铁，做衣服，当然也包括做艺术品本身。-->
+				<li Name="ManufactureRealQualityPercentMin" AddP="1000000"/><!--制作品质，制作产物随机范围-->
+				<li Name="ManufactureRealQualityPercentMax" AddP="1000000"/>
+				<!--修真相关-->
+				<li Name="GodPenaltyAddV" AddV="-1000000"/><!--天谴加值-->
+				<li Name="PotentialOfBasepracticeAddValue" AddV="1000000"/><!--潜力加值，影响筑基速度。-->
+				<li Name="BasepracticeSpeedCoefficient" AddP="1000000"/><!--筑基速度加成-->
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="1000000"/><!--修炼速度加成-->
+				<li Name="MindStateBaseValue" AddV="1000000"/><!--心境的基础值-->
+				<li Name="SpeedOfMindStateCoefficient" AddP="-0.5"/><!--心境稳定程度-->
+				<li Name="InspirationCoefficient" AddP="1000000"/><!--领悟悟性倍率，悟性越高的人越容易在生活中发生领悟。-->
+				<li Name="LingAbsorbSpeed" AddP="1000000"/><!--灵气吸收速度加成-->
+				<li Name="NpcLingMaxValue" BAddV="100000"/><!--基础灵气值-->
+				<li Name="NpcLingMaxValue" AddP="1000000"/><!--灵气最大值-->
+				<li Name="FabaoMake_SpeedAddV" AddV="1000000"/><!--法宝炼制速度加值-->
+				<li Name="FabaoMake_SuccessRateAddV" AddV="1000000"/><!--法宝炼制成功率加值-->
+				<li Name="FabaoMake_LingInheritRateAddV" AddV="1000000"/><!--法宝炼制品阶加成，原材料灵气对法宝品阶加成的幅度。-->
+				<li Name="FabaoMake_QualityAddV" AddV="1000000"/><!--法宝炼制品质加值，成品品质的加值。-->
+				<li Name="FabaoMake_TwelveRateChance" AddV="1000000"/><!--神器炼成基础几率-->
+				<li Name="DanMake_SpeedAddV" AddV="1000000"/><!--丹药炼制速度-->
+				<li Name="DanMake_SuccessRate" AddV="1000000"/><!--炼丹技能炼制成功率，炼丹技能带来的成功率。-->
+				<li Name="DanMake_Yield" AddV="1000000"/><!--炼丹技能炼制产量加成，炼丹技能带来的产量加成。-->
+				<li Name="PracticeRateAddPFromDan" AddP="1000000"/><!--瓶颈突破概率加成系数-->
+				<li Name="WorldMapFlySpeedAddP" AddV="1000000"/><!--历练飞行速度，下山历练赶路时，御剑飞行的速度加成。-->
+				<li Name="ExperienceNeckTimeCostCoefficient" AddP="-1000000"/><!--历练型瓶颈时间放大系数，-->
+				<li Name="NeckCountdownAddV" AddV="120000"/><!--瓶颈倒计时推迟时间。秒-->
+				<li Name="AbilityLvAddV" AddV="-1000000"/><!--道行加值-->
+				<li Name="ExperienceFindSpeedAddV" AddV="1000000"/><!--历练探索速度-->
+				<!--<li Name="ExperiencePrestigeAddP" AddV="1"/>历练声望放大系数-->
+				<!--<li Name="EsotericaNum" AddV="1"/>秘籍数量限制-->
+				<!-- 战斗 -->
+				<li Name="NpcFight_FabaoLingRecoverK" AddV="1000000"/><!--法宝回灵倍率-->
+				<li Name="NpcFight_BaseHitChance" AddV="1000000"/><!--战斗命中-->
+				<li Name="NpcFight_BaseDodgeChance" AddV="1000000"/><!--战斗闪避-->
+				<li Name="NpcFight_FabaoPowerAddP" BAddP="1000000"/><!--法宝威力加成-->
+				<li Name="NpcFight_FabaoLingRecoverAddP" AddP="1000000"/><!--法宝灵气恢复速度加成-->
+				<li Name="NpcFight_FabaoCoolDownAddP" AddP="1000000"/><!--法宝攻击间隔加成-->
+				<li Name="NpcFight_FabaoMaxLingAddP" AddP="1000000"/><!--法宝灵气最大值加成-->
+				<li Name="NpcFight_FabaoRepelDistanceAddV" AddV="1000000"/><!--法宝击退距离加成-->
+				<li Name="NpcFight_FabaoFlySpeedAddP" AddP="1000000"/><!--法宝飞行速度加成-->
+				<li Name="NpcFight_FabaoTurnSpeedAddP" AddP="1000000"/><!--法宝转向速度加成-->
+				<li Name="NpcFight_FabaoRepelResistanceAddV" AddP="1000000"/><!--法宝击退距离抗性-->
+				<li Name="NpcFight_FabaoTrailingLengthAddP" AddP="1000000"/><!--法宝拖尾长度加成-->
+				<li Name="NpcFight_SpellLingCostAddP" AddP="-1000000"/><!--术法灵气消耗加成-->
+				<li Name="NpcFight_SpellCastTimeAddP" AddP="1000000"/><!--术法吟唱时间加成-->
+				<li Name="NpcFight_SpellPowerAddP" AddP="1000000"/><!--术法伤害加成-->
+				<li Name="NpcFight_SpellCoolDownAddP" AddP="1000000"/><!--术法冷却时间加成-->
+				<li Name="NpcFight_ShieldConversionRate" AddP="1000000"/><!--护盾强度加值-->
+				<li Name="NpcFight_ShieldConversionRateAddP" AddV="1000000"/><!--护盾强度加成-->
+				<li Name="NpcFight_FabaoNum" AddV="5"/><!--法宝数量-->
+				<li Name="NpcFight_ShieldResistanceToJin" AddV="1000000"/><!--护盾金属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToMu" AddV="1000000"/><!--护盾木属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToShui" AddV="1000000"/><!--护盾水属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToHuo" AddV="1000000"/><!--护盾火属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToTu" AddV="1000000"/><!--护盾土属性伤害抗性-->
+			</Properties>
+		</ModifierDef>
+	</Feature>
+	
+	<Feature Name="虚空血脉" Type="Backstory">
+		<DisplayName>虚空血脉</DisplayName>
+		<Desc>此人拥有了虚无血脉，是所有修仙者的云霓之望。</Desc>
+		<HideInUI>1</HideInUI>
+		<ModifierDef>
+			<GiveFavours>
+				<li>Loyal</li>
+				<li>DongShiZhang</li>
+				<li>HaoShuang</li>
+				<li>BeReceived</li>
+			</GiveFavours>
+			<BaseFive>10,10,10,10,10</BaseFive>
+			<Skills>
+				<!-- 人物技能 -->
+				<li Name="DouFa" LevelOver="980"/><!-- 斗法 -->
+				<li Name="DanQi" LevelOver="980"/><!-- 丹器 -->
+				<li Name="Fabao" LevelOver="980"/><!-- 法宝 -->
+				<li Name="FightSkill" LevelOver="980"/><!-- 术法 -->
+				<li Name="Barrier" LevelOver="980"/><!-- 护体 -->
+				<li Name="Fight" LevelOver="980"/><!-- 御物 -->
+				<li Name="Qi" LevelOver="980"/><!-- 气感 -->
+				<li Name="SocialContact" LevelOver="980"/><!-- 社交 -->
+				<li Name="Medicine" LevelOver="980"/><!-- 岐黄 -->
+				<li Name="Cooking" LevelOver="980"/><!-- 烹饪 -->
+				<li Name="Building" LevelOver="980"/><!-- 建筑 -->
+				<li Name="Farming" LevelOver="980"/><!-- 农事 -->
+				<li Name="Mining" LevelOver="980"/><!-- 采掘 -->
+				<li Name="Art" LevelOver="980"/><!-- 巧匠 -->
+				<li Name="Manual" LevelOver="980"/><!-- 制造 -->
+				<li Name="Zhen" LevelOver="980"/><!-- 阵法 -->
+			</Skills>
+			<Properties>
+				<!-- 属性 -->
+				<li Name="MaxAge" AddV="9999"/><!--寿元-->
+				<li Name="BaseEmotionAddV" AddV="500"/><!--心情基础值-->
+				<li Name="IntelligenceSkillEXPConstant" AddP="500"/><!--学习速度-->
+				<li Name="MoveSpeed" AddP="100"/><!--移动速度-->
+				<li Name="RecoveryPower" AddP="100"/><!--自然恢复力-->
+				<li Name="MagicDamageRecoveryPowerAddV" AddV="100"/><!--内门伤自然恢复力-->
+				<li Name="FatigueConsumeConstant" AddP="-1"/><!--精力消耗速度加成-->
+				<li Name="NutritionConsumeConstant" AddP="-1"/><!--食物消耗速度加成-->
+				<li Name="WaterConsumeConstant" AddP="-1"/><!--饮水消耗速度加成-->
+				<li Name="HappyConsumeConstant" AddP="-1"/><!--娱乐消耗速度加成-->
+				<li Name="ToleranceTMin" AddV="-9999"/><!--最低极限温度-->
+				<li Name="ToleranceTMax" AddV="9999"/><!--最高极限温度-->
+				<li Name="ComfyTMin" AddV="-9999"/><!--最低舒适温度-->
+				<li Name="ComfyTMax" AddV="9999"/><!--最高舒适温度-->
+				<!-- 修仙 -->
+				<li Name="AbilityLvAddV" AddV="-2000"/><!--道行-->
+				<li Name="GodPenaltyAddV" AddV="-2000"/><!--天谴-->
+				<li Name="PotentialOfBasepracticeAddValue" AddV="2000"/><!--潜力加值-->
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="2000"/><!--修炼速度加成-->
+				<li Name="MindStateBaseValue" AddV="2000"/><!--心境的基础值-->
+				<li Name="SpeedOfMindStateCoefficient" AddP="-1"/><!--心境稳定程度-->
+				<li Name="InspirationCoefficient" AddP="2000"/><!--领悟悟性倍率，悟性越高的人越容易在生活中发生领悟。-->
+				<li Name="NpcLingMaxValue" BAddV="100000"/><!--灵气值-->
+				<li Name="LingAbsorbSpeed" AddV="50000"/><!--灵气恢复-->
+				<li Name="FabaoMake_SpeedAddV" AddV="100"/><!--法宝炼制速度加值-->
+				<li Name="FabaoMake_SuccessRateAddV" AddV="100"/><!--法宝炼制成功率加值-->
+				<li Name="FabaoMake_LingInheritRateAddV" AddV="100"/><!--法宝炼制品阶加成，原材料灵气对法宝品阶加成的幅度。-->
+				<li Name="FabaoMake_QualityAddV" AddV="100"/><!--法宝炼制品质加值，成品品质的加值。-->
+				<li Name="FabaoMake_TwelveRateChance" AddV="100"/><!--神器炼成基础几率-->
+				<li Name="DanMake_SpeedAddV" AddV="100"/><!--丹药炼制速度-->
+				<li Name="DanMake_SuccessRate" AddV="100"/><!--炼丹技能炼制成功率，炼丹技能带来的成功率。-->
+				<li Name="DanMake_Yield" AddV="100"/><!--炼丹技能炼制产量加成，炼丹技能带来的产量加成。-->
+				<li Name="WorldMapFlySpeedAddP" AddV="100"/><!--历练速度-->
+				<!-- 战斗 -->
+				<li Name="NpcFight_FabaoNum" AddV="5"/><!--法宝数量-->
+				<li Name="NpcFight_FabaoLingRecoverK" AddV="1000000"/><!--法宝回灵倍率-->
+				<li Name="NpcFight_BaseHitChance" AddV="10000"/><!--战斗命中-->
+				<li Name="NpcFight_BaseDodgeChance" AddV="10000"/><!--战斗闪避-->
+				<li Name="NpcFight_FabaoPowerAddP" BAddP="10000"/><!--法宝威力加成-->
+				<li Name="NpcFight_FabaoLingRecoverAddP" AddP="10000"/><!--法宝灵气恢复速度加成-->
+				<li Name="NpcFight_FabaoCoolDownAddP" AddP="10000"/><!--法宝攻击间隔加成-->
+				<li Name="NpcFight_FabaoMaxLingAddP" AddP="10000"/><!--法宝灵气最大值加成-->
+				<li Name="NpcFight_FabaoRepelDistanceAddV" AddV="10000"/><!--法宝击退距离加成-->
+				<li Name="NpcFight_FabaoFlySpeedAddP" AddP="10000"/><!--法宝飞行速度加成-->
+				<li Name="NpcFight_FabaoTurnSpeedAddP" AddP="10000"/><!--法宝转向速度加成-->
+				<li Name="NpcFight_FabaoRepelResistanceAddV" AddP="10000"/><!--法宝击退距离抗性-->
+				<li Name="NpcFight_FabaoTrailingLengthAddP" AddP="20000"/><!--法宝拖尾长度加成-->
+				<li Name="NpcFight_SpellLingCostAddP" AddP="-10000"/><!--术法灵气消耗加成-->
+				<li Name="NpcFight_SpellCastTimeAddP" AddP="10000"/><!--术法吟唱时间加成-->
+				<li Name="NpcFight_SpellPowerAddP" AddP="10000"/><!--术法伤害加成-->
+				<li Name="NpcFight_SpellCoolDownAddP" AddP="10000"/><!--术法冷却时间加成-->
+				<li Name="NpcFight_ShieldConversionRate" AddP="10000"/><!--护盾强度加值-->
+				<li Name="NpcFight_ShieldConversionRateAddP" AddV="10000"/><!--护盾强度加成-->
+				<li Name="NpcFight_FabaoNum" AddV="5"/>
+			</Properties>
+		</ModifierDef>
+	</Feature>
+
+		<Feature Name="异界转世" Type="Backstory">
+		<DisplayName>异界转世</DisplayName>
+		<Desc>此人是由异界转世而来，神秘莫测。</Desc>
+		<HideInUI>1</HideInUI>
+		<ModifierDef>
+			<GiveFavours>
+				<li>Loyal</li>
+				<li>DongShiZhang</li>
+				<li>HaoShuang</li>
+				<li>BeReceived</li>
+			</GiveFavours>
+			<BaseFive>10,10,10,10,10</BaseFive>
+			<Skills>
+				<!-- 人物技能 -->
+				<li Name="DouFa" LevelOver="480"/><!-- 斗法 -->
+				<li Name="DanQi" LevelOver="480"/><!-- 丹器 -->
+				<li Name="Fabao" LevelOver="480"/><!-- 法宝 -->
+				<li Name="FightSkill" LevelOver="480"/><!-- 术法 -->
+				<li Name="Barrier" LevelOver="480"/><!-- 护体 -->
+				<li Name="Fight" LevelOver="480"/><!-- 御物 -->
+				<li Name="Qi" LevelOver="480"/><!-- 气感 -->
+				<li Name="SocialContact" LevelOver="480"/><!-- 社交 -->
+				<li Name="Medicine" LevelOver="480"/><!-- 岐黄 -->
+				<li Name="Cooking" LevelOver="480"/><!-- 烹饪 -->
+				<li Name="Building" LevelOver="480"/><!-- 建筑 -->
+				<li Name="Farming" LevelOver="480"/><!-- 农事 -->
+				<li Name="Mining" LevelOver="480"/><!-- 采掘 -->
+				<li Name="Art" LevelOver="480"/><!-- 巧匠 -->
+				<li Name="Manual" LevelOver="480"/><!-- 制造 -->
+				<li Name="Zhen" LevelOver="480"/><!-- 阵法 -->
+			</Skills>
+			<Properties>
+				<!-- 属性 -->
+				<li Name="MaxAge" AddV="9999"/><!--寿元-->
+				<li Name="BaseEmotionAddV" AddV="500"/><!--心情基础值-->
+				<li Name="IntelligenceSkillEXPConstant" AddP="500"/><!--学习速度-->
+				<li Name="MoveSpeed" AddP="100"/><!--移动速度-->
+				<li Name="RecoveryPower" AddP="100"/><!--自然恢复力-->
+				<li Name="MagicDamageRecoveryPowerAddV" AddV="100"/><!--内门伤自然恢复力-->
+				<li Name="FatigueConsumeConstant" AddP="-1"/><!--精力消耗速度加成-->
+				<li Name="NutritionConsumeConstant" AddP="-1"/><!--食物消耗速度加成-->
+				<li Name="WaterConsumeConstant" AddP="-1"/><!--饮水消耗速度加成-->
+				<li Name="HappyConsumeConstant" AddP="-1"/><!--娱乐消耗速度加成-->
+				<li Name="ToleranceTMin" AddV="-9999"/><!--最低极限温度-->
+				<li Name="ToleranceTMax" AddV="9999"/><!--最高极限温度-->
+				<li Name="ComfyTMin" AddV="-9999"/><!--最低舒适温度-->
+				<li Name="ComfyTMax" AddV="9999"/><!--最高舒适温度-->
+				<!-- 修仙 -->
+				<li Name="GodPenaltyAddV" AddV="-2000"/><!--天谴-->
+				<li Name="MindStateBaseValue" AddV="2000"/><!--心境的基础值-->
+				<li Name="SpeedOfMindStateCoefficient" AddP="-1"/><!--心境稳定程度-->
+				<li Name="InspirationCoefficient" AddP="2000"/><!--领悟悟性倍率，悟性越高的人越容易在生活中发生领悟。-->
+				<li Name="NpcLingMaxValue" BAddV="1000"/><!--灵气值-->
+				<li Name="LingAbsorbSpeed" AddV="5000"/><!--灵气恢复-->
+				<li Name="WorldMapFlySpeedAddP" AddV="100"/><!--历练速度-->
+				<!-- 战斗 -->
+				<li Name="NpcFight_FabaoLingRecoverK" AddV="1000000"/><!--法宝回灵倍率-->
+				<li Name="NpcFight_SpellLingCostAddP" AddP="-10000"/><!--术法灵气消耗加成-->
+				<li Name="NpcFight_SpellCastTimeAddP" AddP="10000"/><!--术法吟唱时间加成-->
+				<li Name="NpcFight_SpellPowerAddP" AddP="10000"/><!--术法伤害加成-->
+				<li Name="NpcFight_SpellCoolDownAddP" AddP="10000"/><!--术法冷却时间加成-->
+				<li Name="NpcFight_ShieldConversionRate" AddP="10000"/><!--护盾强度加值-->
+				<li Name="NpcFight_ShieldConversionRateAddP" AddV="10000"/><!--护盾强度加成-->
+				<li Name="NpcFight_FabaoNum" AddV="5"/>
+			</Properties>
+		</ModifierDef>
+	</Feature>
+	
+	<Feature Name="FinalFantasy" Type="Backstory">
+		<DisplayName>血脉觉醒</DisplayName>
+		<Desc>此人血脉中的力量已经觉醒。</Desc>
+		<HideInUI>1</HideInUI>
+		<ModifierDef>
+			<BaseFive>10,10,10,10,10</BaseFive>
+			<GiveFavours>
+				<li>Loyal</li>
+				<li>DongShiZhang</li>
+				<li>HaoShuang</li>
+				<li>BeReceived</li>
+			</GiveFavours>
+			<Skills>
+				<!-- 人物技能 -->
+				<li Name="DouFa" Level="20"/><!-- 斗法 -->
+				<li Name="DanQi" Level="20"/><!-- 丹器 -->
+				<li Name="Fabao" Level="20"/><!-- 法宝 -->
+				<li Name="FightSkill" Level="20"/><!-- 术法 -->
+				<li Name="Barrier" Level="20"/><!-- 护体 -->
+				<li Name="Fight" Level="20"/><!-- 御物 -->
+				<li Name="Qi" Level="20"/><!-- 气感 -->
+				<li Name="SocialContact" Level="20"/><!-- 社交 -->
+				<li Name="Medicine" Level="20"/><!-- 岐黄 -->
+				<li Name="Cooking" Level="20"/><!-- 烹饪 -->
+				<li Name="Building" Level="20"/><!-- 建筑 -->
+				<li Name="Farming" Level="20"/><!-- 农事 -->
+				<li Name="Mining" Level="20"/><!-- 采掘 -->
+				<li Name="Art" Level="20"/><!-- 巧匠 -->
+				<li Name="Manual" Level="20"/><!-- 制造 -->
+				<li Name="Zhen" Level="20"/><!-- 阵法 -->
+			</Skills>
+			<Properties>
+				<li Name="MoveSpeed" AddP="1"/>
+				<li Name="WorldMapFlySpeedAddP" AddV="10"/>
+				<li Name="VisionRadius" AddP="1"/>
+				<li Name="CleanSpeed" AddP="1"/>
+				<li Name="MaxAge" AddV="1000"/>
+				<li Name="ToleranceTMin" AddV="-1000"/>
+				<li Name="ToleranceTMax" AddV="2000"/>
+				<li Name="SpeedOfMindStateCoefficient" AddP="-1"/>
+				<li Name="NpcFight_BaseHitChance" AddV="1"/>
+				<li Name="NpcFight_BaseDodgeChance" AddV="1"/>
+				<li Name="PracticeRateAddPFromDan" AddP="1"/>
+				<li Name="InspirationCoefficient" AddP="1"/>
+				<li Name="GlobalEfficiency" AddP="1"/>
+				<li Name="IntelligenceSkillEXPConstant" AddP="10"/>
+				<li Name="FatigueConsumeConstant" AddV="-1"/>
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="1"/>
+				<li Name="GodPenaltyAddV" AddV="-20"/>
+				<li Name="NpcLingMaxValue" BAddV="10000"/>
+				<li Name="NpcLingMaxValue" BAddP="10"/>
+				<li Name="MindStateBaseValue" AddV="15"/>
+				<li Name="BasepracticeSpeedCoefficient" AddP="1"/>
+				<li Name="TreatmentExpectQuality" AddP="1"/>
+				<li Name="TreatSuccessChance" AddP="1"/>
+				<li Name="CookingSuccessChance" AddP="1"/>
+				<li Name="ConstructSuccessChance" AddP="1"/>
+				<li Name="MadeQualityAddValue" AddP="1"/>
+				<li Name="ManufactureExpectQuality" AddP="1"/>
+				<li Name="DisasterFightingSuccessChance" AddP="1"/>
+				<li Name="SpeedOfMindStateCoefficient" AddP="1"/>
+				<li Name="EmotionAmplificationFactor" AddP="1"/>
+				<li Name="LingAbsorbSpeed" AddP="20"/>
+				<li Name="SocialContactBaseSuccess" AddP="1"/>
+				<li Name="NpcFight_SpellPowerAddP" BAddP="1"/>
+	          	<li Name="NpcFight_ShieldConversionRate" BAddP="1"/>
+	          	<li Name="NpcFight_FabaoPowerAddP" BAddV="1"/>
+			</Properties>
+		</ModifierDef>
+	</Feature>
+	
+	<Feature Name="WhosYourDaddy" Type="Backstory">
+		<DisplayName>十项全能</DisplayName>
+		<Desc>此人天赋异禀，十项全能。</Desc>
+		<HideInUI>1</HideInUI>
+		<ModifierDef>
+			<GiveFavours>
+				<li>Loyal</li>
+				<li>DongShiZhang</li>
+				<li>HaoShuang</li>
+				<li>BeReceived</li>
+			</GiveFavours>
+			<Skills>
+				<li Name="Fight" Level="20"/><!--战斗-->
+				<li Name="Qi" Level="20"/><!--气感-->
+				<li Name="SocialContact" Level="20"/><!--处世-->
+				<li Name="Art" Level="20"/><!--雅艺-->
+				<li Name="Medicine" Level="20"/><!--炼丹-->
+				<li Name="Cooking" Level="20"/><!--烹饪-->
+				<li Name="Building" Level="20"/><!--版筑-->
+				<li Name="Farming" Level="20"/><!--农耕-->
+				<li Name="Mining" Level="20"/><!--金石-->
+				<li Name="Manual" Level="20"/><!--炼器-->
+				<li Name="Fabao" Level="20"/><!--御器-->
+	          	<li Name="FightSkill" Level="20"/><!--术法-->
+	          	<li Name="Barrier" Level="20"/><!--护体-->
+	          	<li Name="DanQi" Level="20"/><!--丹器-->
+	          	<li Name="DouFa" Level="20"/><!--斗法-->
+	          	<li Name="Zhen" Level="20"/><!--阵法-->
+			</Skills>
+			<Properties>
+				<li Name="MaxAge" AddV="999"/><!--寿元-->
+				<li Name="BaseEmotionAddV" AddV="500"/><!--心情基础值-->
+				<li Name="MoveSpeed" AddP="100"/><!--移动速度-->
+				<li Name="RecoveryPower" AddP="100"/><!--自然恢复力-->
+				<li Name="MagicDamageRecoveryPowerAddV" AddV="100"/><!--内门伤自然恢复力-->
+				<li Name="ToleranceTMin" AddV="-9999"/><!--最低极限温度-->
+				<li Name="ToleranceTMax" AddV="9999"/><!--最高极限温度-->
+				<li Name="ComfyTMin" AddV="-9999"/><!--最低舒适温度-->
+				<li Name="ComfyTMax" AddV="9999"/><!--最高舒适温度-->
+			</Properties>
+		</ModifierDef>
+	</Feature>
+	
+	<Feature Name="100000000" Type="Backstory">
+		<DisplayName>基础面板</DisplayName>
+		<Desc>绝代天骄的基础面板</Desc>
+		<HideInUI>1</HideInUI>
+		<ModifierDef>
+			<BaseFive>10,10,10,10,10</BaseFive>
+		</ModifierDef>
+	</Feature>
+	
+	<Feature Name="100000001" Type="Backstory">
+		<DisplayName>基础面板</DisplayName>
+		<Desc>绝代天骄的基础面板</Desc>
+		<HideInUI>1</HideInUI>
+		<ModifierDef>
+			<Skills>
+				<!-- 人物技能 -->
+				<li Name="DouFa" Level="20"/><!-- 斗法 -->
+				<li Name="DanQi" Level="20"/><!-- 丹器 -->
+				<li Name="Fabao" Level="20"/><!-- 法宝 -->
+				<li Name="FightSkill" Level="20"/><!-- 术法 -->
+				<li Name="Barrier" Level="20"/><!-- 护体 -->
+				<li Name="Fight" Level="20"/><!-- 御物 -->
+				<li Name="Qi" Level="20"/><!-- 气感 -->
+				<li Name="SocialContact" Level="20"/><!-- 社交 -->
+				<li Name="Medicine" Level="20"/><!-- 岐黄 -->
+				<li Name="Cooking" Level="20"/><!-- 烹饪 -->
+				<li Name="Building" Level="20"/><!-- 建筑 -->
+				<li Name="Farming" Level="20"/><!-- 农事 -->
+				<li Name="Mining" Level="20"/><!-- 采掘 -->
+				<li Name="Art" Level="20"/><!-- 巧匠 -->
+				<li Name="Manual" Level="20"/><!-- 制造 -->
+				<li Name="Zhen" Level="20"/><!-- 阵法 -->
+			</Skills>
+		</ModifierDef>
+	</Feature>
+	
+	<Feature Name="100000002" Type="Backstory">
+		<DisplayName>基础面板</DisplayName>
+		<Desc>绝代天骄的基础面板</Desc>
+		<HideInUI>1</HideInUI>
+		<ModifierDef>
+			<Properties>
+				<li Name="ToleranceTMin" AddV="-9999"/><!--最低极限温度-->
+				<li Name="ToleranceTMax" AddV="9999"/><!--最高极限温度-->
+				<li Name="ComfyTMin" AddV="-9999"/><!--最低舒适温度-->
+				<li Name="ComfyTMax" AddV="9999"/><!--最高舒适温度-->
+			</Properties>
+		</ModifierDef>
+	</Feature>
+	
+	<Feature Name="Magic_ZTB" Type="Backstory">
+		<DisplayName>遮天大法</DisplayName>
+		<Desc>已经屏蔽天道的监控，但也无法正常进行修炼，如需重新修行需要逆练遮天大法。</Desc>
+		<HideInUI>0</HideInUI>
+		<ModifierDef>
+			<SpecialFlags>
+				<li>FLAG_PRACTICEDIE</li>
+			</SpecialFlags>
+		</ModifierDef>
+	</Feature>
+
+</List></FeatureDefs>

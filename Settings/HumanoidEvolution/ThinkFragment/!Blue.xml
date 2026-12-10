@@ -1,0 +1,678 @@
+﻿<!--  -->
+
+<Defs xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <List>
+    <Def Name="Nihilism_Emotion_100" Parent="Emotion_Template">
+      <NotRandom>1</NotRandom>
+      <Type>Emotion</Type>
+      <Tag>Mod</Tag>
+      <DisplayName>妖族圣灵核</DisplayName>
+      <Level>1</Level>
+      <FeatureTag>Perception</FeatureTag>
+      <FeatureValue>1</FeatureValue>
+      <Properties>
+        <li>
+          <PName>NpcFight_FabaoNum</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>1</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>NpcFight_FabaoLingRecoverK</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>1</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>NpcFight_FabaoLingRecoverK</PName>
+          <Addv>0</Addv>
+          <Addp>50000</Addp>
+          <Type>2</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>NpcFight_FabaoPowerAddP</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>1</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>NpcFight_FabaoPowerAddP</PName>
+          <Addv>0</Addv>
+          <Addp>50000</Addp>
+          <Type>2</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>NpcFight_FabaoLingRecoverAddP</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>1</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>NpcFight_FabaoLingRecoverAddP</PName>
+          <Addv>0</Addv>
+          <Addp>50000</Addp>
+          <Type>2</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>NpcFight_FabaoMaxLingAddP</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>1</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>NpcFight_FabaoMaxLingAddP</PName>
+          <Addv>0</Addv>
+          <Addp>50000</Addp>
+          <Type>2</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>NpcFight_FabaoRepelDistanceAddV</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>1</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>NpcFight_FabaoRepelDistanceAddV</PName>
+          <Addv>0</Addv>
+          <Addp>50000</Addp>
+          <Type>2</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>NpcFight_FabaoFlySpeedAddP</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>1</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>NpcFight_FabaoFlySpeedAddP</PName>
+          <Addv>0</Addv>
+          <Addp>50000</Addp>
+          <Type>2</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>NpcFight_FabaoTurnSpeedAddP</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>1</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>NpcFight_FabaoTurnSpeedAddP</PName>
+          <Addv>0</Addv>
+          <Addp>50000</Addp>
+          <Type>2</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>NpcFight_FabaoRepelResistanceAddV</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>1</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>NpcFight_FabaoRepelResistanceAddV</PName>
+          <Addv>0</Addv>
+          <Addp>50000</Addp>
+          <Type>2</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>NpcFight_FabaoTrailingLengthAddP</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>1</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>NpcFight_FabaoTrailingLengthAddP</PName>
+          <Addv>0</Addv>
+          <Addp>50000</Addp>
+          <Type>2</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>NpcFight_SpellPowerAddP</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>1</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>NpcFight_SpellPowerAddP</PName>
+          <Addv>0</Addv>
+          <Addp>50000</Addp>
+          <Type>2</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>NpcFight_SpellLingCostAddP</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>1</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>NpcFight_SpellLingCostAddP</PName>
+          <Addv>0</Addv>
+          <Addp>50000</Addp>
+          <Type>2</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>NpcFight_FightSkillSoul</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>1</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>VisionRadius</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>1</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>MoveSpeed</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>1</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>GlobalEfficiency</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>1</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>FatigueConsumeConstant</PName>
+          <Addv>-50000</Addv>
+          <Addp>0</Addp>
+          <Type>1</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>FatigueRecoveryConstant</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>1</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>PracticeFoodConsumeConstant</PName>
+          <Addv>-50000</Addv>
+          <Addp>0</Addp>
+          <Type>1</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>PracticeFoodRecoveryConstant</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>1</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>NpcFight_ShieldConversionRate</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>1</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>NpcFight_ShieldConversionRate</PName>
+          <Addv>0</Addv>
+          <Addp>50000</Addp>
+          <Type>2</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>NpcFight_ShieldConversionRateAddP</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>1</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>NpcFight_ShieldConversionRateAddP</PName>
+          <Addv>0</Addv>
+          <Addp>50000</Addp>
+          <Type>2</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+		<li>
+		  <PName>BasepracticeSpeedCoefficient</PName>
+          <Addv>50000</Addv>
+          <Addp>50000</Addp>
+          <Type>2</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+      </Properties>
+      <Skills>
+        <li Name="Fight" Level="0" LevelOver="50000" Exp="0" Type="2" />
+        <li Name="Qi" Level="0" LevelOver="50000" Exp="0" Type="2" />
+        <li Name="SocialContact" Level="0" LevelOver="50000" Exp="0" Type="2" />
+        <li Name="Medicine" Level="0" LevelOver="50000" Exp="0" Type="2" />
+        <li Name="Cooking" Level="0" LevelOver="50000" Exp="0" Type="2" />
+        <li Name="Building" Level="0" LevelOver="50000" Exp="0" Type="2" />
+        <li Name="Farming" Level="0" LevelOver="50000" Exp="0" Type="2" />
+        <li Name="Mining" Level="0" LevelOver="50000" Exp="0" Type="2" />
+        <li Name="Art" Level="0" LevelOver="50000" Exp="0" Type="2" />
+        <li Name="Manual" Level="0" LevelOver="50000" Exp="0" Type="2" />
+        <li Name="DouFa" Level="0" LevelOver="50000" Exp="0" Type="2" />
+        <li Name="DanQi" Level="0" LevelOver="50000" Exp="0" Type="2" />
+        <li Name="Fabao" Level="0" LevelOver="50000" Exp="0" Type="2" />
+        <li Name="FightSkill" Level="0" LevelOver="50000" Exp="0" Type="2" />
+        <li Name="Barrier" Level="0" LevelOver="50000" Exp="0" Type="2" />
+        <li Name="Zhen" Level="0" LevelOver="50000" Exp="0" Type="2" />
+      </Skills>
+      <BaseFive>10,10,10,10,10</BaseFive>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>0</DownMod>
+    </Def>
+    <Def Name="TY_Emotion_1" Parent="Emotion_Template">
+      <NotRandom>1</NotRandom>
+      <Type>Emotion</Type>
+      <Tag>Mod</Tag>
+      <DisplayName>妖族圣体核</DisplayName>
+      <Level>1</Level>
+      <FeatureTag>Perception</FeatureTag>
+      <FeatureValue>1</FeatureValue>
+      <Properties>
+        <li>
+          <PName>BodyPratice_BodyRecover</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>0</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>BodyPratice_MaxZhenQi</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>0</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>BodyPratice_RecoverZhenQi</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>0</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>BodyPratice_DefenseRecoverZhenQi</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>0</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>BodyPratice_CatchFaboValue</PName>
+          <Addv>-1</Addv>
+          <Addp>0</Addp>
+          <Type>1</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>BodyPratice_BodyStrong</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>0</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>BodyPratice_QuenchingSpeed</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>0</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>BodyPractice_SuperPartAtk_EquptMaxCount</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>0</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>BodyPractice_SuperPartDef_EquptMaxCount</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>0</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>BodyPractice_SuperPartBuff_EquptMaxCount</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>0</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>BodyPractice_Other_TunaAddp</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>0</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>BodyPratice_SuperPartCostAddP</PName>
+          <Addv>-1</Addv>
+          <Addp>0</Addp>
+          <Type>1</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>BodyPratice_SuperPartRecoverAddP</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>0</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>BodyPractice_SuperPartAddp_AtkPower</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>0</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>BodyPractice_SuperPartAddp_DefPower</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>0</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>BodyPractice_SuperPartAddp_AtkRate</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>0</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>BodyPractice_SuperPartAddp_DefRate</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>0</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>BodyPractice_SuperPartAddp_ArmorPenetration</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>0</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>BodyPractice_SuperPartAddp_CatchFabao</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>0</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>BodyPractice_SuperPartAddv_AtkPower</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>0</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>BodyPractice_SuperPartAddv_DefPower</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>0</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>BodyPractice_SuperPartAddv_AtkRate</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>0</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>BodyPractice_SuperPartAddv_DefRate</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>0</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>BodyPractice_SuperPartAddv_ArmorPenetration</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>0</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>BodyPractice_SuperPartAddv_CatchFabao</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>0</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>BodyPractice_AngerFireNum</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>0</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>BodyPractice_AngerFireDuration</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>0</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>BodyPractice_AngerFireEffectAddp</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>0</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>BodyPractice_EatItemMaxRate</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>0</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>BodyPractice_EatItemProduceCountAddp</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>0</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>BodyPractice_EatItemProduceRateAddp</PName>
+          <Addv>50000</Addv>
+          <Addp>0</Addp>
+          <Type>0</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+      </Properties>
+      <BaseFive>10,10,10,10,10</BaseFive>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>0</DownMod>
+    </Def>
+    <Def Name="Nihilism_Emotion_101" Parent="Emotion_Template">
+      <NotRandom>1</NotRandom>
+      <Type>Emotion</Type>
+      <Tag>Mod</Tag>
+      <DisplayName>一转妖核</DisplayName>
+      <Level>1</Level>
+      <FeatureTag>Perception</FeatureTag>
+      <FeatureValue>1</FeatureValue>
+      <Skills>
+        <li Name="Fight" Level="0" LevelOver="5000" Exp="0" Type="2" />
+        <li Name="Qi" Level="0" LevelOver="5000" Exp="0" Type="2" />
+        <li Name="SocialContact" Level="0" LevelOver="5000" Exp="0" Type="2" />
+        <li Name="Medicine" Level="0" LevelOver="5000" Exp="0" Type="2" />
+        <li Name="Cooking" Level="0" LevelOver="5000" Exp="0" Type="2" />
+        <li Name="Building" Level="0" LevelOver="5000" Exp="0" Type="2" />
+        <li Name="Farming" Level="0" LevelOver="5000" Exp="0" Type="2" />
+        <li Name="Mining" Level="0" LevelOver="5000" Exp="0" Type="2" />
+        <li Name="Art" Level="0" LevelOver="5000" Exp="0" Type="2" />
+        <li Name="Manual" Level="0" LevelOver="5000" Exp="0" Type="2" />
+        <li Name="DouFa" Level="0" LevelOver="5000" Exp="0" Type="2" />
+        <li Name="DanQi" Level="0" LevelOver="5000" Exp="0" Type="2" />
+        <li Name="Fabao" Level="0" LevelOver="5000" Exp="0" Type="2" />
+        <li Name="FightSkill" Level="0" LevelOver="5000" Exp="0" Type="2" />
+        <li Name="Barrier" Level="0" LevelOver="5000" Exp="0" Type="2" />
+        <li Name="Zhen" Level="0" LevelOver="5000" Exp="0" Type="2" />
+      </Skills>
+      <BaseFive>10,10,10,10,10</BaseFive>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>0</DownMod>
+    </Def>
+    <Def Name="Nihilism_Emotion_102" Parent="Emotion_Template">
+      <NotRandom>1</NotRandom>
+      <Type>Emotion</Type>
+      <Tag>Mod</Tag>
+      <DisplayName>二转妖核</DisplayName>
+      <Level>1</Level>
+      <FeatureTag>Perception</FeatureTag>
+      <FeatureValue>1</FeatureValue>
+      <Skills>
+        <li Name="Fight" Level="0" LevelOver="500" Exp="0" Type="2" />
+        <li Name="Qi" Level="0" LevelOver="500" Exp="0" Type="2" />
+        <li Name="SocialContact" Level="0" LevelOver="500" Exp="0" Type="2" />
+        <li Name="Medicine" Level="0" LevelOver="500" Exp="0" Type="2" />
+        <li Name="Cooking" Level="0" LevelOver="500" Exp="0" Type="2" />
+        <li Name="Building" Level="0" LevelOver="500" Exp="0" Type="2" />
+        <li Name="Farming" Level="0" LevelOver="500" Exp="0" Type="2" />
+        <li Name="Mining" Level="0" LevelOver="500" Exp="0" Type="2" />
+        <li Name="Art" Level="0" LevelOver="500" Exp="0" Type="2" />
+        <li Name="Manual" Level="0" LevelOver="500" Exp="0" Type="2" />
+        <li Name="DouFa" Level="0" LevelOver="500" Exp="0" Type="2" />
+        <li Name="DanQi" Level="0" LevelOver="500" Exp="0" Type="2" />
+        <li Name="Fabao" Level="0" LevelOver="500" Exp="0" Type="2" />
+        <li Name="FightSkill" Level="0" LevelOver="500" Exp="0" Type="2" />
+        <li Name="Barrier" Level="0" LevelOver="500" Exp="0" Type="2" />
+        <li Name="Zhen" Level="0" LevelOver="500" Exp="0" Type="2" />
+      </Skills>
+      <BaseFive>10,10,10,10,10</BaseFive>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>0</DownMod>
+    </Def>
+    <Def Name="Nihilism_Emotion_103" Parent="Emotion_Template">
+      <NotRandom>1</NotRandom>
+      <Type>Emotion</Type>
+      <Tag>Mod</Tag>
+      <DisplayName>三转妖核</DisplayName>
+      <Level>1</Level>
+      <FeatureTag>Perception</FeatureTag>
+      <FeatureValue>1</FeatureValue>
+      <Skills>
+        <li Name="Fight" Level="0" LevelOver="50" Exp="0" Type="2" />
+        <li Name="Qi" Level="0" LevelOver="50" Exp="0" Type="2" />
+        <li Name="SocialContact" Level="0" LevelOver="50" Exp="0" Type="2" />
+        <li Name="Medicine" Level="0" LevelOver="50" Exp="0" Type="2" />
+        <li Name="Cooking" Level="0" LevelOver="50" Exp="0" Type="2" />
+        <li Name="Building" Level="0" LevelOver="50" Exp="0" Type="2" />
+        <li Name="Farming" Level="0" LevelOver="50" Exp="0" Type="2" />
+        <li Name="Mining" Level="0" LevelOver="50" Exp="0" Type="2" />
+        <li Name="Art" Level="0" LevelOver="50" Exp="0" Type="2" />
+        <li Name="Manual" Level="0" LevelOver="50" Exp="0" Type="2" />
+        <li Name="DouFa" Level="0" LevelOver="50" Exp="0" Type="2" />
+        <li Name="DanQi" Level="0" LevelOver="50" Exp="0" Type="2" />
+        <li Name="Fabao" Level="0" LevelOver="50" Exp="0" Type="2" />
+        <li Name="FightSkill" Level="0" LevelOver="50" Exp="0" Type="2" />
+        <li Name="Barrier" Level="0" LevelOver="50" Exp="0" Type="2" />
+        <li Name="Zhen" Level="0" LevelOver="50" Exp="0" Type="2" />
+      </Skills>
+      <BaseFive>10,10,10,10,10</BaseFive>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>0</DownMod>
+    </Def>
+  </List>
+</Defs>

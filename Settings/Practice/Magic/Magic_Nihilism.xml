@@ -1,0 +1,223 @@
+<Magics><List>
+
+		<Magic Name="Nihilism_ZJS" Type="Class">
+		<DisplayName>虚无摘脊术</DisplayName>
+		<Desc>虚无古神传承的绝学，可摘除他人脊柱。</Desc>
+		<Icon>res\Sprs\ui\icon_youcui01</Icon>
+		<!--施展动画-->
+		<Ani>LJST2</Ani>
+		<!--神通的情感类型 None中性 Good好事 Bad坏事 VeryBad非常坏-->
+		<Kind>None</Kind>
+		<!--灵气消耗-->
+		<CostLing>0</CostLing>
+		<!--消耗寿命-->
+		<CostAge>0</CostAge>
+		<!--消耗修为-->
+		<CostGong>0</CostGong>
+		<!--天谴-->
+		<Penalty>-50</Penalty>
+		<!--门派基础声望-->
+		<ScoreBase>50</ScoreBase>
+		<!--门派善名-->
+		<ScoreGood>0</ScoreGood>
+		<!--门派恶名-->
+		<ScoreBad>0</ScoreBad>
+		<!--自定义数值参数 支持1到5-->
+		<Param1>1</Param1>
+		<!--自定义字符串参数 支持1到3-->
+		<sParam1></sParam1>
+		<!--神通的释放模式 None直接释放 Single单体目标 Line划线 Straight划线(不能斜) Rect区域 Ellipse椭圆-->
+		<SelectMode>Single</SelectMode>
+		<!--如果释放模式是非单体，可以设置一个最大释放面积-->
+		<TargetAni>dazuo</TargetAni>
+		<!--目标筛选 可以用|组合-->
+		<!-- None  无
+			Point 点
+			NoBuilding  无建筑
+			InLight 已点亮
+			PlayerThing  玩家单位
+			Item 物品
+			Npc 角色
+			Building  建筑
+			Plant 植物
+			Walkable 无障碍
+			PathFind 可达
+			NoItem  无物品
+			NoPlant 无植物-->
+		<SelectTarget>Npc</SelectTarget>
+		<!--对应的Lua对象名字 参考Example_Magic-->
+		<ClassName>Jizhu_Magic</ClassName>
+		<!--使用神通时的UI提示-->
+		<TargetDesc>请选择一个目标</TargetDesc>
+		<!--在门派显示技能-->
+		<ShowInPAttacker>1</ShowInPAttacker>
+	</Magic>
+
+	<Magic Name="Nihilism_DLS" Type="Class">
+		<DisplayName>虚无夺灵术</DisplayName>
+		<Desc>虚无古神传承的绝学，可夺他人寿元与灵气化为己用。</Desc>
+		<Icon>res\Sprs\ui\icon_dinglu01</Icon>
+		<Kind>None</Kind>
+		<Param1>1</Param1><!--消耗时间-->
+		<CostLing>0</CostLing>
+		<Penalty>-50</Penalty>
+		<ScoreBase>50</ScoreBase>
+		<SelectMode>Single</SelectMode>
+		<SelectTarget>Npc</SelectTarget>
+		<Ani>chuangong1</Ani>
+		<ClassName>Magic_DLS</ClassName>
+		<MaxArea>64</MaxArea>
+		<!--在门派显示技能-->
+		<ShowInPAttacker>1</ShowInPAttacker>
+		<TargetDesc>请选择一个目标</TargetDesc>
+		<CostLing>0</CostLing>
+	</Magic>
+	
+	<Magic Name="Nihilism_SHS">
+		<DisplayName>虚无搜魂术</DisplayName>
+		<Desc>对弥留中的角色使用，能够使小人心情愉悦地送给施法者他的功法秘籍或者其他知识。在凶煞之地施展会提高获取信息的概率。</Desc>
+		<Icon>res\Sprs\ui\icon_souhun01</Icon>
+		<Kind>Good</Kind>
+		<Param1>1</Param1><!--所需时间-->
+		<CostLing>0</CostLing>
+		<Penalty>-50</Penalty>
+		<ScoreBase>50</ScoreBase>
+		<CheckFlag>FLAG_SeachSoul</CheckFlag>
+		<CMD>SeachSoul</CMD>
+		<SelectType>DieStay</SelectType>
+		<!--在门派显示技能-->
+		<ShowInPAttacker>0</ShowInPAttacker>
+	</Magic>
+
+	
+	<Magic Name="Nihilism_GMS" Type="Class">
+		<DisplayName>虚无改命术</DisplayName>
+		<Desc>虚无古神传承的绝学，能全方位提升修仙的资质。</Desc>
+		<Icon>res\Sprs\ui\icon_youcui01</Icon>
+		<!--施展动画-->
+		<Ani>dazuo</Ani>
+		<!--神通的情感类型 None中性 Good好事 Bad坏事 VeryBad非常坏-->
+		<Kind>Good</Kind>
+		<!--灵气消耗-->
+		<CostLing>0</CostLing>
+		<!--消耗寿命-->
+		<CostAge>0</CostAge>		
+		<!--天谴-->
+		<Penalty>-50</Penalty>	
+		<!--门派基础声望-->
+		<ScoreBase>50</ScoreBase>		
+		<!--门派善名-->
+		<ScoreGood>0</ScoreGood>
+		<!--自定义数值参数 支持1到5-->
+		<Param1>5</Param1>	
+		<!--神通的释放模式 None直接释放 Single单体目标 Line划线 Straight划线(不能斜) Rect区域 Ellipse椭圆-->
+		<SelectMode>Single</SelectMode>
+		<!--如果对NPC释放，NPC的反应动画-->
+		<TargetAni>dazuo</TargetAni>		
+		<SelectTarget>Npc</SelectTarget>
+		<!--对应的Lua对象名字 参考Example_Magic-->
+		<ClassName>Magic_DBJ</ClassName>
+		<!--使用神通时的UI提示-->
+		<TargetDesc>请选择一个目标</TargetDesc>
+		<!--在门派显示技能-->
+		<ShowInPAttacker>0</ShowInPAttacker>
+	</Magic>
+	
+	<Magic Name="Nihilism_SSS" Type="Class">
+		<DisplayName>虚无搜身术</DisplayName>
+		<Desc>虚无古神传承的绝学，能神不知鬼不觉的扒光目标的所有装备。</Desc>
+		<Icon>res\Sprs\ui\icon_youcui01</Icon>
+		<!--施展动画-->
+		<Ani>dazuo</Ani>
+		<!--神通的情感类型 None中性 Good好事 Bad坏事 VeryBad非常坏-->
+		<Kind>Good</Kind>
+		<!--灵气消耗-->
+		<CostLing>0</CostLing>
+		<!--消耗寿命-->
+		<CostAge>0</CostAge>		
+		<!--天谴-->
+		<Penalty>-50</Penalty>		
+		<!--门派基础声望-->
+		<ScoreBase>50</ScoreBase>	
+		<!--自定义数值参数 支持1到5-->
+		<Param1>5</Param1>	
+		<!--神通的释放模式 None直接释放 Single单体目标 Line划线 Straight划线(不能斜) Rect区域 Ellipse椭圆-->
+		<SelectMode>Single</SelectMode>
+		<!--如果对NPC释放，NPC的反应动画-->
+		<TargetAni>dazuo</TargetAni>		
+		<SelectTarget>Npc</SelectTarget>
+		<!--对应的Lua对象名字 参考Example_Magic-->
+		<ClassName>Magic_FLTYS</ClassName>
+		<!--在门派显示技能-->
+		<ShowInPAttacker>1</ShowInPAttacker>
+		<!--使用神通时的UI提示-->
+		<TargetDesc>请选择一个目标</TargetDesc>
+	</Magic>
+
+	<Magic Name="Nihilism_XMS" Type="Class">
+		<DisplayName>虚无续命术</DisplayName>
+		<Desc>虚无古神传承的绝学，将一名弥留，死亡角色复活(敌人也有效)。</Desc>
+		<Icon>res\Sprs\ui\icon_tongxiu01</Icon>
+		<TargetDesc>请选择已死亡或弥留的角色</TargetDesc>
+		<Param1>1</Param1><!--消耗时间-->
+		<SelectMode>Single</SelectMode>
+		<SelectTarget>Npc</SelectTarget>
+		<Ani>chuangong1</Ani>
+		<ClassName>Magic_GodResurrectionA_M</ClassName>
+		<!--在门派显示技能-->
+		<ShowInPAttacker>0</ShowInPAttacker>
+	</Magic>
+		
+	<Magic Name="Nihilism_CSF" Type="Class">
+		<DisplayName>虚无重生法</DisplayName>
+		<Desc>虚无古神传承的绝学，将场景中所有我方的弥留、死亡角色全部复活。</Desc>
+		<Icon>res\Sprs\ui\icon_tongxiu01</Icon>
+		<Param1>1</Param1><!--消耗时间-->
+		<SelectMode>None</SelectMode>
+		<Ani>LJjineng10</Ani>
+		<ClassName>Magic_GodResurrectionB_M</ClassName>
+		<!--在门派显示技能-->
+		<ShowInPAttacker>0</ShowInPAttacker>
+	</Magic>
+	
+	<Magic Name="GS_DLS" Type="Class">
+		<DisplayName>夺灵术</DisplayName>
+		<Desc>可夺他人寿元与灵气化为己用。</Desc>
+		<Icon>res\Sprs\ui\icon_dinglu01</Icon>
+		<Kind>None</Kind>
+		<Param1>1</Param1><!--消耗时间-->
+		<CostLing>0</CostLing>
+		<Penalty>-5</Penalty>
+		<ScoreBase>5</ScoreBase>
+		<SelectMode>Single</SelectMode>
+		<SelectTarget>Npc</SelectTarget>
+		<Ani>chuangong1</Ani>
+		<ClassName>Magic_DLS</ClassName>
+		<MaxArea>64</MaxArea>
+		<!--在门派显示技能-->
+		<ShowInPAttacker>1</ShowInPAttacker>
+		<TargetDesc>请选择一个目标</TargetDesc>
+		<CostLing>0</CostLing>
+	</Magic>
+	
+	<Magic Name="Magic_ZTB" Type="Class">
+		<DisplayName>遮天大法</DisplayName>
+		<Desc>三清之徒受天道宠爱，允以真仙之姿行于世间，然一魔头勘破其中玄妙，以百万灵气为引，凭天道本源之力以遮蔽天道，逍遥于世间，且逆施功法可使自身重回天道之下，然其法有缺，每次施展都将天谴加身，且因脱离天道而无法修炼，谨慎使用。</Desc>
+		<Icon>res/Sprs/ui/icon_tihu01</Icon>
+		<Kind>None</Kind>
+		<Param1>10</Param1>
+		<CostLing>10000000</CostLing>
+		<Penalty>50</Penalty>
+		<SelectMode>None</SelectMode>
+		<ClassName>Magic_ZTB</ClassName>
+		<ItemCost>
+						<li name= "Item_BenYuan_None" 	count="1"/>
+						<li name= "Item_BenYuan_Jin" 	count="1"/>
+						<li name= "Item_BenYuan_Mu" 	count="1"/>
+						<li name= "Item_BenYuan_Shui" 	count="1"/>
+						<li name= "Item_BenYuan_Huo" 	count="1"/>	
+						<li name= "Item_BenYuan_Tu" 	count="1"/>	
+		</ItemCost>
+	</Magic>
+
+</List></Magics>

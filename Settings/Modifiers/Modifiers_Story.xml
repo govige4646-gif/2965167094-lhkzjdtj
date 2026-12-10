@@ -1,0 +1,15 @@
+﻿<ModifierDefs><List>
+
+	<Modifier Name="Nihilism_NPCStory_Begin2" Type="Normal">
+		<DisplayName>独孤真意</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+			<Skills>
+				<li Name="DouFa" LevelOver="99"/><!-- 斗法 -->
+				<li Name="Fabao" LevelOver="99"/><!-- 法宝 -->
+				<li Name="Fight" LevelOver="99"/><!-- 御物 -->
+			</Skills>
+	</Modifier>
+	
+</List></ModifierDefs>

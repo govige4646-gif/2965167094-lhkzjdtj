@@ -1,0 +1,13 @@
+﻿<Places><List>
+	<Place Name="Place_Nihilism" Parent="BaseFillingStory">
+		<Location X="1460" Y="680"/>
+		<Icon>res/Sprs/map/map_chengzhen01</Icon>
+		<DisplayName>虚无古城</DisplayName>
+		<Desc>自虚无之地而来的城池，由一神秘组织统治，众生未知其名，只知其主代号为神尊。其居住于城中之城——虚无神殿之中，其由独特的阵法所庇佑，只有通过阵法的测试才能进入其中。据传神尊拥有着逆天神通，可探寻众人前世之记忆。但非有缘之人，难得此机缘。</Desc>
+		<Level>3</Level>
+		<Scale>0.75</Scale>
+		<School>-1</School>
+		<UnLocked>1</UnLocked>
+		<ExploreNum>0</ExploreNum>
+	</Place>
+</List></Places>

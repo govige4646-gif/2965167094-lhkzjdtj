@@ -1,0 +1,77 @@
+﻿<Gongs><List>
+	<Gong Name="Gong_500000002_None">
+		<DisplayName>逍遥残卷</DisplayName>
+		<Desc>昔日逍遥派的无上大法，因灭门之祸导致传承断绝，此法也只能修炼至元神期，其中甚至连一门神通都没留下，也不知是真无法门，还是逍遥派之法本就如此。</Desc>
+		<SelectDesc>此功法以悟为基础，悟逍遥而得长生，虽为残法，也可修炼至元神期，且因需悟道逍遥，需要频繁的褪凡以品逍遥之意。是否要选择修习此功法？</SelectDesc>
+		<FiveBaseNeed>5, 5, 5, 5, 5</FiveBaseNeed>
+		<SkillSetName></SkillSetName>
+		<ElementKind>None</ElementKind>
+		<Skill> <!--chumo jiangdao guanding ciqi kaiguang cuiti bihu-->
+			<li>chumo</li>
+			<li>bihu</li>
+		</Skill>
+		<Hide>1</Hide>
+		<Stages>
+			<Stage Name="Stage1" Level="3">
+				<DisplayName>无我之境</DisplayName>
+				<Desc>欲以逍遥，先以无我。</Desc>
+				<Value>3000</Value>
+				<Necks>
+					<Neck Location="0.8" Kind="Work">
+						<DisplayName>无我</DisplayName>
+						<Desc></Desc>
+						<AddModifier>Gong_500000002_None1</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			<Stage Name="Stage2" Level="6">
+				<DisplayName>无名之境</DisplayName>
+				<Desc>欲以逍遥，再以无名。</Desc>
+				<Value>6000</Value>
+				<Necks>
+					<Neck Location="0.8" Kind="Work">
+						<DisplayName>无意</DisplayName>
+						<Desc></Desc>
+						<AddModifier>Gong_500000002_None2</AddModifier>
+					</Neck>
+					<Neck Location="1" Kind="Gold">
+						<DisplayName>意丹</DisplayName>
+						<Desc>以意为源，凝结金丹。</Desc>
+						<AddModifier>Gong_Gold</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			<Stage Name="Stage3" Level="9">
+				<DisplayName>无界之境</DisplayName>
+				<Desc>欲以逍遥，三以无界。</Desc>
+				<Value>90000</Value>
+				<Necks>
+					<Neck Location="0.98" Kind="Work">
+						<DisplayName>无界</DisplayName>
+						<Desc></Desc>
+						<AddModifier>Gong_500000002_None3</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			<Stage Name="Stage5" Level="12">
+				<DisplayName>天地之境</DisplayName>
+				<Desc>欲以逍遥，以身化道。</Desc>
+				<Value>999999</Value>
+				<Necks>
+					<Neck Location="0.98" Kind="Work">
+						<DisplayName>逍遥</DisplayName>
+						<Desc></Desc>
+						<AddModifier>Gong_500000002_None4</AddModifier>
+					</Neck>
+					<Neck Location="1" Kind="Die">
+						<DisplayName>天道枷锁</DisplayName>
+						<Desc>天道之枷锁，无法继续突破了。</Desc>
+					</Neck>
+				</Necks>
+			</Stage>
+		</Stages>
+	</Gong>
+</List></Gongs>
